@@ -1,0 +1,23 @@
+# Large raw and processed datasets (excluded due to GitHub file size limits and third-party redistribution licenses)
+data_raw/
+data_processed/
+
+# Local session handoff notes
+docs/HANDOFF_*.md
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp

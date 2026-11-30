@@ -1,0 +1,459 @@
+﻿gene,compound,cpd_status,n_cell_lines,spearman_rho_crispr_vs_aac,pvalue,ctrp_mean_aac,ctrp_q90_aac,in_immune_atlas,Best_Imm_Z,Best_Imm_Context,Target_Archetype,Flag_Hidden_Context_Gem,Flag_FriendlyFire_Mine,Flag_Dual_Benefit,fdr,ctrp_concordant
+GPX4,"1S,3R-RSL-3",probe,577,-0.4999,8.331902778069622e-38,0.4483,0.7024,True,-2.532,Cytokine_TNFa,Moderate_Immune_Sensitizer,False,False,False,3.816011472355887e-35,True
+EGFR,PD 153035,probe,409,-0.3894,2.9456418884039595e-16,0.0775,0.1858,True,-1.608,Cytokine_TNFa,Neutral_or_Weak,False,False,False,6.745519924445067e-14,True
+IGF1R,NVP-ADW742,probe,500,-0.335,1.4049800430350463e-14,0.1534,0.274,True,-1.889,CTL_Coculture,Neutral_or_Weak,False,False,False,2.1449361990335043e-12,True
+BCL2L1,decitabine:navitoclax (2:1 mol/mol),probe,557,-0.305,1.8622264953216161e-13,0.1923,0.4607,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,2.1322493371432505e-11,True
+BRAF,selumetinib:PLX-4032 (8:1 mol/mol),probe,551,-0.2825,1.4358242025819907e-11,0.219,0.453,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,1.3152149695651037e-09,True
+WEE1,BRD9876:MK-1775 (4:1 mol/mol),probe,61,-0.2772,0.030585508296401005,0.2627,0.3773,True,-2.21,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.11501213857101994,False
+BCL2L1,BRD-A02303741:navitoclax (2:1 mol/mol),probe,538,-0.276,7.380389286680364e-11,0.119,0.3024,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,5.633697155499345e-09,True
+BCL2,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.2749,1.7935105181423937e-10,0.2235,0.3716,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,1.1734683104417375e-08,True
+BCL2L1,navitoclax:piperlongumine (1:1 mol/mol),probe,524,-0.2659,6.278106367392661e-10,0.1859,0.3737,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,3.5942158953322985e-08,True
+BCL2L1,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.2637,1.010070563895808e-09,0.2235,0.3716,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,5.1401368696031116e-08,True
+PIK3CB,GSK2636771,clinical,416,-0.2584,8.992440069701841e-08,0.0543,0.137,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,2.422669148190261e-06,True
+AKT1,MK-2206,clinical,514,-0.2567,3.5177913726163423e-09,0.1373,0.2755,True,-2.058,Cytokine_IFNg,Neutral_or_Weak,False,False,False,1.484674576581369e-07,True
+EGFR,erlotinib:PLX-4032 (2:1 mol/mol),probe,511,-0.2522,7.472105507096964e-09,0.1187,0.2488,True,-1.608,Cytokine_TNFa,Neutral_or_Weak,False,False,False,2.6324802478849303e-07,True
+BRAF,GDC-0879,probe,562,-0.2457,3.5658123018329822e-09,0.0476,0.1404,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,1.484674576581369e-07,True
+BCL2L1,alisertib:navitoclax (2:1 mol/mol),probe,489,-0.2451,4.012175681824128e-08,0.3048,0.5407,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,1.1484852889221566e-06,True
+MCL1,ML311,probe,570,-0.2424,4.576637299530674e-09,0.1794,0.3053,True,-5.171,CTL_Coculture,PanEssential_Housekeeping,False,False,False,1.7467499026542072e-07,True
+BCL2,navitoclax:piperlongumine (1:1 mol/mol),probe,524,-0.2403,2.5606956119289253e-08,0.1859,0.3737,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,7.818657268422985e-07,True
+BCL2,navitoclax:birinapant (1:1 mol/mol),probe,561,-0.2339,2.061370291104687e-08,0.1917,0.4576,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,6.743625666613904e-07,True
+BCL2,JQ-1:navitoclax (2:1 mol/mol),probe,544,-0.2229,1.4894195026812292e-07,0.2702,0.4658,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,3.7897451790444608e-06,True
+BRAF,MLN2480,clinical,277,-0.2147,0.0003193772408237305,0.061,0.1461,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.0034017389836574086,True
+NCSTN,RO4929097,clinical,268,-0.2107,0.0005156861143773459,0.0355,0.0985,True,-4.807,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,True,0.004793080424987805,True
+ERBB2,erlotinib:PLX-4032 (2:1 mol/mol),probe,511,-0.2104,1.6041354901792307e-06,0.1187,0.2488,True,-1.672,InVivo_ICB,Neutral_or_Weak,False,False,False,3.498543116676608e-05,True
+BCL2,navitoclax:PLX-4032 (1:1 mol/mol),probe,531,-0.2075,1.4071704593751322e-06,0.1399,0.3624,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,3.222420351969053e-05,True
+BCL2L1,navitoclax:birinapant (1:1 mol/mol),probe,561,-0.2073,7.275831607344057e-07,0.1917,0.4576,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,1.7538583558755674e-05,True
+BCL2,BRD-A02303741:navitoclax (2:1 mol/mol),probe,538,-0.2043,1.7635367175019662e-06,0.119,0.3024,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,3.671362802799548e-05,True
+BCL2L1,selumetinib:navitoclax (8:1 mol/mol),probe,510,-0.2007,4.93265480685265e-06,0.313,0.5824,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,9.822416963210929e-05,True
+BCL2,alisertib:navitoclax (2:1 mol/mol),probe,489,-0.1834,4.4939848420161855e-05,0.3048,0.5407,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.0007350875205869332,True
+BCL2,BRD-K27188169:navitoclax (2:1 mol/mol),probe,273,-0.1827,0.0024453366687690334,0.0871,0.2573,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.016231365134727786,True
+PIK3CD,AZD6482,clinical,579,-0.182,1.047168654071033e-05,0.1464,0.264,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.00019983468481855546,True
+BCL2,decitabine:navitoclax (2:1 mol/mol),probe,557,-0.1808,1.7547499773215864e-05,0.1923,0.4607,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.00032147019584531465,True
+EZH2,BRD-K51831558,probe,276,-0.1795,0.002762011963777801,0.0164,0.0488,True,-2.474,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.01781692224521455,True
+MAP2K1,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,-0.176,2.9007235447201488e-05,0.3742,0.5597,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0005109736090314724,True
+BCL2,UNC0638:navitoclax (1:1 mol/mol),probe,513,-0.1734,7.90509891595916e-05,0.1046,0.2682,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.001206845101169765,True
+MAP2K1,PD318088,probe,568,-0.1706,4.379148089731498e-05,0.2116,0.452,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0007350875205869332,True
+XPO1,KPT185,probe,404,-0.1706,0.0005728054329686444,0.3748,0.614,True,-1.145,CAR-T_Coculture,Immune_Resistance_Driver,False,False,False,0.00504509400576229,True
+BCL2L1,navitoclax:PLX-4032 (1:1 mol/mol),probe,531,-0.1692,8.920885995387972e-05,0.1399,0.3624,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.0013179889631895778,True
+MAP2K1,selumetinib:piperlongumine (8:1 mol/mol),probe,534,-0.1676,9.991923262755997e-05,0.2261,0.4315,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0014300940169819521,True
+EHMT1,selumetinib:UNC0638 (4:1 mol/mol),probe,565,-0.1656,7.644922457354024e-05,0.2331,0.448,True,-0.261,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.001206845101169765,True
+BCL2L1,navitoclax:MST-312 (1:1 mol/mol),probe,536,-0.1649,0.00012498419980376538,0.2294,0.3529,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.001660562961554818,True
+BCL2L1,navitoclax:pluripotin (1:1 mol/mol),probe,554,-0.1629,0.00011787300272143218,0.3904,0.5369,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.0016359344014065436,True
+EGFR,WZ8040,probe,439,-0.1627,0.0006218370742430493,0.2464,0.3264,True,-1.608,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.005373610943458803,True
+MAP2K1,selumetinib:vorinostat (8:1 mol/mol),probe,507,-0.1622,0.0002450839496773724,0.2937,0.4887,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0027377670476155256,True
+BCL2,navitoclax:pluripotin (1:1 mol/mol),probe,554,-0.1615,0.00013511108448474254,0.3904,0.5369,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.0016724561268651914,True
+BCL2,navitoclax:MST-312 (1:1 mol/mol),probe,536,-0.1602,0.00019602515672635483,0.2294,0.3529,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.0023626189942281715,True
+MAP2K1,selumetinib:BRD-A02303741 (4:1 mol/mol),probe,563,-0.1602,0.0001345775812167297,0.225,0.4723,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0016724561268651914,True
+PIK3CB,AZD6482,clinical,579,-0.1586,0.0001268989162760232,0.1464,0.264,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.001660562961554818,True
+PSMD2,ISOX:bortezomib (250:1 mol/mol),probe,543,-0.1576,0.00022643103491280006,0.2056,0.2808,True,-3.059,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.0026404861552024655,True
+PSMD1,ISOX:bortezomib (250:1 mol/mol),probe,543,-0.1574,0.0002306101445591673,0.2056,0.2808,True,-1.567,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0026404861552024655,True
+MAP2K1,selumetinib:tretinoin (2:1 mol/mol),probe,546,-0.1557,0.000259843706058636,0.2522,0.5072,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0028335337470203636,True
+MAP2K1,selumetinib:decitabine (4:1 mol/mol),probe,512,-0.1528,0.0005198052102724761,0.2524,0.5173,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.004793080424987805,True
+BCL2L2,doxorubicin:navitoclax (2:1 mol/mol),probe,525,-0.1509,0.0005232620551296731,0.4733,0.6458,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.004793080424987805,True
+MAP2K1,selumetinib:JQ-1 (4:1 mol/mol),probe,552,-0.15,0.000406045478054136,0.3842,0.6265,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.00413264064330654,True
+MCL1,BRD-K35604418,probe,560,-0.1498,0.00037561525165874174,0.1252,0.2325,True,-5.171,CTL_Coculture,PanEssential_Housekeeping,False,False,False,0.003909813301356903,False
+BCL2,doxorubicin:navitoclax (2:1 mol/mol),probe,525,-0.1477,0.0006887742592506436,0.4733,0.6458,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.005798037256617602,False
+BCL2L1,JQ-1:navitoclax (2:1 mol/mol),probe,544,-0.1477,0.0005494573104131734,0.2702,0.4658,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.0049343421209653605,False
+PIK3CD,IC-87114,probe,574,-0.146,0.0004489117618259266,0.0272,0.0732,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.004469599715571182,False
+KDM6B,GSK-J4,probe,63,-0.1459,0.2537844398426149,0.2151,0.3537,True,-1.052,InVivo_ICB,Neutral_or_Weak,False,False,False,0.4883750985206623,False
+BCL2,navitoclax:sorafenib (1:1 mol/mol),probe,515,-0.1449,0.0009736719766196027,0.1774,0.3224,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.007823539741961018,False
+MTOR,AZD8055,clinical,580,-0.1437,0.0005187116869244935,0.4298,0.6114,True,-3.2,InVivo_ICB,PanEssential_Housekeeping,False,False,False,0.004793080424987805,False
+MAP2K1,selumetinib:UNC0638 (4:1 mol/mol),probe,565,-0.1421,0.0007086040979537295,0.2331,0.448,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.005798037256617602,False
+RARA,AM-580,probe,516,-0.1389,0.0015663978505403365,0.1081,0.2384,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.012159495178770748,False
+APH1A,RO4929097,clinical,268,-0.1371,0.024771318997957353,0.0355,0.0985,True,-1.443,CTL_Coculture,Neutral_or_Weak,False,False,False,0.10040056726605723,False
+BCL2,tretinoin:navitoclax (4:1 mol/mol),probe,517,-0.1366,0.001848517651924594,0.1663,0.3896,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.013879034173466623,False
+BCL2L2,alisertib:navitoclax (2:1 mol/mol),probe,489,-0.1362,0.0025377529426109813,0.3048,0.5407,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.01660415496736899,False
+BCL2L1,UNC0638:navitoclax (1:1 mol/mol),probe,513,-0.1354,0.002118403838716335,0.1046,0.2682,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.014700438759576993,False
+EGFR,WZ4002,probe,384,-0.1351,0.008030607304281083,0.1333,0.2243,True,-1.608,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.041326046577086925,False
+PIK3CD,ZSTK474,clinical,531,-0.1336,0.0020294192533462673,0.2125,0.3728,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.014700438759576993,False
+DHX9,YK 4-279,probe,569,-0.1326,0.0015249579849838217,0.1543,0.2707,True,-3.071,CTL_Coculture,PanEssential_Housekeeping,False,False,False,0.012041909605561901,False
+BCL2L1,BRD-K27188169:navitoclax (2:1 mol/mol),probe,273,-0.1325,0.02863405788029642,0.0871,0.2573,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.11305515956186,False
+PSMB2,ISOX:bortezomib (250:1 mol/mol),probe,543,-0.1317,0.002097794523752455,0.2056,0.2808,True,-5.901,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.014700438759576993,False
+EHMT2,selumetinib:UNC0638 (4:1 mol/mol),probe,565,-0.131,0.0018041680967812144,0.2331,0.448,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.013771816472096604,False
+MAP2K1,selumetinib:PLX-4032 (8:1 mol/mol),probe,551,-0.1298,0.002264874360855094,0.219,0.453,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.015254594959876955,False
+HDAC1,vorinostat:carboplatin (1:1 mol/mol),probe,555,-0.1294,0.0022528024226761314,0.1345,0.2538,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.015254594959876955,False
+NAMPT,CAY10618,probe,580,-0.1275,0.0020954644587118814,0.3349,0.5861,True,-3.186,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.014700438759576993,False
+BCL2,selumetinib:navitoclax (8:1 mol/mol),probe,510,-0.1259,0.004391849816119486,0.313,0.5824,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.026466673891877956,False
+BCL2L1,tretinoin:navitoclax (4:1 mol/mol),probe,517,-0.1252,0.004367455768443486,0.1663,0.3896,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.026466673891877956,False
+AKT3,AT7867,probe,552,-0.1246,0.003368883773716347,0.1646,0.2785,True,-1.263,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.020970380993688448,False
+PSMB1,ISOX:bortezomib (250:1 mol/mol),probe,543,-0.1199,0.0051590616365267536,0.2056,0.2808,True,-3.225,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.03068636661726303,False
+HDAC2,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.1172,0.007445102489634355,0.2235,0.3716,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.03922071552493529,False
+BCL2L1,navitoclax:sorafenib (1:1 mol/mol),probe,515,-0.117,0.00787328479961353,0.1774,0.3224,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.04097686861617041,False
+HDAC2,vorinostat:carboplatin (1:1 mol/mol),probe,555,-0.1159,0.006247731441927223,0.1345,0.2538,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.035122151850428156,False
+PSENEN,L-685458,probe,570,-0.1155,0.005787918427462975,0.0275,0.0805,True,-3.369,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.033135832997225535,False
+PLK1,BRD-K70511574,probe,560,-0.1146,0.006631777264285786,0.264,0.4573,True,-0.396,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.03573357631815165,False
+MTOR,sirolimus:bortezomib (250:1 mol/mol),probe,574,-0.1139,0.006288245527805914,0.3346,0.551,True,-3.2,InVivo_ICB,PanEssential_Housekeeping,False,False,False,0.035122151850428156,False
+CDC25A,NSC95397,probe,505,-0.1139,0.010421074706121284,0.0778,0.1757,True,-2.198,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.05077502356812285,False
+BRAF,salermide:PLX-4032 (12:1 mol/mol),probe,516,-0.1135,0.009851993409661655,0.0507,0.14,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.04851841915725847,False
+PSMB1,sirolimus:bortezomib (250:1 mol/mol),probe,574,-0.1135,0.006484630382484185,0.3346,0.551,True,-3.225,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.03535667518068758,False
+JAK2,NVP-BSK805,probe,562,-0.1128,0.007450223254736617,0.1645,0.2408,True,-6.2,InVivo_ICB,Context_Flip_Target,True,False,False,0.03922071552493529,False
+MAP2K2,selumetinib:decitabine (4:1 mol/mol),probe,512,-0.1118,0.011363638349804178,0.2524,0.5173,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.053655117156807354,False
+HDAC8,BRD-K88742110,probe,559,-0.1115,0.00834832684372886,0.0447,0.1143,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.04248370771586465,False
+PIK3CA,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,-0.1112,0.008548292416092666,0.3742,0.5597,True,-0.513,CTL_Coculture,Neutral_or_Weak,False,False,False,0.043023273918356496,False
+HDAC2,apicidin,probe,563,-0.1098,0.009130719058005764,0.3321,0.5104,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.04545510139746347,False
+MAP2K1,selumetinib:MK-2206 (8:1 mol/mol),probe,538,-0.1095,0.011008067066010463,0.3008,0.491,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.05307047069718728,False
+RARB,tretinoin:carboplatin (2:1 mol/mol),probe,543,-0.1086,0.01132329305963711,0.0627,0.1755,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.053655117156807354,False
+HDAC2,BRD-K80183349,probe,559,-0.1064,0.01185695352069015,0.0713,0.1662,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.05541310931098049,False
+RAF1,MLN2480,clinical,277,-0.1048,0.08163088496345322,0.061,0.1461,True,-2.462,CTL_Coculture,Neutral_or_Weak,False,False,False,0.23366840820788487,False
+NAMPT,STF-31,probe,516,-0.1047,0.01738020974678427,0.2578,0.4786,True,-3.186,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.07653976984641535,False
+PSENEN,RO4929097,clinical,268,-0.1036,0.09055211423294915,0.0355,0.0985,True,-3.369,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.25288334340665064,False
+HDAC8,apicidin,probe,563,-0.1035,0.0140283508143889,0.3321,0.5104,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.06424984672990117,False
+BRAF,crizotinib:PLX-4032 (2:1 mol/mol),probe,565,-0.1024,0.014939325133319884,0.1993,0.2991,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.06708049912804419,False
+MAP2K2,selumetinib:navitoclax (8:1 mol/mol),probe,510,-0.1022,0.021032765389418475,0.313,0.5824,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.0917429195081301,False
+MAP2K2,selumetinib:vorinostat (8:1 mol/mol),probe,507,-0.1012,0.022725351764811153,0.2937,0.4887,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.09554656189578066,False
+PSMD2,sirolimus:bortezomib (250:1 mol/mol),probe,574,-0.1001,0.016409137715441936,0.3346,0.551,True,-3.059,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.07296490362788743,False
+BCL2L1,navitoclax:gemcitabine (1:1 mol/mol),probe,548,-0.0982,0.021537967688977366,0.4306,0.6975,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.09306027548633616,False
+TYMS,tanespimycin:gemcitabine (1:1 mol/mol),probe,556,-0.0967,0.022612112583932798,0.3621,0.6274,True,-2.403,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.09554656189578066,False
+HDAC8,JQ-1:vorinostat (2:1 mol/mol),probe,513,-0.0961,0.029495280517020436,0.2964,0.4329,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.1140883141063209,False
+NCSTN,MK-0752,clinical,561,-0.096,0.023017477684550314,0.0318,0.0918,True,-4.807,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,True,0.09583640708658221,False
+PSMD1,SNX-2112:bortezomib (250:1 mol/mol),probe,564,-0.0959,0.022739247263406315,0.3727,0.5289,True,-1.567,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.09554656189578066,False
+HDAC8,vorinostat:carboplatin (1:1 mol/mol),probe,555,-0.0957,0.024185950415371162,0.1345,0.2538,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.099794281894054,False
+XIAP,AT-406,probe,296,-0.0957,0.10032206654933751,0.0595,0.1536,True,-5.287,CAR-T_Coculture,Universal_Immune_Sensitizer,False,False,False,0.27245473786063695,False
+MDM4,BRD-K79669418,probe,298,-0.0953,0.10053460851189443,0.0351,0.0981,True,-1.304,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.27245473786063695,False
+MAP2K1,selumetinib:navitoclax (8:1 mol/mol),probe,510,-0.0946,0.03270938936866267,0.313,0.5824,True,-1.83,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.11984720264678002,False
+PSMB2,SNX-2112:bortezomib (250:1 mol/mol),probe,564,-0.0946,0.024662550460374032,0.3727,0.5289,True,-5.901,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.10040056726605723,False
+BCL2L2,navitoclax:gemcitabine (1:1 mol/mol),probe,548,-0.0942,0.027507059208079943,0.4306,0.6975,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.10963785976928812,False
+CLTA,pitstop2,probe,393,-0.0937,0.06344614870880638,0.0291,0.0736,True,-2.044,CTL_Coculture,Neutral_or_Weak,False,False,False,0.19502238999082766,False
+TERT,navitoclax:MST-312 (1:1 mol/mol),probe,536,-0.0934,0.03062306622477214,0.2294,0.3529,True,-0.779,CTL_Coculture,Neutral_or_Weak,False,False,False,0.11501213857101994,False
+HDAC8,BRD-K51490254,probe,532,-0.0933,0.031375793695494536,0.0294,0.0793,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.11588801219787498,False
+HDAC8,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.0928,0.03433033230693807,0.2235,0.3716,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.12380545036675304,False
+ARAF,MLN2480,clinical,277,-0.0927,0.12388943919659653,0.061,0.1461,True,-1.374,InVivo_ICB,Neutral_or_Weak,False,False,False,0.30609693017768763,False
+AKT1,AT7867,probe,552,-0.0926,0.029643033577843206,0.1646,0.2785,True,-2.058,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.1140883141063209,False
+MDM2,serdemetan:SCH-529074 (1:1 mol/mol),probe,556,-0.0924,0.02934429269877242,0.1366,0.2246,True,-1.361,InVivo_ICB,Neutral_or_Weak,False,False,False,0.1140883141063209,False
+ASAH2,ceranib-2,probe,574,-0.092,0.027529156928969727,0.2541,0.4008,True,-0.848,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.10963785976928812,False
+PIK3CD,PI-103,probe,553,-0.0919,0.030636421191407057,0.2071,0.3889,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.11501213857101994,False
+XPO1,Compound 7d-cis,probe,498,-0.0903,0.04403310028809275,0.0964,0.2075,True,-1.145,CAR-T_Coculture,Immune_Resistance_Driver,False,False,False,0.15278151463595818,False
+NAMPT,GMX-1778,clinical,568,-0.0858,0.04089418202956107,0.1656,0.3411,True,-3.186,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.14519019666309277,False
+PSMB1,SNX-2112:bortezomib (250:1 mol/mol),probe,564,-0.0853,0.04281050760387702,0.3727,0.5289,True,-3.225,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.15042213764180148,False
+PLK1,BI-2536,clinical,575,-0.0844,0.043024672556934485,0.5186,0.8001,True,-0.396,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.15042213764180148,False
+STK33,BRD8899,probe,566,-0.0838,0.046186205920456254,0.0203,0.0621,True,0.184,CTL_Coculture,Neutral_or_Weak,False,False,False,0.15786031575797735,False
+APH1A,L-685458,probe,570,-0.0837,0.045663848308228415,0.0275,0.0805,True,-1.443,CTL_Coculture,Neutral_or_Weak,False,False,False,0.15724844003886176,False
+MAP2K2,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,-0.0828,0.05068173212243108,0.3742,0.5597,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.16820458921792342,False
+GSK3B,ML320,probe,553,-0.0825,0.052599003610641494,0.0553,0.1665,True,-6.251,Cytokine_TNFa,Context_Flip_Target,True,False,False,0.17123937287726637,False
+RARB,tretinoin:navitoclax (4:1 mol/mol),probe,517,-0.0824,0.06122655558461996,0.1663,0.3896,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.1907602888282717,False
+PIK3CD,TG-100-115,clinical,572,-0.0823,0.049274988315604805,0.0469,0.1047,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.1659407694746103,False
+MTOR,PI-103,probe,553,-0.0806,0.058082140662459134,0.2071,0.3889,True,-3.2,InVivo_ICB,PanEssential_Housekeeping,False,False,False,0.18473347516254365,False
+DOT1L,BRD-A02303741:navitoclax (2:1 mol/mol),probe,538,-0.0804,0.06240582985193196,0.119,0.3024,True,-9.554,Cytokine_TNFa,Context_Flip_Target,True,False,False,0.19312074373097862,False
+PSMB2,sirolimus:bortezomib (250:1 mol/mol),probe,574,-0.0803,0.05459760450311144,0.3346,0.551,True,-5.901,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.17609649903116226,False
+PSMD2,tanespimycin:bortezomib (250:1 mol/mol),probe,523,-0.0796,0.06888748241519999,0.2621,0.4155,True,-3.059,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.2075688614879052,False
+BRAF,navitoclax:PLX-4032 (1:1 mol/mol),probe,531,-0.0796,0.06691300921726276,0.1399,0.3624,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.20295469020865128,False
+EHMT1,UNC0638,probe,563,-0.0792,0.06043117898549155,0.0751,0.1659,True,-0.261,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.18957178065311733,False
+PSMB2,tanespimycin:bortezomib (250:1 mol/mol),probe,523,-0.0785,0.07275102041246609,0.2621,0.4155,True,-5.901,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.2161079302679985,False
+EHMT2,carboplatin:UNC0638 (2:1 mol/mol),probe,538,-0.0775,0.07234796357588823,0.0539,0.1457,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.2161079302679985,False
+HDAC2,JQ-1:vorinostat (2:1 mol/mol),probe,513,-0.0771,0.08091024777932483,0.2964,0.4329,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.23306222316308664,False
+HDAC2,BRD-A94377914,probe,294,-0.0761,0.19301179543129793,0.1318,0.2441,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.42479932072701954,False
+BCL2,navitoclax:gemcitabine (1:1 mol/mol),probe,548,-0.0761,0.07520480280528764,0.4306,0.6975,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.21799873218241608,False
+AKT2,AT7867,probe,552,-0.0759,0.074623322972593,0.1646,0.2785,True,-0.287,CTL_Coculture,Neutral_or_Weak,False,False,False,0.21799873218241608,False
+CNR2,GW-405833,probe,569,-0.0747,0.07505001690208547,0.1102,0.1831,True,-0.294,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.21799873218241608,False
+CHEK2,AZD7762,clinical,581,-0.0744,0.07313696330030516,0.4449,0.5983,True,-1.613,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.2161079302679985,False
+AKT1,selumetinib:MK-2206 (8:1 mol/mol),probe,538,-0.0733,0.08940858078474767,0.3008,0.491,True,-2.058,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.2519955621394734,False
+HDAC8,BRD-A94377914,probe,294,-0.0725,0.21492405916584023,0.1318,0.2441,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.4497779903423137,False
+HDAC1,BRD-K80183349,probe,559,-0.0711,0.09313497907237701,0.0713,0.1662,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.2585201237281738,False
+BCL2L2,tretinoin:navitoclax (4:1 mol/mol),probe,517,-0.0707,0.10847569760302803,0.1663,0.3896,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.2871784364288256,False
+TXN,PX-12,clinical,564,-0.0699,0.09718409412767046,0.0935,0.2125,False,,,,False,False,False,0.2665288329968447,False
+RARA,tretinoin:navitoclax (4:1 mol/mol),probe,517,-0.0698,0.11275583411691337,0.1663,0.3896,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.2917636837601487,False
+RARB,LE-135,probe,557,-0.0693,0.10246730697158593,0.0879,0.1815,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.27444459995898457,False
+BCL2,BRD-M00053801,probe,347,-0.0689,0.20020085558752695,0.0969,0.228,True,-2.39,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4337212350077016,False
+MAP2K2,selumetinib:MK-2206 (8:1 mol/mol),probe,538,-0.0678,0.11616887529037095,0.3008,0.491,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.29723656359212236,False
+HDAC1,BRD-K85133207,probe,552,-0.0677,0.11204803097333997,0.0447,0.1051,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.2915795351465324,False
+HDAC1,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.0674,0.12497844092407771,0.2235,0.3716,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.30609693017768763,False
+VCP,DBeQ,probe,560,-0.0673,0.11174539440458255,0.1934,0.2481,True,-4.27,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.2915795351465324,False
+APH1A,JQ-1:MK-0752 (1:1 mol/mol),probe,541,-0.0669,0.12018526961371018,0.2192,0.3917,True,-1.443,CTL_Coculture,Neutral_or_Weak,False,False,False,0.3024442499070289,False
+MAP2K2,selumetinib:JQ-1 (4:1 mol/mol),probe,552,-0.0668,0.11706055151886709,0.3842,0.6265,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.297854069975784,False
+CASP6,Compound 1541A,probe,532,-0.0656,0.13097943558373512,0.0226,0.0624,True,-0.45,CTL_Coculture,Neutral_or_Weak,False,False,False,0.3136341082015945,False
+EHMT1,carboplatin:UNC0638 (2:1 mol/mol),probe,538,-0.0656,0.12837350177416956,0.0539,0.1457,True,-0.261,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.3110849937172998,False
+RARA,selumetinib:tretinoin (2:1 mol/mol),probe,546,-0.0646,0.13147980081813568,0.2522,0.5072,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.3136341082015945,False
+CHEK1,AZD7762,clinical,581,-0.0633,0.1273960568834121,0.4449,0.5983,True,-2.613,CAR-T_Coculture,PanEssential_Housekeeping,False,False,False,0.31035847900320607,False
+HDAC1,apicidin,probe,563,-0.0626,0.13792456268442863,0.3321,0.5104,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.3263199096789451,False
+MAP2K2,selumetinib:piperlongumine (8:1 mol/mol),probe,534,-0.0626,0.14831765689364002,0.2261,0.4315,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.3448197302400362,False
+RARA,Ch-55,probe,568,-0.0623,0.13822284383780645,0.1177,0.2372,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.3263199096789451,False
+EIF4A2,CR-1-31B,probe,567,-0.0611,0.14630415831806406,0.5832,0.7944,True,-1.079,CTL_Coculture,Immune_Resistance_Driver,False,False,False,0.3436272026137095,False
+PSENEN,MK-0752,clinical,561,-0.0609,0.1494238769384347,0.0318,0.0918,True,-3.369,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.34563704867577316,False
+MDM2,BRD-K79669418,probe,298,-0.0608,0.29537737483363324,0.0351,0.0981,True,-1.361,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5326095971409608,False
+BRAF,erlotinib:PLX-4032 (2:1 mol/mol),probe,511,-0.0608,0.1701962495366646,0.1187,0.2488,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.38398956792015954,False
+HDAC1,JQ-1:vorinostat (2:1 mol/mol),probe,513,-0.0596,0.17775634366899107,0.2964,0.4329,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.3990804186294015,False
+BCL2L2,JQ-1:navitoclax (2:1 mol/mol),probe,544,-0.0595,0.1660590338130587,0.2702,0.4658,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.376510086566242,False
+CLK4,KH-CB19,probe,396,-0.0586,0.244476354213163,0.0183,0.0544,True,-1.034,CTL_Coculture,Neutral_or_Weak,False,False,False,0.48517905230371394,False
+AHR,VAF-347,probe,363,-0.0563,0.2843854305657867,0.0238,0.0681,True,-0.952,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5190691561743723,False
+BCL2L2,navitoclax:sorafenib (1:1 mol/mol),probe,515,-0.0563,0.2020566938563407,0.1774,0.3224,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4337212350077016,False
+BCL2L2,navitoclax:pluripotin (1:1 mol/mol),probe,554,-0.0561,0.18755320243924453,0.3904,0.5369,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.41698721707366015,False
+PIK3CB,ZSTK474,clinical,531,-0.0561,0.19674070973445754,0.2125,0.3728,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.42908211932562645,False
+DOT1L,BRD-A02303741,probe,528,-0.0554,0.2034370598923059,0.0204,0.0595,True,-9.554,Cytokine_TNFa,Context_Flip_Target,True,False,False,0.4337212350077016,False
+RARB,Ch-55,probe,568,-0.055,0.19034169625135322,0.1177,0.2372,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4211424970199023,False
+EHMT2,UNC0638,probe,563,-0.0548,0.19384947168547398,0.0751,0.1659,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.42479932072701954,False
+SIRT1,EX-527,clinical,534,-0.0543,0.21015130897553957,0.0216,0.0663,True,-0.566,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.44517516811629676,False
+PIK3CA,GSK1059615,clinical,383,-0.054,0.2916612699381027,0.2589,0.3595,True,-0.513,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5279875953820199,False
+USP10,spautin-1,probe,546,-0.0536,0.21092360585422792,0.1096,0.224,True,-0.659,InVivo_ICB,Immune_Resistance_Driver,False,False,False,0.44517516811629676,False
+DNMT1,decitabine:navitoclax (2:1 mol/mol),probe,557,-0.0526,0.21506851503267838,0.1923,0.4607,True,-1.097,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.4497779903423137,False
+RAF1,navitoclax:sorafenib (1:1 mol/mol),probe,515,-0.0523,0.23579334271852695,0.1774,0.3224,True,-2.462,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4783622381195756,False
+MAP2K2,selumetinib:tretinoin (2:1 mol/mol),probe,546,-0.0522,0.22309446162901234,0.2522,0.5072,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.4581940063950119,False
+PIK3CD,GSK1059615,clinical,383,-0.0508,0.3216272115939904,0.2589,0.3595,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5639999890970867,False
+MAP2K2,selumetinib:PLX-4032 (8:1 mol/mol),probe,551,-0.0505,0.23625682652618982,0.219,0.453,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.4783622381195756,False
+BCL2L10,ML258,probe,524,-0.0501,0.2526647179825787,0.0237,0.0626,True,-0.051,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4883750985206623,False
+HDAC1,BRD-A94377914,probe,294,-0.05,0.3928685269824904,0.1318,0.2441,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.622815783680615,False
+PIK3CD,XL765,clinical,549,-0.0496,0.2457675548787372,0.0285,0.0724,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.48517905230371394,False
+BCL2L2,vorinostat:navitoclax (4:1 mol/mol),probe,520,-0.0492,0.2629425528474508,0.2235,0.3716,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4955871983709154,False
+BCL2L2,navitoclax:MST-312 (1:1 mol/mol),probe,536,-0.0486,0.260920509231354,0.2294,0.3529,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4955871983709154,False
+PSMD2,SNX-2112:bortezomib (250:1 mol/mol),probe,564,-0.0484,0.25090548088474274,0.3727,0.5289,True,-3.059,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.4883750985206623,False
+AURKA,KW-2449,clinical,568,-0.0484,0.24910070642633794,0.1571,0.285,True,-2.275,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.4883750985206623,False
+PIK3CA,PI-103,probe,553,-0.0477,0.26237067647699924,0.2071,0.3889,True,-0.513,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4955871983709154,False
+HDAC3,apicidin,probe,563,-0.0466,0.26917510292109864,0.3321,0.5104,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.5020621472827775,False
+MDM2,SJ-172550,probe,559,-0.0453,0.28446803100385903,0.0142,0.0414,True,-1.361,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5190691561743723,False
+XIAP,navitoclax:birinapant (1:1 mol/mol),probe,561,-0.0448,0.2893111251832026,0.1917,0.4576,True,-5.287,CAR-T_Coculture,Universal_Immune_Sensitizer,False,False,False,0.525811489420265,False
+PSMB5,ISOX:bortezomib (250:1 mol/mol),probe,543,-0.0448,0.2977942401430226,0.2056,0.2808,True,-3.204,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.5330178204907705,False
+NR1D1,SR8278,probe,58,-0.0445,0.7400598214898597,0.0879,0.1773,True,-0.315,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8758330703936841,False
+HDAC3,BRD-K29313308,probe,553,-0.0438,0.3035474845907207,0.0515,0.1191,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.5409523266247085,False
+HDAC2,BRD-K11533227,probe,507,-0.0438,0.32483876267294187,0.0632,0.1453,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.5639999890970867,False
+MET,crizotinib:PLX-4032 (2:1 mol/mol),probe,565,-0.0432,0.3050499212642989,0.1993,0.2991,True,-0.05,CTL_Coculture,Neutral_or_Weak,False,False,False,0.541522728445926,False
+HDAC3,BRD-A94377914,probe,294,-0.0428,0.4642828572598794,0.1318,0.2441,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.6923258846365131,False
+S1PR3,ML006,probe,530,-0.0423,0.3310687205918017,0.0492,0.1176,True,-1.016,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5651431668990743,False
+CDC25B,NSC95397,probe,505,-0.0421,0.3452153039615201,0.0778,0.1757,True,-1.803,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5791524147046747,False
+EHMT2,UNC0321,probe,557,-0.0415,0.32779669896913854,0.0159,0.051,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5639999890970867,False
+CDK9,SNS-032,clinical,517,-0.0413,0.3480911108154877,0.3674,0.5599,True,-1.06,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.5797299227399758,False
+SIRT1,SRT-1720,probe,522,-0.0408,0.3519956381404029,0.0541,0.1324,True,-0.566,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.5841087038706686,False
+ABCG2,Ko-143,probe,557,-0.0406,0.3388743296964327,0.0754,0.1521,True,-1.584,InVivo_ICB,Neutral_or_Weak,False,False,False,0.572710121774783,False
+PSEN1,JQ-1:MK-0752 (1:1 mol/mol),probe,541,-0.0405,0.34668039920972293,0.2192,0.3917,True,-1.88,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5794876745914347,False
+HDAC1,Merck60,probe,575,-0.0405,0.33192906527478383,0.1435,0.2974,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.5651431668990743,False
+BCL2L2,navitoclax:piperlongumine (1:1 mol/mol),probe,524,-0.0395,0.36639068337067915,0.1859,0.3737,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5971776974511426,False
+KDM1A,CBB-1007,probe,276,-0.0393,0.5151015508961904,0.0316,0.0774,True,-1.543,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7258969548014006,False
+CERK,NVP-231,probe,541,-0.0389,0.3663498436807654,0.1732,0.2912,True,-0.971,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5971776974511426,False
+BCL2L2,navitoclax:PLX-4032 (1:1 mol/mol),probe,531,-0.0381,0.3807340111741657,0.1399,0.3624,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.6140006236541123,False
+BCL2L2,navitoclax:birinapant (1:1 mol/mol),probe,561,-0.0367,0.3854808201296025,0.1917,0.4576,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.619474440769677,False
+DOT1L,BRD-A02303741:carboplatin (1:1 mol/mol),probe,557,-0.0364,0.3918161714276277,0.0366,0.0955,True,-9.554,Cytokine_TNFa,Context_Flip_Target,True,False,False,0.622815783680615,False
+TGFBR1,SB-431542,probe,556,-0.0363,0.3929994792220475,0.0356,0.0921,True,-1.884,CTL_Coculture,Neutral_or_Weak,False,False,False,0.622815783680615,False
+NFE2L2,ML334 diastereomer,probe,404,-0.036,0.47079086435651574,0.0079,0.0216,True,-1.232,CTL_Coculture,Immune_Resistance_Driver,False,False,False,0.695555535081562,False
+EIF4A2,SR-II-138A,probe,582,-0.0356,0.3914811732607042,0.4878,0.6996,True,-1.079,CTL_Coculture,Immune_Resistance_Driver,False,False,False,0.622815783680615,False
+ARG1,BEC,probe,168,-0.0347,0.6549996672195282,0.0245,0.0746,True,-0.851,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8264183129105893,False
+EHMT2,QW-BI-011,probe,165,-0.0333,0.6714902233858713,0.0267,0.0823,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8379905240074361,False
+HDAC3,selumetinib:vorinostat (8:1 mol/mol),probe,507,-0.0332,0.45545858191512667,0.2937,0.4887,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.6923258846365131,False
+BCL2L2,selumetinib:navitoclax (8:1 mol/mol),probe,510,-0.0328,0.4603155058299043,0.313,0.5824,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.6923258846365131,False
+KDM6A,GSK-J4,probe,63,-0.0325,0.8006752893674087,0.2151,0.3537,True,-3.699,Cytokine_IFNg,Context_Flip_Target,True,False,True,0.8983568492992969,False
+MAP3K8,cyanoquinoline 11,clinical,301,-0.0325,0.5741288381781405,0.1017,0.1796,True,-1.414,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7690498476622777,False
+PIK3CG,TG-100-115,clinical,572,-0.0324,0.4392405646064005,0.0469,0.1047,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.6839720941496585,False
+EZH2,BRD1835,probe,555,-0.0323,0.4475692327953409,0.0438,0.105,True,-2.474,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.6901909381153741,False
+AHR,StemRegenin 1,probe,565,-0.032,0.44737713349868047,0.1025,0.1743,True,-0.952,CTL_Coculture,Neutral_or_Weak,False,False,False,0.6901909381153741,False
+HDAC2,BRD-K66532283,probe,541,-0.0315,0.46430076240784424,0.0985,0.2071,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.6923258846365131,False
+RARB,BMS-195614,probe,553,-0.0312,0.4634372096241962,0.0341,0.0763,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.6923258846365131,False
+AURKB,alisertib:navitoclax (2:1 mol/mol),probe,489,-0.0311,0.49260481024413316,0.3048,0.5407,True,-1.818,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7130590735770503,False
+AURKA,alisertib:navitoclax (2:1 mol/mol),probe,489,-0.031,0.49353652035791473,0.3048,0.5407,True,-2.275,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.7130590735770503,False
+HDAC2,Merck60,probe,575,-0.0307,0.46302959661477416,0.1435,0.2974,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.6923258846365131,False
+CXCR2,SB-225002,probe,580,-0.0304,0.46507875101977847,0.1587,0.2818,True,-2.073,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.6923258846365131,False
+HDAC6,BRD-K51490254,probe,532,-0.0295,0.49720079940034156,0.0294,0.0793,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.7155774373729809,False
+MAP2K2,selumetinib:BRD-A02303741 (4:1 mol/mol),probe,563,-0.0293,0.4883017960809536,0.225,0.4723,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7130590735770503,False
+MDM2,HLI 373,probe,556,-0.0288,0.4984043723187356,0.0777,0.1371,True,-1.361,InVivo_ICB,Neutral_or_Weak,False,False,False,0.7155774373729809,False
+PIK3CD,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,-0.0277,0.5134160293634311,0.3742,0.5597,True,-0.566,CTL_Coculture,Neutral_or_Weak,False,False,False,0.725754757556949,False
+PLAUR,IPR-456,probe,572,-0.0277,0.5079135059454383,0.0435,0.0843,True,-2.871,CAR-T_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.7201993366037484,False
+MAP2K2,selumetinib:UNC0638 (4:1 mol/mol),probe,565,-0.0269,0.5234529005624555,0.2331,0.448,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7328039465184061,False
+TTK,AZ-3146,probe,530,-0.0266,0.5415448123800781,0.0715,0.1787,True,-1.022,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7493278672811957,False
+KIF11,SB-743921,clinical,569,-0.0265,0.5280266202532745,0.5842,0.9059,True,-2.147,InVivo_ICB,Neutral_or_Weak,False,False,False,0.7328369456848476,False
+PSMB1,tanespimycin:bortezomib (250:1 mol/mol),probe,523,-0.026,0.553682260288703,0.2621,0.4155,True,-3.225,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.7601189929721008,False
+NCSTN,JQ-1:MK-0752 (1:1 mol/mol),probe,541,-0.0254,0.5559822328507724,0.2192,0.3917,True,-4.807,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,True,0.7601189929721008,False
+IKBKB,PF-184,probe,547,-0.0246,0.5651170177731023,0.1409,0.2447,True,-15.0,Cytokine_TNFa,FriendlyFire_Mine,False,True,False,0.7650626101458924,False
+TRPV4,HC-067047,probe,550,-0.0245,0.5659287373972817,0.0648,0.1258,True,-0.712,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7650626101458924,False
+RIPK1,necrostatin-1,probe,538,-0.0239,0.5809277065095865,0.0644,0.1448,True,-9.636,Cytokine_TNFa,Universal_Immune_Sensitizer,False,False,True,0.7719966761455417,False
+NR1D1,GSK4112,probe,579,-0.0237,0.5684597705510208,0.0223,0.0606,True,-0.315,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7657487497422574,False
+PICK1,FSC231,probe,165,-0.0236,0.7632769606538259,0.0142,0.0482,True,-1.349,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8836037169134144,False
+MAP2K2,PD318088,probe,568,-0.0236,0.5743161430513142,0.2116,0.452,True,-1.65,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7690498476622777,False
+ATM,KU-60019,probe,576,-0.0222,0.5955993956494939,0.0964,0.1815,True,-1.641,InVivo_ICB,Neutral_or_Weak,False,False,False,0.7799426613072733,False
+KDR,navitoclax:sorafenib (1:1 mol/mol),probe,515,-0.0218,0.6211886057540348,0.1774,0.3224,True,-0.967,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8059614204967362,False
+TP53,PRIMA-1-Met,probe,276,-0.0211,0.7276471503272876,0.0366,0.1033,False,,,,False,False,False,0.8633740799220148,False
+ARG2,BEC,probe,168,-0.0209,0.7875899362029553,0.0245,0.0746,True,-1.701,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8906572611875395,False
+CLK1,KH-CB19,probe,396,-0.0206,0.6826761974239959,0.0183,0.0544,True,-0.877,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8427646857687064,False
+DNMT1,decitabine:carboplatin (1:1 mol/mol),probe,567,-0.0199,0.6359655845431633,0.1039,0.2807,True,-1.097,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8181804430358675,False
+MEN1,MI-2,probe,272,-0.0198,0.7455932280683755,0.0646,0.1295,True,-12.664,Cytokine_TNFa,FriendlyFire_Mine,True,True,False,0.8801074702456597,False
+TERT,piperlongumine:MST-312 (1:1 mol/mol),probe,517,-0.0193,0.6609337815573715,0.1491,0.2304,True,-0.779,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8293360875432223,False
+HDAC3,JQ-1:vorinostat (2:1 mol/mol),probe,513,-0.0182,0.6814668631845555,0.2964,0.4329,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.8427646857687064,False
+PIK3CG,PIK-93,probe,558,-0.0181,0.6689647729926586,0.1768,0.2833,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8371198525427257,False
+EHMT2,JQ-1:UNC0638 (2:1 mol/mol),probe,517,-0.0174,0.6934806907964952,0.2145,0.388,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.848155193395343,False
+HDAC3,Repligen 136,probe,462,-0.0172,0.7116233021412562,0.045,0.1257,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.8599563915057926,False
+EHMT1,JQ-1:UNC0638 (2:1 mol/mol),probe,517,-0.017,0.6994994641106693,0.2145,0.388,True,-0.261,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.8497897999010253,False
+HDAC1,BRD-K66532283,probe,541,-0.0163,0.7047113880569142,0.0985,0.2071,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.8538566553705469,False
+DOT1L,selumetinib:BRD-A02303741 (4:1 mol/mol),probe,563,-0.0153,0.7166225486303828,0.225,0.4723,True,-9.554,Cytokine_TNFa,Context_Flip_Target,True,False,False,0.8603007375866446,False
+APH1A,MK-0752,clinical,561,-0.0151,0.7213001817320339,0.0318,0.0918,True,-1.443,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8603007375866446,False
+SIRT1,salermide,probe,340,-0.0148,0.7859011059769961,0.0999,0.2289,True,-0.566,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8906572611875395,False
+USP7,HBX-41108,probe,407,-0.0146,0.7691802364656494,0.1653,0.264,True,-3.524,CTL_Coculture,PanEssential_Housekeeping,False,False,False,0.8849125797553502,False
+HDAC1,BRD-K24690302,probe,567,-0.0135,0.7476107946551206,0.0505,0.1152,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.8802204214705532,False
+BCL2L2,UNC0638:navitoclax (1:1 mol/mol),probe,513,-0.0134,0.7618602274606056,0.1046,0.2682,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8836037169134144,False
+PSMD1,tanespimycin:bortezomib (250:1 mol/mol),probe,523,-0.0131,0.7642271339096198,0.2621,0.4155,True,-1.567,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8836037169134144,False
+ACAT1,CI-976,probe,496,-0.013,0.7728494146334937,0.0417,0.1356,True,-1.0,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8849125797553502,False
+ATM,ETP-46464,probe,352,-0.0129,0.8087815766172632,0.1492,0.2915,True,-1.641,InVivo_ICB,Neutral_or_Weak,False,False,False,0.9023902288897974,False
+RASAL1,navitoclax:pluripotin (1:1 mol/mol),probe,554,-0.0123,0.7718252778076828,0.3904,0.5369,True,-1.022,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8849125797553502,False
+USP13,NSC632839,probe,573,-0.0117,0.779632118366482,0.1865,0.2966,True,-0.536,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8883551810530288,False
+BCL2L1,doxorubicin:navitoclax (2:1 mol/mol),probe,525,-0.0113,0.795635744887252,0.4733,0.6458,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.8975398304393138,False
+TYMS,navitoclax:gemcitabine (1:1 mol/mol),probe,548,-0.0101,0.8132791434235909,0.4306,0.6975,True,-2.403,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.9040821545825355,False
+PSENEN,JQ-1:MK-0752 (1:1 mol/mol),probe,541,-0.0093,0.828357868494538,0.2192,0.3917,True,-3.369,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.9158093634331206,False
+HDAC6,vorinostat:carboplatin (1:1 mol/mol),probe,555,-0.009,0.8318268453890353,0.1345,0.2538,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.9158093634331206,False
+CLTCL1,pitstop2,probe,393,-0.0089,0.8605948859196992,0.0291,0.0736,False,,,,False,False,False,0.9274175476499347,False
+MAPK1,navitoclax:pluripotin (1:1 mol/mol),probe,554,-0.0085,0.8413088947102565,0.3904,0.5369,True,-7.075,CTL_Coculture,Moderate_Immune_Sensitizer,False,False,False,0.9196168825233829,False
+CDK17,SNS-032,clinical,517,-0.0082,0.8532869867378541,0.3674,0.5599,True,-1.977,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.9249744920552806,False
+NCSTN,L-685458,probe,570,-0.0077,0.854288668426602,0.0275,0.0805,True,-4.807,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,True,0.9249744920552806,False
+PLA2G4B,AA-COCF3,probe,559,-0.0065,0.8772581351371489,0.1209,0.227,True,-1.348,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9409466648543658,False
+CDK7,SNS-032,clinical,517,-0.0061,0.8894918829280818,0.3674,0.5599,True,-0.399,InVivo_ICB,Immune_Resistance_Driver,False,False,False,0.9496207048509592,False
+RRM1,navitoclax:gemcitabine (1:1 mol/mol),probe,548,-0.0061,0.8869292282025056,0.4306,0.6975,True,-2.158,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.949097164758756,False
+RARG,selumetinib:tretinoin (2:1 mol/mol),probe,546,-0.0056,0.8970276661645868,0.2522,0.5072,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.9532219747178208,False
+TOP1,SN-38,probe,488,-0.0053,0.906564023380036,0.2763,0.5087,True,-3.713,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.9587239711964413,False
+PSEN1,L-685458,probe,570,-0.0048,0.90967730418874,0.0275,0.0805,True,-1.88,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9587239711964413,False
+PIK3CB,PI-103,probe,553,-0.0037,0.9303493239796297,0.2071,0.3889,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.972831028270937,False
+PIK3CB,GSK1059615,clinical,383,-0.0033,0.9479543790199225,0.2589,0.3595,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.9867343308889194,False
+HDAC1,BRD-K11533227,probe,507,-0.0026,0.9534551027509899,0.0632,0.1453,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.9879693146152791,False
+P2RX7,A-804598,probe,384,-0.0023,0.9634586880889735,0.0297,0.0765,True,-1.28,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9885645333580501,False
+EIF4E,SR-II-138A,probe,582,-0.0021,0.9598352275780219,0.4878,0.6996,True,-1.303,InVivo_ICB,Immune_Resistance_Driver,False,False,False,0.9885645333580501,False
+IDH1,BRD-A05715709,probe,259,-0.0021,0.9731651433771435,0.021,0.0597,True,-2.848,Cytokine_TNFa,Moderate_Immune_Sensitizer,False,False,False,0.9909152532618979,False
+KEAP1,ML334 diastereomer,probe,404,-0.0018,0.9711769539406054,0.0079,0.0216,True,-13.559,Cytokine_TNFa,Moderate_Immune_Sensitizer,False,False,False,0.9909152532618979,False
+EHMT2,BIX-01294,probe,563,-0.0014,0.9736066898861442,0.1137,0.2062,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.9909152532618979,False
+PSEN1,RO4929097,clinical,268,-0.0012,0.9850242188427523,0.0355,0.0985,True,-1.88,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9958964508388091,False
+RARA,tretinoin:carboplatin (2:1 mol/mol),probe,543,-0.001,0.9821455908431833,0.0627,0.1755,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.995182921695084,False
+HSP90AA1,tanespimycin:bortezomib (250:1 mol/mol),probe,523,-0.0005,0.9910811883248726,0.2621,0.4155,True,-0.558,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.9995166921682541,False
+EHMT1,UNC0638:navitoclax (1:1 mol/mol),probe,513,-0.0,0.9995166921682541,0.1046,0.2682,True,-0.261,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.9995166921682541,False
+BCL2L2,decitabine:navitoclax (2:1 mol/mol),probe,557,-0.0,0.9991258068439117,0.1923,0.4607,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9995166921682541,False
+MTOR,GSK1059615,clinical,383,0.0,0.9992852669473904,0.2589,0.3595,True,-3.2,InVivo_ICB,PanEssential_Housekeeping,False,False,False,0.9995166921682541,False
+SPHK1,PF-543,probe,568,0.0003,0.9946858947086641,0.0671,0.1348,True,-0.251,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9995166921682541,False
+SIRT1,salermide:PLX-4032 (12:1 mol/mol),probe,516,0.0011,0.9797753293773164,0.0507,0.14,True,-0.566,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.994982485265656,False
+TACC3,KHS101,probe,536,0.0019,0.9648217170546908,0.178,0.2549,True,-1.602,InVivo_ICB,Neutral_or_Weak,False,False,False,0.9885645333580501,False
+PKM,ML083,probe,555,0.0019,0.9641056521684574,0.0286,0.0804,True,-4.929,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.9885645333580501,False
+HDAC8,selumetinib:vorinostat (8:1 mol/mol),probe,507,0.0023,0.9596061005464356,0.2937,0.4887,True,-2.883,Cytokine_TNFa,Dual_Benefit_Sensitizer,False,False,False,0.9885645333580501,False
+EIF4G1,CR-1-31B,probe,567,0.0026,0.9501371622818416,0.5832,0.7944,True,-1.116,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9867637649094864,False
+KIT,Ki8751,probe,517,0.0032,0.9414297358939463,0.0757,0.1924,True,-0.687,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.9821749864223859,False
+PIK3CG,PI-103,probe,553,0.0038,0.9282351349491542,0.2071,0.3889,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.972831028270937,False
+BCL2L2,BRD-A02303741:navitoclax (2:1 mol/mol),probe,538,0.004,0.9266214803527313,0.119,0.3024,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.972831028270937,False
+HSPA1L,pifithrin-mu,probe,566,0.0047,0.9105784442586288,0.0391,0.0944,True,-0.595,InVivo_ICB,Neutral_or_Weak,False,False,False,0.9587239711964413,False
+PSEN1,MK-0752,clinical,561,0.005,0.9052220596905474,0.0318,0.0918,True,-1.88,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9587239711964413,False
+PIK3CG,ZSTK474,clinical,531,0.007,0.8720999694301713,0.2125,0.3728,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9376098262887758,False
+SIRT2,salermide,probe,340,0.0071,0.8963655153684918,0.0999,0.2289,True,-0.565,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.9532219747178208,False
+EIF4G1,SR-II-138A,probe,582,0.0073,0.8597977717109847,0.4878,0.6996,True,-1.116,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9274175476499347,False
+PLD1,VU0155056,probe,573,0.0077,0.8541245288496241,0.0367,0.0844,True,-0.404,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.9249744920552806,False
+HSPA1L,VER-155008,probe,577,0.0079,0.8497663886541351,0.0845,0.1565,True,-0.595,InVivo_ICB,Neutral_or_Weak,False,False,False,0.9249744920552806,False
+KDR,Ki8751,probe,517,0.0088,0.8410545317364619,0.0757,0.1924,True,-0.967,CTL_Coculture,Neutral_or_Weak,False,False,False,0.9196168825233829,False
+USP14,IU1,probe,552,0.0091,0.8317438329714055,0.0337,0.0769,True,-2.978,Cytokine_TNFa,Moderate_Immune_Sensitizer,False,False,False,0.9158093634331206,False
+PSMB5,tanespimycin:bortezomib (250:1 mol/mol),probe,523,0.0106,0.8097868647897526,0.2621,0.4155,True,-3.204,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.9023902288897974,False
+RARG,BMS-195614,probe,553,0.0118,0.7815899144085178,0.0341,0.0763,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8883551810530288,False
+RARG,CD-1530,probe,452,0.012,0.7983841998347618,0.0948,0.2141,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8983568492992969,False
+ACER3,ceranib-2,probe,574,0.0125,0.7659185057087893,0.2541,0.4008,True,-1.157,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8836037169134144,False
+PSMB5,sirolimus:bortezomib (250:1 mol/mol),probe,574,0.0128,0.7593831979981883,0.3346,0.551,True,-3.204,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.8836037169134144,False
+HDAC3,vorinostat:navitoclax (4:1 mol/mol),probe,520,0.0131,0.7649220971455539,0.2235,0.3716,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.8836037169134144,False
+EZH2,BRD-K42260513,probe,266,0.0133,0.8288723470822182,0.0339,0.0967,True,-2.474,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.9158093634331206,False
+EIF4E,CR-1-31B,probe,567,0.0133,0.7515474643937123,0.5832,0.7944,True,-1.303,InVivo_ICB,Immune_Resistance_Driver,False,False,False,0.8806495526107084,False
+EP300,BRD8958,probe,545,0.0136,0.751820906268094,0.0173,0.0595,True,-2.122,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8806495526107084,False
+LRRK2,LRRK2-IN-1,probe,403,0.0138,0.7816749737213332,0.1432,0.2701,True,-0.247,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.8883551810530288,False
+FAAH,AA-COCF3,probe,559,0.0152,0.7203875991517985,0.1209,0.227,True,-0.896,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8603007375866446,False
+NR0B2,3-Cl-AHPC,probe,519,0.0155,0.7243956119055694,0.2559,0.418,True,-1.08,CTL_Coculture,Neutral_or_Weak,False,False,False,0.861748546111041,False
+TP53,SCH-529074,probe,519,0.0158,0.7198965994140598,0.1487,0.2142,False,,,,False,False,False,0.8603007375866446,False
+HDAC2,selumetinib:vorinostat (8:1 mol/mol),probe,507,0.016,0.7194556859054235,0.2937,0.4887,True,-3.099,CAR-T_Coculture,Hidden_Context_Gem,False,False,True,0.8603007375866446,False
+PSMD1,sirolimus:bortezomib (250:1 mol/mol),probe,574,0.0167,0.6892412544549678,0.3346,0.551,True,-1.567,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.8463069558723196,False
+HDAC6,ISOX:bortezomib (250:1 mol/mol),probe,543,0.0169,0.6944502129328682,0.2056,0.2808,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.848155193395343,False
+BRDT,JQ-1:UNC0638 (2:1 mol/mol),probe,517,0.0172,0.696858852836731,0.2145,0.388,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.84883338989155,False
+TNKS,JW-55,probe,141,0.0172,0.8393095918069655,0.0463,0.1088,True,-0.873,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.9196168825233829,False
+SIRT2,AGK-2,probe,553,0.0177,0.6782178232845334,0.0321,0.0849,True,-0.565,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.8417988158924561,False
+RORC,SR1001,probe,560,0.0177,0.6762094552469798,0.019,0.0489,True,-0.708,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8415867676715131,False
+PDGFRA,Ki8751,probe,517,0.0179,0.6848884077787452,0.0757,0.1924,True,-1.363,InVivo_ICB,Immune_Resistance_Driver,False,False,False,0.8432228246308207,False
+PIK3CB,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,0.019,0.6535872479660698,0.3742,0.5597,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8264183129105893,False
+NCEH1,JW-480,probe,563,0.0192,0.6499221963199864,0.0281,0.0727,True,-0.9,InVivo_ICB,Neutral_or_Weak,False,False,False,0.8258365887800909,False
+PIK3CB,XL765,clinical,549,0.0196,0.6467179126120526,0.0285,0.0724,True,-1.38,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8258365887800909,False
+BRDT,selumetinib:JQ-1 (4:1 mol/mol),probe,552,0.0198,0.6425368830121633,0.3842,0.6265,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.8243190263853524,False
+SCARB1,ML312,probe,159,0.02,0.8022444352912935,0.0174,0.0608,True,-1.051,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8983568492992969,False
+BRDT,JQ-1:vorinostat (2:1 mol/mol),probe,513,0.02,0.6509323330777572,0.2964,0.4329,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.8258365887800909,False
+DNMT1,selumetinib:decitabine (4:1 mol/mol),probe,512,0.0214,0.6293864390732724,0.2524,0.5173,True,-1.097,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8119971523818557,False
+TP53,pifithrin-mu,probe,566,0.0214,0.6121614811775162,0.0391,0.0944,False,,,,False,False,False,0.7965055635775637,False
+WRN,NSC19630,probe,403,0.0221,0.6583279765071155,0.0529,0.1285,True,-1.935,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8283357506600519,False
+PLA2G4A,AA-COCF3,probe,559,0.0221,0.6013406860513295,0.1209,0.227,True,-0.911,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7846553681239571,False
+TGFBR1,SB-525334,probe,567,0.0228,0.5876111500057108,0.0826,0.1731,True,-1.884,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7733503066167114,False
+BRDT,JQ-1:carboplatin (1:1 mol/mol),probe,544,0.0228,0.5960260512173486,0.2234,0.4054,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.7799426613072733,False
+F2R,SCH-79797,probe,575,0.0234,0.5759478116772079,0.3267,0.451,True,-0.837,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.7690498476622777,False
+PIK3CG,selumetinib:GDC-0941 (4:1 mol/mol),probe,558,0.0234,0.581525880502646,0.3742,0.5597,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7719966761455417,False
+CASP3,Compound 1541A,probe,532,0.0237,0.585093090724071,0.0226,0.0624,True,-0.378,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.7733503066167114,False
+TASP1,NSC48300,probe,576,0.0242,0.5623596846999175,0.0734,0.1807,True,-1.984,InVivo_ICB,Neutral_or_Weak,False,False,False,0.7650626101458924,False
+BRDT,JQ-1:navitoclax (2:1 mol/mol),probe,544,0.0246,0.5662799668983789,0.2702,0.4658,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.7650626101458924,False
+PIK3CG,GSK1059615,clinical,383,0.0247,0.6292480606105948,0.2589,0.3595,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.8119971523818557,False
+HDAC3,vorinostat:carboplatin (1:1 mol/mol),probe,555,0.0251,0.55533435158806,0.1345,0.2538,True,-3.417,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.7601189929721008,False
+HSP90AA1,SNX-2112:bortezomib (250:1 mol/mol),probe,564,0.0251,0.5522679231065892,0.3727,0.5289,True,-0.558,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.7601189929721008,False
+TERT,BIBR-1532,probe,565,0.0268,0.5248028263275921,0.0757,0.1608,True,-0.779,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7328039465184061,False
+PLA2G4C,AA-COCF3,probe,559,0.027,0.5246928108804216,0.1209,0.227,True,0.117,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7328039465184061,False
+CLTC,pitstop2,probe,393,0.0276,0.58599393485713,0.0291,0.0736,True,-4.22,Cytokine_TNFa,PanEssential_Housekeeping,False,True,False,0.7733503066167114,False
+CDKL5,SNS-032,clinical,517,0.0278,0.5275424943492831,0.3674,0.5599,True,-1.092,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7328369456848476,False
+USP13,spautin-1,probe,546,0.0287,0.5033380003961001,0.1096,0.224,True,-0.536,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.7181582684779247,False
+HNF4A,BRD-K28456706,probe,552,0.0287,0.5010896329433467,0.0542,0.1496,True,-1.551,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7171845371501651,False
+RARA,BMS-195614,probe,553,0.0299,0.4831064434345761,0.0341,0.0763,True,-1.988,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.7091754842725508,False
+ACER2,ceranib-2,probe,574,0.0303,0.468549379120089,0.2541,0.4008,True,-0.288,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.6944841930000024,False
+IKBKB,TPCA-1,probe,580,0.0304,0.46436731243240015,0.1422,0.25,True,-15.0,Cytokine_TNFa,FriendlyFire_Mine,False,True,False,0.6923258846365131,False
+CDK16,SNS-032,clinical,517,0.0304,0.4904457261947731,0.3674,0.5599,True,-0.844,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.7130590735770503,False
+STAT3,NSC 74859,probe,513,0.0305,0.49078005438271677,0.0278,0.0754,True,-1.714,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.7130590735770503,False
+PKM,ML203,probe,555,0.031,0.4655815992752097,0.0267,0.0769,True,-4.929,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.6923258846365131,False
+ASAH1,ceranib-2,probe,574,0.0313,0.45464678835049366,0.2541,0.4008,True,-2.005,InVivo_ICB,Neutral_or_Weak,False,False,False,0.6923258846365131,False
+DCLK1,LRRK2-IN-1,probe,403,0.0331,0.5071207518537997,0.1432,0.2701,True,-0.889,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7201993366037484,False
+MEN1,MI-1,probe,512,0.0335,0.449981784818664,0.0166,0.0495,True,-12.664,Cytokine_TNFa,FriendlyFire_Mine,True,True,False,0.6915827431105641,False
+HDAC6,ISOX,probe,546,0.0342,0.42511611820981554,0.2023,0.3064,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.6667917196578613,False
+CDC25C,NSC95397,probe,505,0.0348,0.43482782955736465,0.0778,0.1757,True,-0.477,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.6796967438132184,False
+HDAC6,selumetinib:vorinostat (8:1 mol/mol),probe,507,0.0367,0.40948751053950827,0.2937,0.4887,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.644485497687611,False
+CUL1,SMER-3,probe,440,0.0369,0.44054971129726916,0.2874,0.4496,True,-2.423,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.6839720941496585,False
+SIRT2,salermide:PLX-4032 (12:1 mol/mol),probe,516,0.0375,0.39571222078988477,0.0507,0.14,True,-0.565,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.6249524038681629,False
+FLT3,KW-2449,clinical,568,0.0382,0.3637435518649599,0.1571,0.285,True,-0.424,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5971776974511426,False
+UGCG,PDMP,probe,541,0.0386,0.3696443120264362,0.0996,0.1558,True,-1.881,CAR-T_Coculture,Immune_Resistance_Driver,False,False,False,0.5982229502053279,False
+BRAF,navitoclax:sorafenib (1:1 mol/mol),probe,515,0.0398,0.3677187934118089,0.1774,0.3224,True,-1.438,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5972170474560584,False
+RARB,AC55649,probe,560,0.0403,0.34161876154462634,0.0275,0.0714,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5752257087773487,False
+TP53,SJ-172550,probe,559,0.0415,0.3275207096395889,0.0142,0.0414,False,,,,False,False,False,0.5639999890970867,False
+RRM1,tanespimycin:gemcitabine (1:1 mol/mol),probe,556,0.0425,0.31660017537096036,0.3621,0.6274,True,-2.158,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.5577033858457686,False
+BCL2L2,BRD-K27188169:navitoclax (2:1 mol/mol),probe,273,0.0427,0.482541146417678,0.0871,0.2573,True,0.062,CTL_Coculture,Neutral_or_Weak,False,False,False,0.7091754842725508,False
+RARG,tretinoin:navitoclax (4:1 mol/mol),probe,517,0.043,0.32863391128303,0.1663,0.3896,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.5639999890970867,False
+HDAC6,JQ-1:vorinostat (2:1 mol/mol),probe,513,0.0432,0.32879475346926235,0.2964,0.4329,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5639999890970867,False
+SPHK1,SKI-II,probe,536,0.0434,0.31554394025497007,0.0362,0.0912,True,-0.251,CTL_Coculture,Neutral_or_Weak,False,False,False,0.5577033858457686,False
+HDAC6,vorinostat:navitoclax (4:1 mol/mol),probe,520,0.0457,0.2979313581782473,0.2235,0.3716,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5330178204907705,False
+KLF5,CID-5951923,probe,562,0.0461,0.2756725889062036,0.0254,0.0673,True,-3.811,CTL_Coculture,Hidden_Context_Gem,False,False,False,0.5070604245744629,False
+HSP90AA1,docetaxel:tanespimycin (2:1 mol/mol),probe,571,0.0462,0.27002887452449337,0.5842,0.859,True,-0.558,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5020621472827775,False
+ACER1,ceranib-2,probe,574,0.0467,0.2640901510985115,0.2541,0.4008,True,-0.678,InVivo_ICB,Neutral_or_Weak,False,False,False,0.4957102016521241,False
+BAX,BRD-K07442505,probe,565,0.0478,0.256847177874562,0.0294,0.0726,True,-1.856,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.49220086806087615,False
+TOP2A,doxorubicin:navitoclax (2:1 mol/mol),probe,525,0.0482,0.270762773752939,0.4733,0.6458,True,-3.838,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.5020621472827775,False
+RARB,selumetinib:tretinoin (2:1 mol/mol),probe,546,0.0483,0.2602315550800041,0.2522,0.5072,True,-0.569,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4955871983709154,False
+ATR,ETP-46464,probe,352,0.0484,0.36532809812298705,0.1492,0.2915,True,-1.131,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5971776974511426,False
+CMPK1,tanespimycin:gemcitabine (1:1 mol/mol),probe,556,0.0486,0.2528274817968049,0.3621,0.6274,True,-2.473,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4883750985206623,False
+PIK3CG,XL765,clinical,549,0.0491,0.250950984621095,0.0285,0.0724,True,-0.282,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4883750985206623,False
+HDAC6,apicidin,probe,563,0.0496,0.23973838212219833,0.3321,0.5104,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.48157973250862646,False
+HSP90B1,SNX-2112:bortezomib (250:1 mol/mol),probe,564,0.0505,0.23143995117908525,0.3727,0.5289,True,-3.207,Cytokine_IFNg,Dual_Benefit_Sensitizer,False,False,True,0.47321204303580827,False
+NOTCH1,BRD-K55473186,probe,366,0.0506,0.33446250098464947,0.0285,0.0698,True,-0.796,InVivo_ICB,Neutral_or_Weak,False,False,False,0.5673475016702573,False
+FLT3,navitoclax:sorafenib (1:1 mol/mol),probe,515,0.0512,0.24567407053918944,0.1774,0.3224,True,-0.424,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.48517905230371394,False
+CASP7,Compound 1541A,probe,532,0.0513,0.23709220098939665,0.0226,0.0624,True,-0.341,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.4783622381195756,False
+EHMT2,UNC0638:navitoclax (1:1 mol/mol),probe,513,0.0514,0.24558485135455937,0.1046,0.2682,True,-1.522,InVivo_ICB,Neutral_or_Weak,False,False,False,0.48517905230371394,False
+ATM,KU-55933,probe,564,0.0518,0.21966784401865017,0.0859,0.1536,True,-1.641,InVivo_ICB,Neutral_or_Weak,False,False,False,0.4531886151375756,False
+DIABLO,navitoclax:birinapant (1:1 mol/mol),probe,561,0.0521,0.21765054403223946,0.1917,0.4576,True,-0.166,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.4510585935147768,False
+HDAC6,BRD-A94377914,probe,294,0.0534,0.3619670552575813,0.1318,0.2441,True,-1.874,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.5971776974511426,False
+TOP2A,carboplatin:etoposide (40:17 mol/mol),probe,555,0.0566,0.1831872405806707,0.1355,0.2807,True,-3.838,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.4092671033460838,False
+FAAH,PF-750,probe,484,0.0579,0.2036027631586372,0.1149,0.2074,True,-0.896,CTL_Coculture,Neutral_or_Weak,False,False,False,0.4337212350077016,False
+MTOR,XL765,clinical,549,0.0602,0.15910344762252596,0.0285,0.0724,True,-3.2,InVivo_ICB,PanEssential_Housekeeping,False,False,False,0.36253422393590495,False
+SKP1,SMER-3,probe,440,0.0608,0.20285890748039684,0.2874,0.4496,False,,,,False,False,False,0.4337212350077016,False
+TIAM1,NSC23766,probe,559,0.0608,0.15083770386997836,0.1329,0.2466,True,-0.251,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.34715411242437233,False
+PIK3CA,XL765,clinical,549,0.0611,0.15292862367227408,0.0285,0.0724,True,-0.513,CTL_Coculture,Neutral_or_Weak,False,False,False,0.3502065482095077,False
+CMPK1,navitoclax:gemcitabine (1:1 mol/mol),probe,548,0.062,0.1472005414103055,0.4306,0.6975,True,-2.473,CTL_Coculture,Neutral_or_Weak,False,False,False,0.34396861207102,False
+PLA2G4D,AA-COCF3,probe,559,0.0639,0.13131070504722117,0.1209,0.227,True,-0.734,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.3136341082015945,False
+RARG,CD-437,probe,560,0.0649,0.12479476849654414,0.2056,0.3471,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.30609693017768763,False
+RARG,Ch-55,probe,568,0.065,0.12183587614248302,0.1177,0.2372,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.3049225752637007,False
+CDK9,BRD-K30748066,probe,50,0.0656,0.6506136065722468,0.2619,0.3914,True,-1.06,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.8258365887800909,False
+PSMB5,SNX-2112:bortezomib (250:1 mol/mol),probe,564,0.0659,0.11807722132536635,0.3727,0.5289,True,-3.204,Cytokine_TNFa,PanEssential_Housekeeping,False,False,False,0.29878103517689386,False
+PLD2,VU0155056,probe,573,0.066,0.11452955537588178,0.0367,0.0844,True,-0.65,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.2946884065289542,False
+BRDT,JQ-1:MK-0752 (1:1 mol/mol),probe,541,0.0661,0.12457083648289247,0.2192,0.3917,True,-1.577,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.30609693017768763,False
+BCL2L1,SZ4TA2,probe,276,0.0662,0.2732601178646819,0.0253,0.0713,True,-8.738,CTL_Coculture,PanEssential_Housekeeping,False,True,False,0.5046497337984851,False
+GPER1,ML050,probe,562,0.0683,0.10558773432579964,0.0393,0.0967,True,-1.242,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.2811580367512572,False
+ALK,crizotinib:PLX-4032 (2:1 mol/mol),probe,565,0.0688,0.10215355504069355,0.1993,0.2991,True,-1.16,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.27444459995898457,False
+HDAC1,selumetinib:vorinostat (8:1 mol/mol),probe,507,0.0709,0.11101457976024773,0.2937,0.4887,True,-5.164,CTL_Coculture,Context_Flip_Target,True,False,False,0.2915795351465324,False
+ERG,YK 4-279,probe,569,0.0728,0.08280052138066522,0.1543,0.2707,True,-0.299,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.23554434032512217,False
+RARG,tretinoin:carboplatin (2:1 mol/mol),probe,543,0.0729,0.08968401010640646,0.0627,0.1755,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.2519955621394734,False
+SRC,KX2-391,clinical,510,0.0742,0.09403520002537222,0.4008,0.6818,True,-1.565,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.2594465157326535,False
+MCL1,BRD-K13185470,probe,166,0.0772,0.3226665861941498,0.0133,0.0449,True,-5.171,CTL_Coculture,PanEssential_Housekeeping,False,False,False,0.5639999890970867,False
+RAC1,NSC23766,probe,559,0.0799,0.059136159583623164,0.1329,0.2466,True,-3.191,Cytokine_IFNg,PanEssential_Housekeeping,False,False,False,0.18678869716758215,False
+CDK2,SNS-032,clinical,517,0.0811,0.06535632338298578,0.3674,0.5599,True,-2.864,CTL_Coculture,PanEssential_Housekeeping,False,False,False,0.19955464072938325,False
+RPS6KB2,AT7867,probe,552,0.0825,0.05271779820020646,0.1646,0.2785,True,0.154,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.17123937287726637,False
+RARG,BMS-270394,probe,570,0.0827,0.04838769470254573,0.0352,0.0944,True,-0.493,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.1641597346204885,False
+TRIO,NSC23766,probe,559,0.083,0.04991180774700796,0.1329,0.2466,True,-0.935,CTL_Coculture,Immune_Resistance_Driver,False,False,False,0.1668584521761288,False
+USP5,NSC632839,probe,573,0.0866,0.03816984728193728,0.1865,0.2966,True,-2.073,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.13657648480568182,False
+ETV1,YK 4-279,probe,569,0.0893,0.03329436616705453,0.1543,0.2707,True,-0.899,Cytokine_TNFa,Neutral_or_Weak,False,False,False,0.12102237860722996,False
+HSP90AA1,tanespimycin:gemcitabine (1:1 mol/mol),probe,556,0.0914,0.031119870273532458,0.3621,0.6274,True,-0.558,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.11587724053071435,False
+GLS,968,probe,165,0.0967,0.21639876626367843,0.0228,0.0685,True,-4.535,CTL_Coculture,Hidden_Context_Gem,True,False,True,0.45050288613074874,False
+CLTB,pitstop2,probe,393,0.098,0.05213615952220873,0.0291,0.0736,True,-0.9,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.17123937287726637,False
+DNM1,Mdivi-1,probe,567,0.1051,0.012318676573414275,0.063,0.1322,True,-0.51,InVivo_ICB,Neutral_or_Weak,False,False,False,0.05698943303660341,False
+PLD2,CAY10594,probe,536,0.1054,0.014593504003290857,0.0574,0.1115,True,-0.65,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.06617648350007141,False
+RORA,SR1001,probe,560,0.1149,0.00647906405824486,0.019,0.0489,True,-1.09,Cytokine_IFNg,Neutral_or_Weak,False,False,False,0.03535667518068758,False
+PTK2,PF-573228,probe,570,0.1155,0.005774781805232013,0.1446,0.2487,True,-3.369,CTL_Coculture,Context_Flip_Target,False,False,False,0.033135832997225535,False
+BAX,BRD-K03536150,probe,537,0.1191,0.00572655777307916,0.067,0.1645,True,-1.856,Cytokine_IFNg,Immune_Resistance_Driver,False,False,False,0.033135832997225535,False
+FAAH,LY-2183240,probe,569,0.1226,0.0033882274967968235,0.1604,0.278,True,-0.896,CTL_Coculture,Neutral_or_Weak,False,False,False,0.020970380993688448,False
+IDH1,BRD-A71883111,probe,557,0.126,0.002888558980398094,0.0372,0.0874,True,-2.848,Cytokine_TNFa,Moderate_Immune_Sensitizer,False,False,False,0.0183744446253101,False
+S1PR2,ML031,probe,492,0.1384,0.0020960561681542633,0.0821,0.1829,True,-1.247,CAR-T_Coculture,Neutral_or_Weak,False,False,False,0.014700438759576993,False
+TP53,serdemetan:SCH-529074 (1:1 mol/mol),probe,556,0.1432,0.0007089303195864317,0.1366,0.2246,False,,,,False,False,False,0.005798037256617602,False
+TSPO,FGIN-1-27,probe,166,0.1484,0.05644997347331755,0.0203,0.0575,True,-1.517,CTL_Coculture,Neutral_or_Weak,False,False,False,0.18079781713831775,False

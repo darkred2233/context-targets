@@ -1,0 +1,636 @@
+{
+  "generated_at": "2026-11-29T19:47:38",
+  "root": ".",
+  "total_files": 67,
+  "total_size_gb": 2.019,
+  "corrupted_or_empty": [],
+  "layer_counts": {
+    "Layer1_Perturbation": {
+      "files": 33,
+      "size_mb": 1435.21
+    },
+    "Layer2_SingleCell": {
+      "files": 8,
+      "size_mb": 295.8
+    },
+    "Layer3_ClinicalICB": {
+      "files": 10,
+      "size_mb": 294.92
+    },
+    "Layer4_DrugTranslation": {
+      "files": 10,
+      "size_mb": 30.85
+    },
+    "Reference": {
+      "files": 6,
+      "size_mb": 10.55
+    }
+  },
+  "mouse_orcs_immune_screens": 73,
+  "curated_multi_context_studies": 8,
+  "files": [
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/arm_level_cn_log2.csv",
+      "size_bytes": 1359137,
+      "size_mb": 1.296,
+      "integrity": "OK_FILE",
+      "sha256": "a1c5c48d040d70accb0f8c97b012637c225aad7edf853d8fffc80de1d2ecacac"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/CRISPRGeneEffect_26Q3.csv",
+      "size_bytes": 497139964,
+      "size_mb": 474.11,
+      "integrity": "OK_FILE",
+      "sha256": "1e0c492944a7297c0eda179081a1e81a1cfe41a97628facd7eddbdda1a7504ee"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/DepMap_24Q4_gene_effect.csv",
+      "size_bytes": 35679763,
+      "size_mb": 34.027,
+      "integrity": "OK_FILE",
+      "sha256": "612281eef58a4fe0f08e9bd005c420225687c22a72faf4a4dd774d4059b55c33"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/gene_copy_number_relative.csv",
+      "size_bytes": 54334592,
+      "size_mb": 51.818,
+      "integrity": "OK_FILE",
+      "sha256": "2badd4136bd0d1a7a13e9d1d4489aa2814f46e590579b3dbd9d1b24fea5f378d"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/Model.csv",
+      "size_bytes": 189123,
+      "size_mb": 0.18,
+      "integrity": "OK_FILE",
+      "sha256": "2f8da07abb46a6baadf1d904fb5fb32be5d830c30cbe583b5e9f0e4d93ecae57"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/OmicsExpressionProteinCodingGenesTPMLogp1_24Q4.csv",
+      "size_bytes": 506628654,
+      "size_mb": 483.159,
+      "integrity": "OK_FILE",
+      "sha256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/OmicsSignatures.csv",
+      "size_bytes": 131922,
+      "size_mb": 0.126,
+      "integrity": "OK_FILE",
+      "sha256": "6c8d917748687b39f4cd63599976504d801a6cd6031a4a17114934b6965f8ebe"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_depmap",
+      "relative_path": "crispr_depmap/OmicsSomaticMutationsMatrixHotspot_24Q4.csv",
+      "size_bytes": 4210723,
+      "size_mb": 4.016,
+      "integrity": "OK_FILE",
+      "sha256": "6444ce819a28d4228ff7b748e309611c5830c551620d8d2c7f86052e2675e3d8"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_organoid",
+      "relative_path": "crispr_organoid/minipool_chronos_gene_effects.csv",
+      "size_bytes": 231483,
+      "size_mb": 0.221,
+      "integrity": "OK_FILE",
+      "sha256": "c5c7918f80cf020ada112bb853fc5140fac63cef1b17415866108843f3443503"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_organoid",
+      "relative_path": "crispr_organoid/organoid_donors.csv",
+      "size_bytes": 10082,
+      "size_mb": 0.01,
+      "integrity": "OK_FILE",
+      "sha256": "a3016b39400d9b56e5229e01d000ef0d6c59157069c1072604e94987abc8bdc6"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_organoid",
+      "relative_path": "crispr_organoid/organoid_effects.csv",
+      "size_bytes": 15080,
+      "size_mb": 0.014,
+      "integrity": "OK_FILE",
+      "sha256": "f243998ce9fa2d13cd994b2fa26c8cd905113a9584fefc0d65de83619adff4c2"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_organoid",
+      "relative_path": "crispr_organoid/organoids.csv",
+      "size_bytes": 26738,
+      "size_mb": 0.025,
+      "integrity": "OK_FILE",
+      "sha256": "a671892feb24ec5ce81376a62b5657c18b652eb6450d5751e44f1b0bbcabea79"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_organoid",
+      "relative_path": "crispr_organoid/organoids_vs_2d_gene_dependency_tests_full.csv",
+      "size_bytes": 2360446,
+      "size_mb": 2.251,
+      "integrity": "OK_FILE",
+      "sha256": "e20ef98705e0f2e590ba5011c9683c883a3e585b6052adc1b3488502101dc40f"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/BIOGRID-ORCS-ALL-mus_musculus-2.0.18.screens.tar.gz",
+      "size_bytes": 57383951,
+      "size_mb": 54.726,
+      "integrity": "OK_TARGZ (206 entries)",
+      "sha256": "740c35e495bb338a4e350a5e7f3e05f73196b855d8cd836ff3b82df8fc8be59f"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/BioGRID_LICENSE.txt",
+      "size_bytes": 1094,
+      "size_mb": 0.001,
+      "integrity": "OK_FILE",
+      "sha256": "39a74f854f2d9370b8d349ca329cb6bd37390b8b47b6b5edd5825276721a1391"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Carnevale_2022_PrimaryT_MOESM4.xlsx",
+      "size_bytes": 124494206,
+      "size_mb": 118.727,
+      "integrity": "OK_ZIP (16 entries)",
+      "sha256": "2dabe885a974980e7a3c063cdc37094f5aa62ef157a2107f9e45da52220e3dc3"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Carnevale_2022_PrimaryT_MOESM5.xlsx",
+      "size_bytes": 6758762,
+      "size_mb": 6.446,
+      "integrity": "OK_ZIP (13 entries)",
+      "sha256": "f03c1a6f4b10eb4f5e8d658b89fc80913939e228c6da85fe2727985972c1506b"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Dubrot_2022_NatImmunol_16models_MOESM2.xlsx",
+      "size_bytes": 95613743,
+      "size_mb": 91.184,
+      "integrity": "OK_ZIP (33 entries)",
+      "sha256": "71d7d0ade3d84ef1d1449c931f544bb4da547e9c3fd35cdf54534b22c909b631"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Dubrot_2022_NatImmunol_16models_MOESM3.xlsx",
+      "size_bytes": 44374223,
+      "size_mb": 42.319,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "62be294ea909f554d94be020f8d99406ea88f7c0702795a390d05ed8b0037d92"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Dubrot_2022_NatImmunol_16models_MOESM4.xlsx",
+      "size_bytes": 970300,
+      "size_mb": 0.925,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "7f722851eb19e510ab124a0af3ad5300cf11d32510aaa2c7294159040064447f"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Dubrot_2022_NatImmunol_16models_MOESM5.xlsx",
+      "size_bytes": 3243016,
+      "size_mb": 3.093,
+      "integrity": "OK_ZIP (13 entries)",
+      "sha256": "95a5e68c5e26d91562b3a1cbace431506b8c89e1daa452ed29b19e06128fa7c1"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Frangieh_2021_IFNg_Tcell_MOESM3.xlsx",
+      "size_bytes": 3771230,
+      "size_mb": 3.597,
+      "integrity": "OK_ZIP (43 entries)",
+      "sha256": "dd7b00043163537c36ec8dd21226ad2cafef8200b310c88355641601eb81e2da"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Hagel_2022_CART_PDAC_TableS1.xlsx",
+      "size_bytes": 1566175,
+      "size_mb": 1.494,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "caa2c446e4504fef42742d9dcbc9933eee3f2937eb479ee1a503d1b53cb13843"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Larson_2022_CART_MOESM2.txt",
+      "size_bytes": 13122372,
+      "size_mb": 12.514,
+      "integrity": "OK_FILE",
+      "sha256": "91cc5ce235beca8f48b806b4c8b9be3065476ef4b7a388d0b020a7c7afdf46e7"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Larson_2022_CART_MOESM5.xlsx",
+      "size_bytes": 18231,
+      "size_mb": 0.017,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "3bbdc5ab2dba494508ffd1df2bff0cd59844affab153bb25efc6d0f6df3bd4c7"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Larson_2022_CART_MOESM6.xlsx",
+      "size_bytes": 14700,
+      "size_mb": 0.014,
+      "integrity": "OK_ZIP (13 entries)",
+      "sha256": "f663082abbe667d8a0fdc9f8e4f159873577fecd20f118cd6e9db5dd39752f50"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Larson_2022_CART_MOESM7.xlsx",
+      "size_bytes": 16952,
+      "size_mb": 0.016,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "0b6b16a9c4a3877c5cd0dd6fa879fbe61b636fa7eb2ea592e270d2c43053458f"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Larson_2022_CART_MOESM8.xlsx",
+      "size_bytes": 14634,
+      "size_mb": 0.014,
+      "integrity": "OK_ZIP (12 entries)",
+      "sha256": "d783c168f1347311496654b14020a1eeafbc9e0b26bcfee68d2b55a1157d9845"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Patel_2017_Mel624_CTL_MOESM3.zip",
+      "size_bytes": 251712,
+      "size_mb": 0.24,
+      "integrity": "OK_ZIP (8 entries)",
+      "sha256": "b5bbbdcbb00205e8488c6de095021f188e5462b50519e81527dd8b9dcb117782"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Patel_2017_Mel624_CTL_MOESM4.xlsx",
+      "size_bytes": 719426,
+      "size_mb": 0.686,
+      "integrity": "OK_ZIP (10 entries)",
+      "sha256": "4a75d9d998515c13deb93ea5e64d9a2d2d99765bf3c8bc0afb77ded09929e05f"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Patel_2017_Mel624_CTL_MOESM5.xlsx",
+      "size_bytes": 10814,
+      "size_mb": 0.01,
+      "integrity": "OK_ZIP (12 entries)",
+      "sha256": "eb7eed60a91c17964afb61c0badab4403869c69a6cf6548f4c53c2c696987cd4"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Schmidt_2022_PrimaryT_GenomeWideScreens.zip",
+      "size_bytes": 26152593,
+      "size_mb": 24.941,
+      "integrity": "OK_ZIP (32 entries)",
+      "sha256": "15571c41d76b2462d15f167f8920b0ec335f685b1582d18b0264f65f21b2fefd"
+    },
+    {
+      "layer": "Layer1_Perturbation",
+      "folder": "crispr_immune",
+      "relative_path": "crispr_immune/human_studies/Sheffer_2021_NK_NatGenet_MOESM3.xlsx",
+      "size_bytes": 24087455,
+      "size_mb": 22.972,
+      "integrity": "OK_ZIP (36 entries)",
+      "sha256": "a24415e8432d8b2e9c57d5403eb2fd7cbcbaa51b3c67cb6485ded47d6d95d457"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/CRC_GSE132465/GSE132465_GEO_processed_CRC_10X_cell_annotation.txt.gz",
+      "size_bytes": 434022,
+      "size_mb": 0.414,
+      "integrity": "OK_GZ",
+      "sha256": "4bf2ebdadc88da53b0c46e654a6576e841925addc25c981d7cdbc0d988b4677c"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/CRC_GSE132465/GSE132465_GEO_processed_CRC_10X_raw_UMI_count_matrix.txt.gz",
+      "size_bytes": 128941455,
+      "size_mb": 122.968,
+      "integrity": "OK_GZ",
+      "sha256": "deff856c7fe1d2c845af5b31e1c65a1dd95ea29541772a66c89bda3aaa8c0666"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/GSE167036_检出统计_复跑.csv",
+      "size_bytes": 223303,
+      "size_mb": 0.213,
+      "integrity": "OK_FILE",
+      "sha256": "88b846117453276014958afc5f6735fae168de7db3f3532d34fe40e74f09957e"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/SKCM_GSE115978/GSE115978_cell.annotations.csv.gz",
+      "size_bytes": 101286,
+      "size_mb": 0.097,
+      "integrity": "OK_GZ",
+      "sha256": "b83dd0ba7eb913e98d953dcf9dbb71752aaef57795b86364ff51d61167a5d46a"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/SKCM_GSE115978/GSE115978_counts.csv.gz",
+      "size_bytes": 51508919,
+      "size_mb": 49.123,
+      "integrity": "OK_GZ",
+      "sha256": "a0512f2b069484e63c2025c56200a280613290735abedf68b21d30f968def768"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/SKCM_GSE120575/GSE120575_patient_ID_single_cells.txt.gz",
+      "size_bytes": 83035,
+      "size_mb": 0.079,
+      "integrity": "OK_GZ",
+      "sha256": "6a228029df713006fb465f02cc3e1e17540b0ddaf4b69374b116aeb135cdf73f"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/SKCM_GSE120575/GSE120575_Sade_Feldman_melanoma_single_cells_TPM_GEO.txt.gz",
+      "size_bytes": 126721504,
+      "size_mb": 120.851,
+      "integrity": "OK_GZ",
+      "sha256": "43fa3d50acd151be89aa8e94ac83cc730dbbf7623473339c5534b77c16d48e3f"
+    },
+    {
+      "layer": "Layer2_SingleCell",
+      "folder": "single_cell",
+      "relative_path": "single_cell/TISCH2/SKCM_GSE120575_aPD1aCTLA4_CellMetainfo_table.tsv",
+      "size_bytes": 2162867,
+      "size_mb": 2.063,
+      "integrity": "OK_FILE",
+      "sha256": "ad53395c15f5ae2b5a325a16a445fda861ba8f8a5c6d87a749969f380a8010df"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Braun_2020/Braun_2020_NatMed_TableS1_S4_MOESM2.xlsx",
+      "size_bytes": 125569016,
+      "size_mb": 119.752,
+      "integrity": "OK_ZIP (25 entries)",
+      "sha256": "a1f8683676d416b255291dcaa007aa0fa48c736c23e6a7a566664ba528bf205b"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Gide_2019/Gide_Quek_CancerCell2019_master.zip",
+      "size_bytes": 13849278,
+      "size_mb": 13.208,
+      "integrity": "OK_ZIP (4 entries)",
+      "sha256": "177df3c295e67b087dbb5d149cb9d43a095e451596faa1b295c2f5bdb7cff18d"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Hugo_2016_GSE78220/GSE78220_PatientFPKM.xlsx",
+      "size_bytes": 7145318,
+      "size_mb": 6.814,
+      "integrity": "OK_ZIP (11 entries)",
+      "sha256": "ae3b044f23a0a4cd2859da36726a220856c35216a169c17f93dfc3bd20b04de6"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Hugo_2016_GSE78220/GSE78220_series_matrix.txt.gz",
+      "size_bytes": 4219,
+      "size_mb": 0.004,
+      "integrity": "OK_GZ",
+      "sha256": "b2d7829dac364e7773390255252adb5c42f07104136a1f93d2a767e9522c086f"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/IMvigor210/IMvigor210CoreBiologies_1.0.1.tar.gz",
+      "size_bytes": 73683703,
+      "size_mb": 70.27,
+      "integrity": "OK_TARGZ (186 entries)",
+      "sha256": "890b80da68a837db6edbc1d348c53de4c7c8c7e9eddf3000bf26df5ef2b4668a"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Liu_2019/Liu_2019_NatMed_Clinical_MOESM4.xlsx",
+      "size_bytes": 5382313,
+      "size_mb": 5.133,
+      "integrity": "OK_ZIP (36 entries)",
+      "sha256": "5bb2d19d5a73869d508d67323e84adccf00f948ec36a034e68efc1bb47b9e899"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Liu_2019/Liu_2019_NatMed_MOESM2.xlsx",
+      "size_bytes": 31632211,
+      "size_mb": 30.167,
+      "integrity": "OK_ZIP (17 entries)",
+      "sha256": "79e6f61bb1de754e1c75eafeaf274f952a44276e08afb7a6a2ac216cbb263ba7"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Liu_2019/Liu_2019_NatMed_TPM_MOESM3.txt",
+      "size_bytes": 35614392,
+      "size_mb": 33.965,
+      "integrity": "OK_FILE",
+      "sha256": "80d3a6e6ec7a2c89101ed9f1c9078dda32c2f7152fb20d0e24edcadf37871553"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Riaz_2017_GSE91061/GSE91061_fpkm.csv.gz",
+      "size_bytes": 16354905,
+      "size_mb": 15.597,
+      "integrity": "OK_GZ",
+      "sha256": "987c7637e72ff5ad9c9630b0ee959064713cd8f57348d05003fb85a2f4cc43d5"
+    },
+    {
+      "layer": "Layer3_ClinicalICB",
+      "folder": "clinical_icb",
+      "relative_path": "clinical_icb/Riaz_2017_GSE91061/GSE91061_series_matrix.txt.gz",
+      "size_bytes": 5771,
+      "size_mb": 0.006,
+      "integrity": "OK_GZ",
+      "sha256": "f3ebd04d019afab9f12af0b92cfcafa516bb2b170f5b45d22d5e330e2eebdca0"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/candidate_drugs_ChEMBL33.csv",
+      "size_bytes": 12528,
+      "size_mb": 0.012,
+      "integrity": "OK_FILE",
+      "sha256": "30bd0b355bae9601909d7303c8f2c5d91f30302a0135ecad2ec523f15e4b3010"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/candidate_drugs_CIViC.csv",
+      "size_bytes": 15542,
+      "size_mb": 0.015,
+      "integrity": "OK_FILE",
+      "sha256": "f307274cb326344844a29b642cebbfc3b6f9bfb939eab09714b725d2ef31f101"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/ctrp_aac.csv",
+      "size_bytes": 5941172,
+      "size_mb": 5.666,
+      "integrity": "OK_FILE",
+      "sha256": "a658eb792411e1666991c5a4adbb3aa6e96eaeb7bc622618d04bb07ae0296f8a"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/ctrp_cellline_map.csv",
+      "size_bytes": 30442,
+      "size_mb": 0.029,
+      "integrity": "OK_FILE",
+      "sha256": "f286af1cb162799f4fb612267b1ebd45070e50e5857b5a85f18478e53e600d7d"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/ctrp_compounds.tsv",
+      "size_bytes": 102644,
+      "size_mb": 0.098,
+      "integrity": "OK_FILE",
+      "sha256": "0750e4df0895b3fe38a093ca2825936b2f50e93dd6979e55337bedab1f8e828b"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/dgidb_categories.tsv",
+      "size_bytes": 1557934,
+      "size_mb": 1.486,
+      "integrity": "OK_FILE",
+      "sha256": "946c513cd3ed9c94e36b24681d42e1e598aa7edfac8d3461ffa283504657f3db"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/dgidb_drugs.tsv",
+      "size_bytes": 8029920,
+      "size_mb": 7.658,
+      "integrity": "OK_FILE",
+      "sha256": "f939ee92621125dbfca8bdae23d2086605405b8274190fc69e39104c614142d2"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/dgidb_genes.tsv",
+      "size_bytes": 4356295,
+      "size_mb": 4.154,
+      "integrity": "OK_FILE",
+      "sha256": "f090a58280b7f410e9e68b75bb6ea0c00c439c2ed10182eb58a46b6e2583825d"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/dgidb_interactions.tsv",
+      "size_bytes": 12178745,
+      "size_mb": 11.615,
+      "integrity": "OK_FILE",
+      "sha256": "08af778126a4f22a10fddb7fe06745df07f068ce76c016fe22c59c524ef3de9c"
+    },
+    {
+      "layer": "Layer4_DrugTranslation",
+      "folder": "drug_perturbation",
+      "relative_path": "drug_perturbation/druggable_genes.txt",
+      "size_bytes": 119971,
+      "size_mb": 0.114,
+      "integrity": "OK_FILE",
+      "sha256": "7cb02acac9fff03145fcd8180ff5b5e4de440c98554b64046240750246a59eee"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/15M_实际覆盖.csv",
+      "size_bytes": 2560,
+      "size_mb": 0.002,
+      "integrity": "OK_FILE",
+      "sha256": "df499befb18cafd013a36e2fca753066cf3bb8c95b6198db82551aaac27ae38b"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/15关系_15M对应及已有输入.csv",
+      "size_bytes": 6869,
+      "size_mb": 0.007,
+      "integrity": "OK_FILE",
+      "sha256": "82402778f2490c42d9cdbd9fea3f723486f9b81986efbcc381134c40a7cecb1d"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/DeKegel_2021_mmc9.csv",
+      "size_bytes": 9195048,
+      "size_mb": 8.769,
+      "integrity": "OK_FILE",
+      "sha256": "297140aba4170d83abe97f98b801dcaa7ddda37b1721e0a7bff865c3e9e2e399"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/gene_positions_full.tsv",
+      "size_bytes": 1847997,
+      "size_mb": 1.762,
+      "integrity": "OK_FILE",
+      "sha256": "b684b4017fdd0b4fb6880d1647e143ce092173fd2a478b2a6bc19e0704248b66"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/positive_controls_41.csv",
+      "size_bytes": 8934,
+      "size_mb": 0.009,
+      "integrity": "OK_FILE",
+      "sha256": "ed13b47829f77f12826b53e505b2b7ca02bb84cbfc86dc1b50c2661a92603ce5"
+    },
+    {
+      "layer": "Reference",
+      "folder": "reference",
+      "relative_path": "reference/已完成_情境解释示例.csv",
+      "size_bytes": 1071,
+      "size_mb": 0.001,
+      "integrity": "OK_FILE",
+      "sha256": "c3d57fbbda59e43f851ef9186080bbab543c79f3644e3b0df8ad12bede89794a"
+    }
+  ]
+}

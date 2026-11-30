@@ -1,0 +1,6 @@
+﻿pool,method,n_models,top50_mean_z,top50_hit_rate_pct,top50_backfire_rate_pct,two_sided_p_z50_vs_KoldeRRA,two_sided_p_bf_vs_KoldeRRA,two_sided_p_z50_vs_Global
+Excluding_14_Canonical_MHCI_IFN_Genes,Context_Adaptive_EB_LOSO,30,-0.7354,17.2,3.93,0.06989291124045849,0.2610779098481173,0.22064675763249397
+Excluding_14_Canonical_MHCI_IFN_Genes,Context_Matched_LOSO,30,-0.6433,15.07,3.73,0.00993151031434536,0.4648206698599957,0.049710121005773544
+Excluding_14_Canonical_MHCI_IFN_Genes,Global_Immune_Avg,30,-0.7975,19.87,3.6,,,
+Excluding_14_Canonical_MHCI_IFN_Genes,Global_Median_Rank,30,-0.7823,19.2,3.73,,,
+Excluding_14_Canonical_MHCI_IFN_Genes,Standard_Kolde_RRA,30,-0.8998,22.33,4.67,,,
