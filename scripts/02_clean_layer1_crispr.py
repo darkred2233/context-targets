@@ -628,6 +628,27 @@ def parse_loso_expansion_screens(meta, long_list):
                     source_file=f"{p_ram.name}::{col}",
                 )
 
+    # Additional genome-wide signed tumor contrasts reviewed in the public ICRAFT catalogue.
+    import importlib
+    catalogue = importlib.import_module("01b_icraft_audit")
+    manifest = catalogue.OUT / "icraft_qc.csv"
+    if manifest.exists():
+        accepted = pd.read_csv(manifest).query("reason == 'admit'")
+        sources = pd.read_csv(catalogue.RAW / "getGeneSummary.csv").set_index("icraftId")
+        for entry in accepted.itertuples():
+            source = sources.loc[entry.icraftId]
+            values = catalogue.scores(catalogue.RAW / (entry.icraftId + ".tsv.gz"))
+            assert len(values) == entry.n and 0.40 <= (values < 0).mean() <= 0.60
+            add_screen(meta, long_list, screen_id="ICRAFT_" + entry.icraftId,
+                       study_id=f"ICRAFT_PMID{entry.pmid}", pmid=entry.pmid,
+                       species={"human":"Homo_sapiens","mouse":"Mus_musculus"}[source.organism],
+                       perturbation_side="Cancer_Cell", context_group=entry.context,
+                       cell_line=source.model, control_arm=source.control,
+                       raw_score_type="MAGeCK_median_LFC_treatment_minus_control", direction_sign=1.0,
+                       gene_series=pd.Series(values.index), score_series=pd.Series(values.to_numpy()),
+                       source_file=f"ICRAFT/{entry.icraftId}.tsv.gz::{source.studyName}")
+
+
 
 def main():
     meta = []

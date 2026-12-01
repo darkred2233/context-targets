@@ -1,9 +1,9 @@
 ﻿our_method,baseline,n_studies,test_type,delta_top50_z_mean,win_studies_z50,wilcoxon_p_z50,delta_backfire_pp,win_studies_bf,wilcoxon_p_backfire,delta_top50_hitrate_pp,wilcoxon_p_hr50,delta_auprc,wilcoxon_p_auprc
-Context_Adaptive_EB_LOSO,Global_Immune_Avg,10,two-sided Wilcoxon (study-level),-0.114,4/10,0.845703125,-0.17,2/10,0.84375,-1.01,0.484375,0.0003,0.431640625
-Context_Adaptive_EB_LOSO,Global_Median_Rank,10,two-sided Wilcoxon (study-level),-0.1656,6/10,0.16015625,-1.01,6/10,0.4296875,0.58,0.845703125,0.0049,0.193359375
-Context_Adaptive_EB_LOSO,Standard_Kolde_RRA,10,two-sided Wilcoxon (study-level),-0.2263,6/10,0.431640625,-5.68,8/10,0.009765625,-3.88,0.09765625,-0.0056,0.130859375
-Context_Adaptive_EB_LOSO,Intrinsic_2D_DepMap,10,two-sided Wilcoxon (study-level),-0.6306,8/10,0.009765625,-1.68,6/10,0.03125,9.79,0.009765625,0.0021,0.275390625
-Context_Matched_LOSO,Global_Immune_Avg,10,two-sided Wilcoxon (study-level),-0.1261,4/10,0.76953125,-0.68,3/10,1.0,-2.35,0.388671875,-0.0051,0.232421875
-Context_Matched_LOSO,Global_Median_Rank,10,two-sided Wilcoxon (study-level),-0.1778,5/10,0.431640625,-1.53,5/10,0.1953125,-0.75,0.8203125,-0.0006,0.4921875
-Context_Matched_LOSO,Standard_Kolde_RRA,10,two-sided Wilcoxon (study-level),-0.2385,5/10,0.4921875,-6.2,7/10,0.015625,-5.21,0.03515625,-0.0111,0.01953125
-Context_Matched_LOSO,Intrinsic_2D_DepMap,10,two-sided Wilcoxon (study-level),-0.6427,9/10,0.00390625,-2.19,7/10,0.03515625,8.46,0.021484375,-0.0033,0.322265625
+Context_Adaptive_EB_LOSO,Global_Immune_Avg,18,two-sided Wilcoxon (study-level),-0.0588,8/18,0.8985748291015625,-0.2,5/18,0.9091796875,-1.0,0.29740134947701025,0.0012,0.38369388713833996
+Context_Adaptive_EB_LOSO,Global_Median_Rank,18,two-sided Wilcoxon (study-level),-0.3314,9/18,0.0987396240234375,-1.52,12/18,0.015543389834435734,3.47,0.1240598723146817,0.0054,0.032824741061361414
+Context_Adaptive_EB_LOSO,Standard_Kolde_RRA,18,two-sided Wilcoxon (study-level),-0.3749,14/18,0.02367401123046875,-5.21,13/18,0.0055980003434861385,-0.2,0.9057151967079446,-0.003,0.2395952705710761
+Context_Adaptive_EB_LOSO,Intrinsic_2D_DepMap,18,two-sided Wilcoxon (study-level),-1.0878,16/18,0.0001068115234375,-5.37,12/18,0.015034345583110616,13.17,0.00035086062102604855,0.0052,0.28372955322265625
+Context_Matched_LOSO,Global_Immune_Avg,18,two-sided Wilcoxon (study-level),0.0441,7/18,0.6705245971679688,0.22,5/18,0.72412109375,-2.83,0.13586719981197154,-0.0012,0.6396942138671875
+Context_Matched_LOSO,Global_Median_Rank,18,two-sided Wilcoxon (study-level),-0.2285,10/18,0.16735076904296875,-1.1,11/18,0.14548711706080072,1.65,0.5539783433295095,0.003,0.3692169189453125
+Context_Matched_LOSO,Standard_Kolde_RRA,18,two-sided Wilcoxon (study-level),-0.2719,12/18,0.15404510498046875,-4.78,14/18,0.008317261995089118,-2.03,0.2863544098748452,-0.0054,0.0897674560546875
+Context_Matched_LOSO,Intrinsic_2D_DepMap,18,two-sided Wilcoxon (study-level),-0.9849,15/18,0.0001068115234375,-4.95,13/18,0.030730016044261083,11.34,0.0015877405414160294,0.0028,0.6705245971679688

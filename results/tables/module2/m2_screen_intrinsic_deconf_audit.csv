@@ -1,9 +1,17 @@
 ﻿arm_id,refined_context,study_id,model_key,corr_with_Intrinsic2D,deconf_slope_applied,was_deconfounded
 CAR-T_Coculture__Hagel_2022_CART_PDAC__hupt3,CAR-T_Coculture,Hagel_2022_CART_PDAC,hupt3,-0.1505,0.0,False
 CAR-T_Coculture__Hagel_2022_CART_PDAC__kp4,CAR-T_Coculture,Hagel_2022_CART_PDAC,kp4,-0.0967,0.0,False
+CAR-T_Coculture__ICRAFT_PMID31830245__nalm6,CAR-T_Coculture,ICRAFT_PMID31830245,nalm6,0.0186,0.0,False
+CAR-T_Coculture__ICRAFT_PMID32001516__nalm6,CAR-T_Coculture,ICRAFT_PMID32001516,nalm6,-0.5954,0.0,False
+CAR-T_Coculture__ICRAFT_PMID35370290__nalm6,CAR-T_Coculture,ICRAFT_PMID35370290,nalm6,0.0259,0.0,False
 CAR-T_Coculture__Larson_2022_CART_SolidTumor__u87,CAR-T_Coculture,Larson_2022_CART_SolidTumor,u87,0.5352,0.2264,True
 CAR-T_Coculture__Wang_2021_CancerDisc_CART__pbt030,CAR-T_Coculture,Wang_2021_CancerDisc_CART,pbt030,0.0134,0.0,False
 CAR-T_Coculture__Wang_2021_CancerDisc_CART__pbt036,CAR-T_Coculture,Wang_2021_CancerDisc_CART,pbt036,-0.0097,0.0,False
+CTL_Coculture__ICRAFT_PMID28783722__mel624,CTL_Coculture,ICRAFT_PMID28783722,mel624,-0.0865,0.0,False
+CTL_Coculture__ICRAFT_PMID29301958__b16,CTL_Coculture,ICRAFT_PMID29301958,b16,-0.0022,0.0,False
+CTL_Coculture__ICRAFT_PMID31303383__d10,CTL_Coculture,ICRAFT_PMID31303383,d10,0.1378,0.0528,True
+CTL_Coculture__ICRAFT_PMID33589527__mc38,CTL_Coculture,ICRAFT_PMID33589527,mc38,0.3668,0.1467,True
+CTL_Coculture__ICRAFT_PMID35338135__a375,CTL_Coculture,ICRAFT_PMID35338135,a375,-0.0183,0.0,False
 CTL_Coculture__Lawson_PMID32968282__4t1,CTL_Coculture,Lawson_PMID32968282,4t1,-0.0244,0.0,False
 CTL_Coculture__Lawson_PMID32968282__b16,CTL_Coculture,Lawson_PMID32968282,b16,0.0128,0.0,False
 CTL_Coculture__Lawson_PMID32968282__ct26,CTL_Coculture,Lawson_PMID32968282,ct26,0.0555,0.0,False

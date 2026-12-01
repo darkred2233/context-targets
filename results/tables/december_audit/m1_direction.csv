@@ -1,0 +1,11 @@
+mode,study,model,c1,c2,eligible,replicated,denominator,rate,p25,perm_median,p_perm
+internal,Lawson,renca,CTL_Coculture,Cytokine_IFNg,12,8,,,,,
+leave_pair_study_out,Lawson,renca,CTL_Coculture,Cytokine_IFNg,3,0,,,,,
+internal,Lawson,renca,CTL_Coculture,Cytokine_TNFa,36,25,,,,,
+internal,Lawson,renca,Cytokine_IFNg,Cytokine_TNFa,59,39,,,,,
+internal,Zhang,d10,CTL_Coculture,NK_Coculture,6,5,,,,,
+leave_pair_study_out,Zhang,d10,CTL_Coculture,NK_Coculture,6,5,,,,,
+internal,Freeman,b16,Cytokine_IFNg,NK_Coculture,2,2,,,,,
+leave_pair_study_out,Freeman,b16,Cytokine_IFNg,NK_Coculture,10,3,,,,,
+internal,ANY,,,,100,71,214.0,0.3317757009345794,0.0044678015570363445,47.0,0.000999000999000999
+leave_pair_study_out,ANY,,,,19,8,19.0,0.42105263157894735,0.07745718123624101,8.0,1.0

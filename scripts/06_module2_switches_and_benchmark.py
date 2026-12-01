@@ -101,7 +101,7 @@ def canonical_model_key(cell_line: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "", str(cell_line).lower())
     for stem in [
         "ct26", "mc38", "b16", "renca", "4t1", "emt6", "kpc", "llc", "panc02", "yummer",
-        "hupt3", "kp4", "u87", "pbt030", "pbt036", "d10", "k562", "ht29", "sw620", "hct15", "ball",
+        "nalm6", "mel624", "a375", "mdamb231", "id8", "hupt3", "kp4", "u87", "pbt030", "pbt036", "d10", "k562", "ht29", "sw620", "hct15", "ball",
     ]:
         if stem in s:
             return stem
@@ -351,7 +351,7 @@ def run_lomo_benchmark(wide_z: pd.DataFrame, audit_df: pd.DataFrame,
     # Every test arm purges BOTH the entire test_study AND every matching model_key across ALL contexts!
     # =========================================================================
     study_counts_by_ctx = arm_meta_df.groupby("refined_context")["study_id"].nunique()
-    loso_contexts = [c for c in ["CAR-T_Coculture", "CTL_Coculture", "NK_Coculture", "Cytokine_IFNg", "InVivo_WT_Immune"] if study_counts_by_ctx.get(c, 0) >= 2]
+    loso_contexts = [c for c in ["CAR-T_Coculture", "CTL_Coculture", "NK_Coculture", "Cytokine_IFNg", "Cytokine_TNFa", "InVivo_WT_Immune"] if study_counts_by_ctx.get(c, 0) >= 2]
     loso_arms = arm_meta_df[arm_meta_df["refined_context"].isin(loso_contexts)].copy()
     print(f"  Running STRICT CROSS-STUDY LOSO across {len(loso_arms)} models in {len(loso_contexts)} contexts: {loso_arms.groupby('refined_context')['study_id'].nunique().to_dict()}")
 
@@ -662,7 +662,7 @@ def run_loso_non_mhc_ifn_sensitivity(wide_z: pd.DataFrame, audit_df: pd.DataFram
     arm_mat = pd.DataFrame(arm_vecs)
 
     study_counts_by_ctx = arm_meta_df.groupby("refined_context")["study_id"].nunique()
-    loso_contexts = [c for c in ["CAR-T_Coculture", "CTL_Coculture", "NK_Coculture", "Cytokine_IFNg", "InVivo_WT_Immune"] if study_counts_by_ctx.get(c, 0) >= 2]
+    loso_contexts = [c for c in ["CAR-T_Coculture", "CTL_Coculture", "NK_Coculture", "Cytokine_IFNg", "Cytokine_TNFa", "InVivo_WT_Immune"] if study_counts_by_ctx.get(c, 0) >= 2]
     loso_arms = arm_meta_df[arm_meta_df["refined_context"].isin(loso_contexts)].copy()
 
     rows = []
@@ -1097,10 +1097,10 @@ def plot_fig3_benchmark(bench_df: pd.DataFrame, paired_df: pd.DataFrame, frangie
     ax2.set_xlabel("Realized Killing Advantage of Context-Adapt-EB (−ΔZ; Positive = Ours Wins)")
     ax2.set_title(f"B. Per-Model Paired Gain Across {n_lomo_models} LOMO Models + All {len(ext_rows)} External Arms\n(Solid: vs Global Mean Z | Hatched: vs Standard Kolde RRA)", fontweight="bold", pad=10)
     handles = [
-        mpatches.Patch(color="#E64B35", label="CAR-T (3 studies)"),
-        mpatches.Patch(color="#4DBBD5", label="CTL (2 studies)"),
-        mpatches.Patch(color="#9B59B6", label="NK (4 studies)"),
-        mpatches.Patch(color="#F39B7F", label="IFN-γ (2 studies)"),
+        mpatches.Patch(color="#E64B35", label="CAR-T"),
+        mpatches.Patch(color="#4DBBD5", label="CTL"),
+        mpatches.Patch(color="#9B59B6", label="NK"),
+        mpatches.Patch(color="#F39B7F", label="IFN-γ"),
         mpatches.Patch(color="#3C5488", label="InVivo ICB"),
         mpatches.Patch(color="#00A087", label="Independent External Panels"),
         mpatches.Patch(facecolor="#888888", alpha=0.9, label="Solid: vs Global Mean Z"),
@@ -1174,7 +1174,7 @@ def plot_fig3_strict_loso(loso_df: pd.DataFrame, loso_paired_df: pd.DataFrame, l
         r_rr_m = loso_paired_df[(loso_paired_df["our_method"] == "Context_Adaptive_EB_LOSO") & (loso_paired_df["baseline"] == "Standard_Kolde_RRA")]
         if not r_gl_s.empty and not r_gl_m.empty:
             note_lines.append(
-                f"• vs Global Mean Z: Model ΔZ p={r_gl_m['wilcoxon_p_z50'].iloc[0]:.2g} | Study(n=10) ΔZ p={r_gl_s['wilcoxon_p_z50'].iloc[0]:.2f} (parity)"
+                f"• vs Global Mean Z: Model ΔZ p={r_gl_m['wilcoxon_p_z50'].iloc[0]:.2g} | Study(n={loso_df['test_study'].nunique()}) ΔZ p={r_gl_s['wilcoxon_p_z50'].iloc[0]:.2f}"
             )
         if not r_rr_s.empty and not r_rr_m.empty:
             note_lines.append(
@@ -1195,7 +1195,7 @@ def plot_fig3_strict_loso(loso_df: pd.DataFrame, loso_paired_df: pd.DataFrame, l
     ax1.set_xticklabels(m_labels, fontsize=7.6)
     ax1.set_ylim(-1.60, top_y + 0.45)
     ax1.set_ylabel("Strict Cross-Study Net Tumor Killing (−Top-50 Mean Z)\n(BF = Backfire % Z≥+2 | Hit = Top-50 % Z≤−2 | AP = AUPRC)")
-    ax1.set_title(f"A. Strict Cross-Study LOSO ({n_loso_arms} Models, {n_loso_studies} Labs, {n_loso_ctxs} TMEs)\n(Bias–Variance Parity With Global Mean Z; Lower Backfire vs Outlier-Sensitive Kolde RRA)", fontweight="bold", pad=10, fontsize=9.8)
+    ax1.set_title(f"A. Strict Cross-Study LOSO ({n_loso_arms} Test Arms, {n_loso_studies} Studies, {n_loso_ctxs} TMEs)\n(Fixed-Weight EB and Comparator Methods)", fontweight="bold", pad=10, fontsize=9.8)
 
     # --- Panel B: Per-Context Strict LOSO Breakdown ---
     ax2 = fig.add_subplot(gs[0, 1])
@@ -1231,7 +1231,7 @@ def plot_fig3_strict_loso(loso_df: pd.DataFrame, loso_paired_df: pd.DataFrame, l
     ax2.set_xticklabels(ctx_nice, fontsize=8.0)
     ax2.set_ylabel("Mean Strict-LOSO Net Killing (−Top-50 Mean Z)")
     ax2.set_ylim(-1.05, max(piv_c[comp_methods].max().max() + 0.52, 1.90))
-    ax2.set_title("B. Context-Stratified LOSO Breakdown Across 5 Immune Contexts\n(Sparse 1–2 Training Labs Favor Low-Variance Global Mean; Kolde RRA Flips in CTL/IFN-γ)", fontweight="bold", pad=10, fontsize=9.8)
+    ax2.set_title(f"B. Context-Stratified LOSO Across {n_loso_ctxs} Immune Contexts", fontweight="bold", pad=10, fontsize=9.8)
     ax2.legend(loc="upper left", ncol=3, frameon=True, framealpha=0.92, fontsize=7.2)
 
     fig.tight_layout()
