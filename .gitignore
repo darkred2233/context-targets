@@ -21,3 +21,7 @@ Thumbs.db
 .idea/
 *.log
 *.tmp
+# Regenerable patient-level intermediates for the retrospective CM-025 analysis
+results/tables/causal/c1_cm025_analysis_set.csv
+results/tables/causal/c1_cm025_outcomes_LOCKED.csv
+results/tables/causal/c1_cm025_for_grf.csv

@@ -1,0 +1,3 @@
+axis,arms,studies,design_coefficient,strength_coefficient,study_variance,converged,numerical_warnings
+GPI,5,3,10.305094055272596,-1.3472245643863379,4.366101788697542e-10,True,
+MHC_I,29,11,-3.299572030601832,0.7318614657296068,2.734096298392922,True,

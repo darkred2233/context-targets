@@ -1,0 +1,4 @@
+catalogue,study,model,contrast,screen,description
+ICRAFT,32968282,emt6ha,CTL_text_match,ICR228,"EMT6_BRCA_Coculture-CL4 CD8+T_validation lib,Moffat,Nature,2020"
+ICRAFT,32968282,emt6ha,in_vivo_text_match,ICR248,"EMT6_BRCA_Invivo_late tumor,Moffat,Nature,2020"
+ICRAFT,32968282,emt6ha,in_vivo_text_match,ICR247,"EMT6_BRCA_Invivo_early tumor,Moffat,Nature,2020"

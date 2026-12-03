@@ -1,0 +1,1077 @@
+model_id,lineage
+ACH-000001,Ovary/Fallopian Tube
+ACH-000004,Myeloid
+ACH-000007,Bowel
+ACH-000009,Bowel
+ACH-000011,Bladder/Urinary Tract
+ACH-000012,Lung
+ACH-000014,Skin
+ACH-000015,Lung
+ACH-000017,Breast
+ACH-000018,Bladder/Urinary Tract
+ACH-000019,Breast
+ACH-000021,Lung
+ACH-000022,Pancreas
+ACH-000024,Lymphoid
+ACH-000025,CNS/Brain
+ACH-000030,Lung
+ACH-000035,Lung
+ACH-000036,CNS/Brain
+ACH-000037,Soft Tissue
+ACH-000039,Bone
+ACH-000040,CNS/Brain
+ACH-000041,Bone
+ACH-000042,Pancreas
+ACH-000045,Myeloid
+ACH-000048,Ovary/Fallopian Tube
+ACH-000052,Bone
+ACH-000053,Lymphoid
+ACH-000054,Soft Tissue
+ACH-000055,CNS/Brain
+ACH-000060,Pancreas
+ACH-000067,CNS/Brain
+ACH-000070,Lymphoid
+ACH-000074,Myeloid
+ACH-000075,CNS/Brain
+ACH-000076,Myeloid
+ACH-000077,Lymphoid
+ACH-000078,Peripheral Nervous System
+ACH-000082,Bone
+ACH-000085,Pancreas
+ACH-000086,Pleura
+ACH-000087,Bone
+ACH-000090,Prostate
+ACH-000092,Pleura
+ACH-000093,Pancreas
+ACH-000094,Pancreas
+ACH-000095,CNS/Brain
+ACH-000096,Kidney
+ACH-000097,Breast
+ACH-000098,CNS/Brain
+ACH-000099,Peripheral Nervous System
+ACH-000100,Soft Tissue
+ACH-000101,Lymphoid
+ACH-000103,Ovary/Fallopian Tube
+ACH-000106,Lymphoid
+ACH-000108,Pancreas
+ACH-000111,Breast
+ACH-000113,Myeloid
+ACH-000114,Pancreas
+ACH-000115,Prostate
+ACH-000116,Ovary/Fallopian Tube
+ACH-000118,Pancreas
+ACH-000120,Peripheral Nervous System
+ACH-000123,Ovary/Fallopian Tube
+ACH-000124,Lymphoid
+ACH-000128,CNS/Brain
+ACH-000132,Ovary/Fallopian Tube
+ACH-000133,Fibroblast
+ACH-000137,CNS/Brain
+ACH-000138,Pancreas
+ACH-000139,Pancreas
+ACH-000141,Biliary Tract
+ACH-000142,Bladder/Urinary Tract
+ACH-000143,Lung
+ACH-000144,Esophagus/Stomach
+ACH-000145,Soft Tissue
+ACH-000146,Myeloid
+ACH-000147,Breast
+ACH-000148,Breast
+ACH-000149,Peripheral Nervous System
+ACH-000151,Lymphoid
+ACH-000152,CNS/Brain
+ACH-000153,Pleura
+ACH-000155,Pancreas
+ACH-000159,Kidney
+ACH-000160,CNS/Brain
+ACH-000161,Lung
+ACH-000163,Head and Neck
+ACH-000164,Pancreas
+ACH-000167,Lymphoid
+ACH-000168,Myeloid
+ACH-000169,Soft Tissue
+ACH-000172,Soft Tissue
+ACH-000174,Thyroid
+ACH-000176,Lung
+ACH-000178,Pancreas
+ACH-000181,Head and Neck
+ACH-000182,Ampulla of Vater
+ACH-000183,Lymphoid
+ACH-000187,Lung
+ACH-000188,Head and Neck
+ACH-000189,Kidney
+ACH-000190,Myeloid
+ACH-000191,Thyroid
+ACH-000192,Uterus
+ACH-000195,Myeloid
+ACH-000197,Lymphoid
+ACH-000198,Myeloid
+ACH-000200,CNS/Brain
+ACH-000202,Bowel
+ACH-000203,Peripheral Nervous System
+ACH-000204,Lymphoid
+ACH-000206,Lymphoid
+ACH-000207,Head and Neck
+ACH-000208,CNS/Brain
+ACH-000209,Biliary Tract
+ACH-000210,Bone
+ACH-000211,CNS/Brain
+ACH-000212,Breast
+ACH-000213,Pancreas
+ACH-000215,CNS/Brain
+ACH-000216,Esophagus/Stomach
+ACH-000217,Liver
+ACH-000219,Skin
+ACH-000221,Liver
+ACH-000222,Pancreas
+ACH-000223,Breast
+ACH-000226,Lymphoid
+ACH-000227,Peripheral Nervous System
+ACH-000228,Head and Neck
+ACH-000231,CNS/Brain
+ACH-000232,CNS/Brain
+ACH-000233,Lymphoid
+ACH-000234,Kidney
+ACH-000235,Pancreas
+ACH-000237,Ovary/Fallopian Tube
+ACH-000238,Head and Neck
+ACH-000239,Esophagus/Stomach
+ACH-000242,Bladder/Urinary Tract
+ACH-000243,Pancreas
+ACH-000244,CNS/Brain
+ACH-000247,Esophagus/Stomach
+ACH-000249,Bowel
+ACH-000250,Kidney
+ACH-000251,Lung
+ACH-000252,Bowel
+ACH-000253,Bowel
+ACH-000255,Esophagus/Stomach
+ACH-000256,Ovary/Fallopian Tube
+ACH-000257,Lung
+ACH-000258,Breast
+ACH-000259,Peripheral Nervous System
+ACH-000260,Peripheral Nervous System
+ACH-000261,Lung
+ACH-000262,Kidney
+ACH-000263,Myeloid
+ACH-000264,Lung
+ACH-000265,Pancreas
+ACH-000266,Pancreas
+ACH-000268,Biliary Tract
+ACH-000269,CNS/Brain
+ACH-000271,Lymphoid
+ACH-000272,Kidney
+ACH-000273,CNS/Brain
+ACH-000274,Skin
+ACH-000276,Breast
+ACH-000277,Breast
+ACH-000278,Ovary/Fallopian Tube
+ACH-000279,Bone
+ACH-000280,Ovary/Fallopian Tube
+ACH-000281,Pancreas
+ACH-000286,Bowel
+ACH-000287,Lymphoid
+ACH-000288,Breast
+ACH-000290,Lung
+ACH-000291,Ovary/Fallopian Tube
+ACH-000292,Lung
+ACH-000293,Uterus
+ACH-000294,Myeloid
+ACH-000295,Myeloid
+ACH-000296,Bowel
+ACH-000299,Myeloid
+ACH-000302,Uterus
+ACH-000303,Esophagus/Stomach
+ACH-000304,Skin
+ACH-000305,Esophagus/Stomach
+ACH-000307,Pancreas
+ACH-000308,Ovary/Fallopian Tube
+ACH-000310,Peripheral Nervous System
+ACH-000311,Lung
+ACH-000312,Peripheral Nervous System
+ACH-000313,Kidney
+ACH-000315,Lymphoid
+ACH-000316,Liver
+ACH-000317,Kidney
+ACH-000318,Esophagus/Stomach
+ACH-000319,Pleura
+ACH-000320,Pancreas
+ACH-000322,Skin
+ACH-000323,CNS/Brain
+ACH-000324,Ovary/Fallopian Tube
+ACH-000325,Esophagus/Stomach
+ACH-000326,Myeloid
+ACH-000329,CNS/Brain
+ACH-000330,Breast
+ACH-000331,Pleura
+ACH-000332,Pancreas
+ACH-000334,Lymphoid
+ACH-000335,Pleura
+ACH-000336,Myeloid
+ACH-000337,Lung
+ACH-000338,Lymphoid
+ACH-000339,Lung
+ACH-000341,Peripheral Nervous System
+ACH-000343,Lung
+ACH-000344,Esophagus/Stomach
+ACH-000345,Peripheral Nervous System
+ACH-000346,Lymphoid
+ACH-000348,Skin
+ACH-000350,Bowel
+ACH-000352,Breast
+ACH-000354,Pancreas
+ACH-000355,Lung
+ACH-000356,Esophagus/Stomach
+ACH-000359,Bone
+ACH-000361,Liver
+ACH-000362,Myeloid
+ACH-000363,Lymphoid
+ACH-000364,Bone
+ACH-000365,Lymphoid
+ACH-000366,Peripheral Nervous System
+ACH-000367,Pleura
+ACH-000368,CNS/Brain
+ACH-000370,CNS/Brain
+ACH-000371,Lymphoid
+ACH-000373,Myeloid
+ACH-000374,Breast
+ACH-000375,Kidney
+ACH-000376,CNS/Brain
+ACH-000377,Ampulla of Vater
+ACH-000378,Lung
+ACH-000381,Bowel
+ACH-000383,Esophagus/Stomach
+ACH-000385,Kidney
+ACH-000387,Myeloid
+ACH-000389,CNS/Brain
+ACH-000390,Lung
+ACH-000391,Bone
+ACH-000393,Liver
+ACH-000395,Lung
+ACH-000396,Bladder/Urinary Tract
+ACH-000397,Uterus
+ACH-000398,Lymphoid
+ACH-000401,Skin
+ACH-000402,Lymphoid
+ACH-000403,Bowel
+ACH-000404,Skin
+ACH-000405,Lymphoid
+ACH-000406,Myeloid
+ACH-000407,Uterus
+ACH-000408,Esophagus/Stomach
+ACH-000410,Bone
+ACH-000411,Kidney
+ACH-000414,Lung
+ACH-000415,Head and Neck
+ACH-000416,Lung
+ACH-000417,Pancreas
+ACH-000420,Liver
+ACH-000421,Bowel
+ACH-000422,Liver
+ACH-000424,Bone
+ACH-000425,Skin
+ACH-000427,Esophagus/Stomach
+ACH-000430,Ovary/Fallopian Tube
+ACH-000431,Lung
+ACH-000433,Kidney
+ACH-000434,Lung
+ACH-000435,Uterus
+ACH-000436,Lymphoid
+ACH-000437,CNS/Brain
+ACH-000438,Lung
+ACH-000441,Skin
+ACH-000442,Lung
+ACH-000444,Lung
+ACH-000445,CNS/Brain
+ACH-000446,Peripheral Nervous System
+ACH-000448,Lung
+ACH-000450,Skin
+ACH-000452,Esophagus/Stomach
+ACH-000454,Lung
+ACH-000455,CNS/Brain
+ACH-000456,Thyroid
+ACH-000458,Skin
+ACH-000459,Kidney
+ACH-000460,Ovary/Fallopian Tube
+ACH-000461,Biliary Tract
+ACH-000463,Lung
+ACH-000464,CNS/Brain
+ACH-000466,Esophagus/Stomach
+ACH-000467,Bowel
+ACH-000468,Pancreas
+ACH-000469,CNS/Brain
+ACH-000470,Bowel
+ACH-000471,Liver
+ACH-000472,Head and Neck
+ACH-000473,Bladder/Urinary Tract
+ACH-000475,Liver
+ACH-000476,Liver
+ACH-000477,Skin
+ACH-000478,Liver
+ACH-000479,CNS/Brain
+ACH-000480,Liver
+ACH-000481,Lung
+ACH-000483,Liver
+ACH-000484,Kidney
+ACH-000485,Esophagus/Stomach
+ACH-000486,Bladder/Urinary Tract
+ACH-000487,Myeloid
+ACH-000488,Esophagus/Stomach
+ACH-000489,Bowel
+ACH-000490,Cervix
+ACH-000491,Bowel
+ACH-000493,Liver
+ACH-000495,Kidney
+ACH-000496,Lung
+ACH-000498,Myeloid
+ACH-000499,Bone
+ACH-000500,Head and Neck
+ACH-000501,Bowel
+ACH-000502,Pancreas
+ACH-000503,Head and Neck
+ACH-000504,CNS/Brain
+ACH-000505,Soft Tissue
+ACH-000507,Esophagus/Stomach
+ACH-000510,Lung
+ACH-000511,Lung
+ACH-000512,Lymphoid
+ACH-000514,Lung
+ACH-000515,Lung
+ACH-000516,Bone
+ACH-000517,Pancreas
+ACH-000518,Head and Neck
+ACH-000519,Lymphoid
+ACH-000520,Ovary/Fallopian Tube
+ACH-000521,Lung
+ACH-000522,Bladder/Urinary Tract
+ACH-000524,Ovary/Fallopian Tube
+ACH-000525,Lung
+ACH-000527,Ovary/Fallopian Tube
+ACH-000528,Lung
+ACH-000532,Bowel
+ACH-000533,Kidney
+ACH-000535,Pancreas
+ACH-000537,Liver
+ACH-000541,Lymphoid
+ACH-000542,Ovary/Fallopian Tube
+ACH-000544,Esophagus/Stomach
+ACH-000545,Bladder/Urinary Tract
+ACH-000546,Head and Neck
+ACH-000547,Bladder/Urinary Tract
+ACH-000548,Head and Neck
+ACH-000549,Head and Neck
+ACH-000550,Skin
+ACH-000551,Myeloid
+ACH-000552,Bowel
+ACH-000554,Breast
+ACH-000556,Cervix
+ACH-000557,Myeloid
+ACH-000558,CNS/Brain
+ACH-000559,Lung
+ACH-000561,Esophagus/Stomach
+ACH-000562,Lung
+ACH-000563,Lung
+ACH-000565,Bowel
+ACH-000567,Lymphoid
+ACH-000569,Pleura
+ACH-000570,CNS/Brain
+ACH-000571,CNS/Brain
+ACH-000573,Breast
+ACH-000576,Lymphoid
+ACH-000577,Liver
+ACH-000579,Skin
+ACH-000580,Skin
+ACH-000581,Esophagus/Stomach
+ACH-000583,Lymphoid
+ACH-000584,Ovary/Fallopian Tube
+ACH-000585,Lung
+ACH-000587,Lung
+ACH-000588,Lymphoid
+ACH-000589,Lung
+ACH-000591,CNS/Brain
+ACH-000592,CNS/Brain
+ACH-000593,Bladder/Urinary Tract
+ACH-000595,CNS/Brain
+ACH-000596,Lung
+ACH-000597,Soft Tissue
+ACH-000599,Pancreas
+ACH-000601,Pancreas
+ACH-000602,Myeloid
+ACH-000604,Myeloid
+ACH-000605,Esophagus/Stomach
+ACH-000606,Head and Neck
+ACH-000607,Soft Tissue
+ACH-000608,Ovary/Fallopian Tube
+ACH-000609,CNS/Brain
+ACH-000614,Skin
+ACH-000616,Esophagus/Stomach
+ACH-000618,Head and Neck
+ACH-000619,Head and Neck
+ACH-000620,Liver
+ACH-000621,Breast
+ACH-000622,CNS/Brain
+ACH-000623,CNS/Brain
+ACH-000624,Breast
+ACH-000627,Lung
+ACH-000630,Head and Neck
+ACH-000631,CNS/Brain
+ACH-000632,Skin
+ACH-000633,Esophagus/Stomach
+ACH-000634,CNS/Brain
+ACH-000637,Esophagus/Stomach
+ACH-000638,Lung
+ACH-000639,Lung
+ACH-000645,Pleura
+ACH-000646,Ovary/Fallopian Tube
+ACH-000647,Esophagus/Stomach
+ACH-000648,Pleura
+ACH-000649,Kidney
+ACH-000651,Bowel
+ACH-000652,Pancreas
+ACH-000653,Lymphoid
+ACH-000654,Lymphoid
+ACH-000655,CNS/Brain
+ACH-000656,Lymphoid
+ACH-000657,Ovary/Fallopian Tube
+ACH-000660,Lymphoid
+ACH-000661,Skin
+ACH-000662,Lung
+ACH-000663,Ovary/Fallopian Tube
+ACH-000664,Lymphoid
+ACH-000665,Lung
+ACH-000666,Lung
+ACH-000667,Lung
+ACH-000668,Breast
+ACH-000671,Liver
+ACH-000672,Lung
+ACH-000673,CNS/Brain
+ACH-000676,CNS/Brain
+ACH-000677,Lung
+ACH-000681,Lung
+ACH-000682,Head and Neck
+ACH-000683,Bowel
+ACH-000684,Kidney
+ACH-000685,Pancreas
+ACH-000688,Ovary/Fallopian Tube
+ACH-000693,Esophagus/Stomach
+ACH-000694,Esophagus/Stomach
+ACH-000695,Lung
+ACH-000696,Ovary/Fallopian Tube
+ACH-000697,Lymphoid
+ACH-000698,Lung
+ACH-000699,Breast
+ACH-000700,Lung
+ACH-000701,Ovary/Fallopian Tube
+ACH-000702,Lymphoid
+ACH-000704,Ovary/Fallopian Tube
+ACH-000706,Lung
+ACH-000709,Kidney
+ACH-000711,Breast
+ACH-000713,Ovary/Fallopian Tube
+ACH-000714,Lymphoid
+ACH-000716,Thyroid
+ACH-000717,Esophagus/Stomach
+ACH-000718,Lung
+ACH-000719,Ovary/Fallopian Tube
+ACH-000720,Bladder/Urinary Tract
+ACH-000721,Breast
+ACH-000722,Bowel
+ACH-000724,Bladder/Urinary Tract
+ACH-000725,Breast
+ACH-000732,Head and Neck
+ACH-000734,Liver
+ACH-000735,Head and Neck
+ACH-000736,Esophagus/Stomach
+ACH-000738,CNS/Brain
+ACH-000739,Liver
+ACH-000740,Head and Neck
+ACH-000741,Bladder/Urinary Tract
+ACH-000746,Esophagus/Stomach
+ACH-000747,Lung
+ACH-000748,Bone
+ACH-000749,Lung
+ACH-000753,Bladder/Urinary Tract
+ACH-000754,Lymphoid
+ACH-000756,CNS/Brain
+ACH-000757,Lung
+ACH-000758,Esophagus/Stomach
+ACH-000760,CNS/Brain
+ACH-000762,Head and Neck
+ACH-000763,Lymphoid
+ACH-000764,Esophagus/Stomach
+ACH-000765,Skin
+ACH-000766,Lung
+ACH-000767,Lung
+ACH-000768,Breast
+ACH-000769,Lung
+ACH-000770,Myeloid
+ACH-000771,Head and Neck
+ACH-000773,Lymphoid
+ACH-000774,Lung
+ACH-000775,Lung
+ACH-000776,CNS/Brain
+ACH-000777,Esophagus/Stomach
+ACH-000778,Head and Neck
+ACH-000781,Lung
+ACH-000782,Lymphoid
+ACH-000783,Breast
+ACH-000784,Esophagus/Stomach
+ACH-000785,Lung
+ACH-000787,Lung
+ACH-000788,Skin
+ACH-000790,Lung
+ACH-000791,Lung
+ACH-000792,Kidney
+ACH-000793,Esophagus/Stomach
+ACH-000794,Head and Neck
+ACH-000796,Ovary/Fallopian Tube
+ACH-000798,Bowel
+ACH-000799,Skin
+ACH-000800,Lung
+ACH-000801,Skin
+ACH-000802,Bladder/Urinary Tract
+ACH-000804,Peripheral Nervous System
+ACH-000805,Skin
+ACH-000807,CNS/Brain
+ACH-000809,Esophagus/Stomach
+ACH-000810,Skin
+ACH-000811,Ovary/Fallopian Tube
+ACH-000817,Lymphoid
+ACH-000819,CNS/Brain
+ACH-000820,Bowel
+ACH-000821,Lymphoid
+ACH-000822,Skin
+ACH-000823,Esophagus/Stomach
+ACH-000824,Esophagus/Stomach
+ACH-000826,Lung
+ACH-000827,Skin
+ACH-000829,Lymphoid
+ACH-000831,Uterus
+ACH-000832,Head and Neck
+ACH-000833,Soft Tissue
+ACH-000834,Bladder/Urinary Tract
+ACH-000835,Soft Tissue
+ACH-000836,Head and Neck
+ACH-000837,Lung
+ACH-000838,Lymphoid
+ACH-000839,Bladder/Urinary Tract
+ACH-000840,Lung
+ACH-000841,Lung
+ACH-000843,Lung
+ACH-000845,Lung
+ACH-000846,Head and Neck
+ACH-000847,Esophagus/Stomach
+ACH-000848,Liver
+ACH-000849,Breast
+ACH-000851,Lung
+ACH-000853,Lung
+ACH-000855,Esophagus/Stomach
+ACH-000856,Breast
+ACH-000858,Lung
+ACH-000859,Breast
+ACH-000860,Lung
+ACH-000861,Lung
+ACH-000862,Bladder/Urinary Tract
+ACH-000863,CNS/Brain
+ACH-000864,Uterus
+ACH-000865,Esophagus/Stomach
+ACH-000866,Lung
+ACH-000867,Lung
+ACH-000869,Lung
+ACH-000871,Lung
+ACH-000872,Lung
+ACH-000873,Esophagus/Stomach
+ACH-000874,Lymphoid
+ACH-000876,Breast
+ACH-000878,Lung
+ACH-000879,Uterus
+ACH-000880,Esophagus/Stomach
+ACH-000881,Skin
+ACH-000882,Skin
+ACH-000884,Skin
+ACH-000885,Ovary/Fallopian Tube
+ACH-000886,Lung
+ACH-000887,CNS/Brain
+ACH-000888,Lung
+ACH-000889,Lymphoid
+ACH-000890,Lung
+ACH-000894,Lung
+ACH-000896,Bladder/Urinary Tract
+ACH-000898,Esophagus/Stomach
+ACH-000899,Skin
+ACH-000900,Lung
+ACH-000901,Lung
+ACH-000903,Thyroid
+ACH-000905,Bladder/Urinary Tract
+ACH-000906,Ovary/Fallopian Tube
+ACH-000907,Kidney
+ACH-000910,Breast
+ACH-000911,Esophagus/Stomach
+ACH-000912,Lung
+ACH-000913,Uterus
+ACH-000914,Lymphoid
+ACH-000915,Skin
+ACH-000916,Lung
+ACH-000917,Esophagus/Stomach
+ACH-000919,Esophagus/Stomach
+ACH-000920,Myeloid
+ACH-000921,Lung
+ACH-000922,Lymphoid
+ACH-000924,Lung
+ACH-000926,Bowel
+ACH-000928,Uterus
+ACH-000929,Lung
+ACH-000932,Esophagus/Stomach
+ACH-000934,Breast
+ACH-000935,Bowel
+ACH-000936,Ovary/Fallopian Tube
+ACH-000937,Lymphoid
+ACH-000938,Lymphoid
+ACH-000939,Uterus
+ACH-000941,Uterus
+ACH-000943,Bowel
+ACH-000944,Lymphoid
+ACH-000945,Lung
+ACH-000946,Uterus
+ACH-000947,Ovary/Fallopian Tube
+ACH-000948,Esophagus/Stomach
+ACH-000950,Bowel
+ACH-000953,Lymphoid
+ACH-000956,Prostate
+ACH-000957,Bowel
+ACH-000958,Bowel
+ACH-000959,Bowel
+ACH-000960,Lymphoid
+ACH-000961,Uterus
+ACH-000962,Ovary/Fallopian Tube
+ACH-000963,Bowel
+ACH-000965,Uterus
+ACH-000966,Ovary/Fallopian Tube
+ACH-000968,Skin
+ACH-000969,Bowel
+ACH-000970,Bowel
+ACH-000971,Bowel
+ACH-000972,Uterus
+ACH-000973,Bladder/Urinary Tract
+ACH-000974,Uterus
+ACH-000975,Lung
+ACH-000976,Biliary Tract
+ACH-000977,Prostate
+ACH-000978,Uterus
+ACH-000979,Prostate
+ACH-000980,Lung
+ACH-000981,Lymphoid
+ACH-000983,Myeloid
+ACH-000984,Uterus
+ACH-000985,Bowel
+ACH-000986,Bowel
+ACH-000988,Uterus
+ACH-000991,Bowel
+ACH-000993,Uterus
+ACH-000994,Uterus
+ACH-000995,Lymphoid
+ACH-000996,Uterus
+ACH-000997,Bowel
+ACH-001001,Bone
+ACH-001016,CNS/Brain
+ACH-001020,CNS/Brain
+ACH-001028,CNS/Brain
+ACH-001029,Bone
+ACH-001031,CNS/Brain
+ACH-001033,CNS/Brain
+ACH-001036,Myeloid
+ACH-001038,Bone
+ACH-001041,Skin
+ACH-001048,Ovary/Fallopian Tube
+ACH-001050,Soft Tissue
+ACH-001053,CNS/Brain
+ACH-001067,CNS/Brain
+ACH-001075,Lung
+ACH-001096,Soft Tissue
+ACH-001098,Pancreas
+ACH-001099,Soft Tissue
+ACH-001111,Lymphoid
+ACH-001119,Lymphoid
+ACH-001128,Soft Tissue
+ACH-001129,Myeloid
+ACH-001134,Lymphoid
+ACH-001151,Ovary/Fallopian Tube
+ACH-001163,Kidney
+ACH-001164,Soft Tissue
+ACH-001184,Soft Tissue
+ACH-001190,Skin
+ACH-001192,Bone
+ACH-001193,Bone
+ACH-001194,Kidney
+ACH-001196,Soft Tissue
+ACH-001197,Lymphoid
+ACH-001201,CNS/Brain
+ACH-001211,Soft Tissue
+ACH-001227,Head and Neck
+ACH-001229,Head and Neck
+ACH-001232,CNS/Brain
+ACH-001270,Soft Tissue
+ACH-001274,Soft Tissue
+ACH-001275,Bone
+ACH-001277,Soft Tissue
+ACH-001278,Ovary/Fallopian Tube
+ACH-001279,Ovary/Fallopian Tube
+ACH-001280,Soft Tissue
+ACH-001283,Bone
+ACH-001289,CNS/Brain
+ACH-001295,Eye
+ACH-001300,Peripheral Nervous System
+ACH-001301,Peripheral Nervous System
+ACH-001302,Peripheral Nervous System
+ACH-001303,Peripheral Nervous System
+ACH-001306,Thyroid
+ACH-001307,Thyroid
+ACH-001310,Kidney
+ACH-001318,Liver
+ACH-001322,Soft Tissue
+ACH-001328,Skin
+ACH-001329,CNS/Brain
+ACH-001332,Head and Neck
+ACH-001333,Cervix
+ACH-001334,Cervix
+ACH-001336,Cervix
+ACH-001338,Peripheral Nervous System
+ACH-001340,Ovary/Fallopian Tube
+ACH-001341,Cervix
+ACH-001344,Peripheral Nervous System
+ACH-001345,Bowel
+ACH-001346,Head and Neck
+ACH-001347,Head and Neck
+ACH-001353,Pancreas
+ACH-001354,Peripheral Nervous System
+ACH-001356,Thyroid
+ACH-001360,Cervix
+ACH-001366,Peripheral Nervous System
+ACH-001367,Peripheral Nervous System
+ACH-001368,Esophagus/Stomach
+ACH-001370,Ovary/Fallopian Tube
+ACH-001374,Ovary/Fallopian Tube
+ACH-001375,Pancreas
+ACH-001376,Pancreas
+ACH-001377,Pancreas
+ACH-001379,Pancreas
+ACH-001380,Pancreas
+ACH-001382,Pancreas
+ACH-001385,Head and Neck
+ACH-001386,Lung
+ACH-001388,Breast
+ACH-001389,Breast
+ACH-001390,Breast
+ACH-001391,Breast
+ACH-001392,Breast
+ACH-001393,Breast
+ACH-001394,Breast
+ACH-001396,Breast
+ACH-001398,Kidney
+ACH-001399,Bowel
+ACH-001400,Vulva/Vagina
+ACH-001401,Adrenal Gland
+ACH-001402,Cervix
+ACH-001403,Ovary/Fallopian Tube
+ACH-001407,Bladder/Urinary Tract
+ACH-001408,Bladder/Urinary Tract
+ACH-001409,Bladder/Urinary Tract
+ACH-001411,Bladder/Urinary Tract
+ACH-001412,Bladder/Urinary Tract
+ACH-001413,Bladder/Urinary Tract
+ACH-001414,Bladder/Urinary Tract
+ACH-001415,Bladder/Urinary Tract
+ACH-001416,Bladder/Urinary Tract
+ACH-001418,Ovary/Fallopian Tube
+ACH-001419,Breast
+ACH-001421,Eye
+ACH-001422,Prostate
+ACH-001428,Bone
+ACH-001430,Bone
+ACH-001431,Bone
+ACH-001433,Soft Tissue
+ACH-001442,Skin
+ACH-001443,Thyroid
+ACH-001450,Lymphoid
+ACH-001451,Cervix
+ACH-001453,Prostate
+ACH-001454,Bowel
+ACH-001458,Bowel
+ACH-001459,Bowel
+ACH-001460,Bowel
+ACH-001461,Bowel
+ACH-001465,Peripheral Nervous System
+ACH-001481,Peripheral Nervous System
+ACH-001484,Lymphoid
+ACH-001494,Biliary Tract
+ACH-001495,Uterus
+ACH-001496,Esophagus/Stomach
+ACH-001497,Esophagus/Stomach
+ACH-001498,Lymphoid
+ACH-001500,Esophagus/Stomach
+ACH-001502,Testis
+ACH-001508,Head and Neck
+ACH-001509,Head and Neck
+ACH-001510,Head and Neck
+ACH-001511,Head and Neck
+ACH-001513,Cervix
+ACH-001515,Cervix
+ACH-001518,Uterus
+ACH-001520,Lymphoid
+ACH-001521,Skin
+ACH-001522,Skin
+ACH-001523,Skin
+ACH-001524,Skin
+ACH-001525,Cervix
+ACH-001526,Bone
+ACH-001528,Thyroid
+ACH-001529,Uterus
+ACH-001530,Uterus
+ACH-001532,Kidney
+ACH-001533,Lymphoid
+ACH-001536,Biliary Tract
+ACH-001538,Biliary Tract
+ACH-001539,Lymphoid
+ACH-001542,Head and Neck
+ACH-001543,Head and Neck
+ACH-001547,Pleura
+ACH-001548,Peripheral Nervous System
+ACH-001549,Lung
+ACH-001550,Skin
+ACH-001551,Skin
+ACH-001552,Skin
+ACH-001554,Eye
+ACH-001555,Pleura
+ACH-001556,Pleura
+ACH-001557,Pleura
+ACH-001558,Pleura
+ACH-001559,Pleura
+ACH-001560,Pleura
+ACH-001562,Pleura
+ACH-001563,Skin
+ACH-001566,Skin
+ACH-001567,Skin
+ACH-001568,Skin
+ACH-001570,Skin
+ACH-001577,Myeloid
+ACH-001578,Testis
+ACH-001603,Peripheral Nervous System
+ACH-001605,CNS/Brain
+ACH-001607,Biliary Tract
+ACH-001608,CNS/Brain
+ACH-001609,CNS/Brain
+ACH-001610,CNS/Brain
+ACH-001611,CNS/Brain
+ACH-001613,Myeloid
+ACH-001616,Lymphoid
+ACH-001618,Myeloid
+ACH-001619,Biliary Tract
+ACH-001622,CNS/Brain
+ACH-001623,CNS/Brain
+ACH-001624,CNS/Brain
+ACH-001625,Head and Neck
+ACH-001626,Head and Neck
+ACH-001627,Prostate
+ACH-001628,Ovary/Fallopian Tube
+ACH-001630,Ovary/Fallopian Tube
+ACH-001634,Lymphoid
+ACH-001641,Head and Neck
+ACH-001642,Lymphoid
+ACH-001645,Skin
+ACH-001647,Myeloid
+ACH-001648,Prostate
+ACH-001649,Prostate
+ACH-001650,Cervix
+ACH-001651,Cervix
+ACH-001652,Cervix
+ACH-001653,Esophagus/Stomach
+ACH-001654,Esophagus/Stomach
+ACH-001655,Uterus
+ACH-001656,Myeloid
+ACH-001662,Breast
+ACH-001664,Esophagus/Stomach
+ACH-001668,Testis
+ACH-001669,Lymphoid
+ACH-001670,CNS/Brain
+ACH-001673,Biliary Tract
+ACH-001674,Peripheral Nervous System
+ACH-001676,Head and Neck
+ACH-001677,Lymphoid
+ACH-001683,Breast
+ACH-001685,Lymphoid
+ACH-001687,Kidney
+ACH-001688,Kidney
+ACH-001690,Head and Neck
+ACH-001691,Head and Neck
+ACH-001692,Head and Neck
+ACH-001694,Head and Neck
+ACH-001695,Head and Neck
+ACH-001696,Head and Neck
+ACH-001698,Head and Neck
+ACH-001699,Head and Neck
+ACH-001701,Head and Neck
+ACH-001702,Soft Tissue
+ACH-001707,Lymphoid
+ACH-001709,Lymphoid
+ACH-001711,CNS/Brain
+ACH-001715,Bone
+ACH-001719,Ovary/Fallopian Tube
+ACH-001736,Lymphoid
+ACH-001737,Lymphoid
+ACH-001740,Soft Tissue
+ACH-001745,Soft Tissue
+ACH-001750,Soft Tissue
+ACH-001786,Bowel
+ACH-001791,Soft Tissue
+ACH-001793,Soft Tissue
+ACH-001794,Soft Tissue
+ACH-001796,Soft Tissue
+ACH-001799,Soft Tissue
+ACH-001802,Soft Tissue
+ACH-001804,Soft Tissue
+ACH-001814,Bone
+ACH-001819,Breast
+ACH-001820,Breast
+ACH-001834,Biliary Tract
+ACH-001838,Biliary Tract
+ACH-001839,Biliary Tract
+ACH-001841,Biliary Tract
+ACH-001842,Biliary Tract
+ACH-001843,Biliary Tract
+ACH-001844,Biliary Tract
+ACH-001848,Biliary Tract
+ACH-001849,Biliary Tract
+ACH-001850,Biliary Tract
+ACH-001852,Biliary Tract
+ACH-001853,Liver
+ACH-001856,Biliary Tract
+ACH-001857,Biliary Tract
+ACH-001858,Biliary Tract
+ACH-001861,Biliary Tract
+ACH-001862,Ampulla of Vater
+ACH-001863,Biliary Tract
+ACH-001864,Biliary Tract
+ACH-001959,Biliary Tract
+ACH-001960,Biliary Tract
+ACH-001961,Biliary Tract
+ACH-001970,Skin
+ACH-001972,Skin
+ACH-001973,Skin
+ACH-001975,Skin
+ACH-001977,Pleura
+ACH-001982,Skin
+ACH-001986,Skin
+ACH-001990,Skin
+ACH-001991,Ovary/Fallopian Tube
+ACH-001992,Pleura
+ACH-001993,Lymphoid
+ACH-001997,Biliary Tract
+ACH-001999,Pancreas
+ACH-002005,Skin
+ACH-002014,Eye
+ACH-002015,Eye
+ACH-002016,Eye
+ACH-002019,Cervix
+ACH-002020,Cervix
+ACH-002021,Uterus
+ACH-002023,Ampulla of Vater
+ACH-002024,Bowel
+ACH-002025,Bowel
+ACH-002027,Uterus
+ACH-002029,Head and Neck
+ACH-002033,Pleura
+ACH-002035,Lung
+ACH-002039,Pancreas
+ACH-002040,Vulva/Vagina
+ACH-002041,Thyroid
+ACH-002042,Head and Neck
+ACH-002043,Head and Neck
+ACH-002044,Head and Neck
+ACH-002045,Head and Neck
+ACH-002046,Uterus
+ACH-002048,Soft Tissue
+ACH-002051,Lung
+ACH-002052,Lung
+ACH-002055,Lymphoid
+ACH-002059,Lymphoid
+ACH-002060,Myeloid
+ACH-002062,Lymphoid
+ACH-002066,Peripheral Nervous System
+ACH-002067,Bone
+ACH-002069,Bone
+ACH-002070,CNS/Brain
+ACH-002077,Lung
+ACH-002080,Peripheral Nervous System
+ACH-002084,Skin
+ACH-002214,Lymphoid
+ACH-002215,Lymphoid
+ACH-002283,Peripheral Nervous System
+ACH-002291,Testis
+ACH-002399,Breast
+ACH-002433,Bone
+ACH-002446,Esophagus/Stomach
+ACH-002462,Eye
+ACH-002470,Bone
+ACH-002471,Bone
+ACH-002475,Myeloid
+ACH-002478,Lymphoid
+ACH-002485,Lymphoid
+ACH-002486,Ovary/Fallopian Tube
+ACH-002490,Lung
+ACH-002499,Breast
+ACH-002500,Lymphoid
+ACH-002508,Skin
+ACH-002510,Skin
+ACH-002511,Skin
+ACH-002512,Skin
+ACH-002522,Lung
+ACH-002523,Liver
+ACH-002524,Ovary/Fallopian Tube
+ACH-002526,Lung
+ACH-002528,Kidney
+ACH-002531,Lung
+ACH-002533,Kidney
+ACH-002535,Bowel
+ACH-002538,Bowel
+ACH-002544,Esophagus/Stomach
+ACH-002647,Biliary Tract
+ACH-002650,Lung
+ACH-002654,Bowel
+ACH-002659,Bowel
+ACH-002660,Bowel
+ACH-002662,Bowel
+ACH-002664,Bowel
+ACH-002669,Bowel
+ACH-002672,Pancreas
+ACH-002677,Lymphoid
+ACH-002678,Lymphoid
+ACH-002680,CNS/Brain
+ACH-002681,CNS/Brain
+ACH-002687,Eye
+ACH-002688,Bone
+ACH-002690,Bone
+ACH-002693,Peripheral Nervous System
+ACH-002705,Esophagus/Stomach
+ACH-002710,Peripheral Nervous System
+ACH-002711,Head and Neck
+ACH-002778,Bone
+ACH-002780,Bone
+ACH-002782,Soft Tissue
+ACH-002784,Soft Tissue
+ACH-002785,Soft Tissue
+ACH-002792,Soft Tissue
+ACH-002799,Peripheral Nervous System
+ACH-002800,Peripheral Nervous System
+ACH-002801,Peripheral Nervous System
+ACH-002806,CNS/Brain
+ACH-002834,Bone
+ACH-002847,Skin
+ACH-002922,Peripheral Nervous System
+ACH-002925,Eye
+ACH-002926,Eye
+ACH-002928,Skin
+ACH-003177,Soft Tissue
+ACH-003180,Soft Tissue
+ACH-003184,Soft Tissue
+ACH-003191,Bone
+ACH-003273,Myeloid

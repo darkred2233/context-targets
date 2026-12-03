@@ -1,0 +1,5 @@
+discovery,timepoint,original_pair_candidates,measured,matches_direction,matches_and_author_q_lt_05
+original,Early,23,14,12,5
+original,Late,23,14,14,12
+leave_Lawson_out,Early,11,9,8,5
+leave_Lawson_out,Late,11,9,9,8

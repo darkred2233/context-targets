@@ -327,6 +327,8 @@ python scripts/09_december_audit_report.py
 
 随机种子为 20261201。测试折清零、药理分层、临床终点分母、置换 FDR、原始文件校验与 LMM 双实现的一致性由报告脚本核验。精确数字以链接的分析表为准。""",
     )
+    if (REPORT.parent / "因果分析实验报告_2026-12-03.md").exists():
+        chapters.insert(1, "2026-12-03 补充：随机对照预测性检验、同模型环境对比、DepMap 阴性对照校准及中介分析见[因果分析实验报告](因果分析实验报告_2026-12-03.md)。")
     REPORT.write_text("\n\n".join(chapters) + "\n", encoding="utf-8")
     for path, relative in [
         (ROOT / "README.md", "docs/" + REPORT.name),

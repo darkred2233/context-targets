@@ -1,0 +1,8 @@
+ctx_a,ctx_b,n_blocks,n_measured,n_complete,n_within_flip,n_mean_flip,n_abs_contrast_ge_5,p_exact,signflip_eFDR,exact_patterns,min_two_sided_p,n_strength,strength_sign_agreement
+CTL_Coculture,Cytokine_IFNg,1,19007,19007,9,9,68,,,0,,19007,0.9033513968537907
+CTL_Coculture,Cytokine_TNFa,1,19006,19006,10,10,121,,,0,,19006,0.7962748605703462
+CTL_Coculture,NK_Coculture,1,20430,20430,3,3,63,,,0,,20430,0.7240332843857072
+Cytokine_IFNg,Cytokine_TNFa,1,19055,19055,1,1,38,,,0,,19053,0.7584107489634179
+Cytokine_IFNg,NK_Coculture,1,20182,20182,22,22,62,,,0,,20182,0.9758695867604796
+InVivo_ICB,InVivo_ICB_NKDepleted,2,2695,2695,18,0,18,,,0,,2695,0.7736549165120594
+InVivo_ICB,InVivo_WT_Immune,8,20931,20931,9,0,0,1.0,,256,0.0078125,20931,0.7979551860876213
