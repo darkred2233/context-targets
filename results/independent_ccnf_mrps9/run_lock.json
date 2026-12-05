@@ -1,0 +1,32 @@
+{
+  "executed_on": "2026-12-03",
+  "discovery_commit": "edbae7e669d5552d5d400d56c1a652f56f53e46b",
+  "discovery_files": {
+    "docs/CCNF与MRPS9_独立复核实验计划.md": "a646835d172986eedd5056c9519a7bc81686242744b7088aea46caf44d739a39",
+    "results/tables/module1/m1_screen_qc_audit_102.csv": "1979fce1ce4402de86142bea1e67831ff6230e9e7364d35b61dbaeee093ed396",
+    "results/tables/causal/c2_design_inventory.csv": "7c47ee22aa86f289097dd6136ff74c3ac7299dbd3356766c4853bd9422561b0e",
+    "results/tables/causal/c2_within_block_gene_contrasts.csv": "f0f55eab26be4a643c3eef95052a74a06299fc23b597b5ac82aca3f00927de58",
+    "results/tables/causal/input_manifest_sha256.csv": "7a12a011010e86005aa6b17be3517c86efc53317424a291eae63753797c2178b",
+    "data_processed/layer1_crispr/immune_screens_zscore_matrix.parquet": "dc32ea752114a0daea6f812a541be6c36f89a466823f51d58a290c5a8d8809c7"
+  },
+  "python": "3.13.9",
+  "python_packages": {
+    "requests": "2.32.5",
+    "openpyxl": "3.1.5",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "pyarrow": "21.0.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.6"
+  },
+  "R": "4.6.2",
+  "edgeR": "5.0.0",
+  "limma": "4.0.0",
+  "statmod": "1.5.2",
+  "prepared_files": {
+    "inputs/guide_counts.tsv.gz": "745b99a9ddbebc2fe2cd80c0da780ed8d9217c68c6566bf796ec4287e52aefbe",
+    "inputs/guide_mapping.csv": "e874b55ee75a6c848cdb39f1348842dfc5b541f0c72262f328772883ce2be7dc",
+    "samples.csv": "cef9451f756ee1a521e59b16b4e44200ded8421c8ada5a4d85fd38f65d11afa8",
+    "author_crosscheck.csv": "e124fab8f9758d91b2f2eee160c59eb41259fc8e9dfdc1918258aac57740184c"
+  }
+}

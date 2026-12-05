@@ -1,0 +1,5 @@
+published_treatment,S7_control_assignment,S7_control_suffix,n_shared_genes,spearman_r,pearson_r,median_abs_error_log2,mean_abs_error_log2,median_signed_error_log2
+A,as_labeled_in_S7,A,18573,0.98704513,0.95595937,0.020566477,0.069041553,0.0098326988
+A,swap_S7_controls,B,18573,0.78664776,0.77128146,0.2168558,0.29378684,0.089666012
+B,as_labeled_in_S7,B,18573,0.98748391,0.96602723,0.021696107,0.066705954,0.0044270346
+B,swap_S7_controls,A,18573,0.78522424,0.77809149,0.21378658,0.28551744,-0.044578578

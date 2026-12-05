@@ -1,0 +1,17 @@
+"fit","environment","replicate","treated_sample","control_sample","gene","treated_reads","control_reads","log2_ratio"
+"primary","IFN","A","CRC_9_IFNg_A","CRC_9_Ctrl_IFNg_A","CCNF",290,165,0.981889219121249
+"primary","IFN","A","CRC_9_IFNg_A","CRC_9_Ctrl_IFNg_A","MRPS9",419,238,0.984580947504107
+"primary","IFN","B","CRC_9_IFNg_B","CRC_9_Ctrl_IFNg_B","CCNF",218,141,0.449039116865565
+"primary","IFN","B","CRC_9_IFNg_B","CRC_9_Ctrl_IFNg_B","MRPS9",419,198,0.901723564146452
+"primary","Tcell","A","CRC_9_TCells_A","CRC_9_Ctrl_TCells_A","CCNF",172,227,-0.276996073149136
+"primary","Tcell","A","CRC_9_TCells_A","CRC_9_Ctrl_TCells_A","MRPS9",215,327,-0.481568384550803
+"primary","Tcell","B","CRC_9_TCells_B","CRC_9_Ctrl_TCells_B","CCNF",152,231,-0.26567867030918
+"primary","Tcell","B","CRC_9_TCells_B","CRC_9_Ctrl_TCells_B","MRPS9",248,342,-0.125738758202303
+"primary","TNF","A","CRC_9_TNFa_A","CRC_9_CTRL_TNFa_A","CCNF",1071,2144,-0.509583110736355
+"primary","TNF","A","CRC_9_TNFa_A","CRC_9_CTRL_TNFa_A","MRPS9",581,1442,-0.819143764792188
+"primary","TNF","B","CRC_9_TNFa_B","CRC_9_CTRL_TNFa_B","CCNF",1076,2053,-0.52404125659592
+"primary","TNF","B","CRC_9_TNFa_B","CRC_9_CTRL_TNFa_B","MRPS9",1423,1924,-0.0275349177331281
+"round2","Tcell","A","CRC_9_TCells_A1","CRC_9_Ctrl_TCells_A1","CCNF",17,57,-0.257733545549242
+"round2","Tcell","A","CRC_9_TCells_A1","CRC_9_Ctrl_TCells_A1","MRPS9",33,197,-1.08767945316969
+"round2","Tcell","B","CRC_9_TCells_B1","CRC_9_Ctrl_TCells_B1","CCNF",218,95,2.62157844320976
+"round2","Tcell","B","CRC_9_TCells_B1","CRC_9_Ctrl_TCells_B1","MRPS9",38,206,-1.00008351738878

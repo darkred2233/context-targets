@@ -2,6 +2,10 @@
 data_raw/
 data_processed/
 
+# Original third-party files for the CRC-09 reanalysis (download locations in sources.csv)
+/results/independent_ccnf_mrps9/raw/
+/results/independent_ccnf_mrps9/raw_metadata/
+
 # Local session handoff notes
 docs/HANDOFF_*.md
 

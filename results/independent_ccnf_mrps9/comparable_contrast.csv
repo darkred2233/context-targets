@@ -1,0 +1,2 @@
+"comparison","gene","log2FC","ci_low","ci_high","p_two_sided","passed_filter"
+"(IFN - own CTRL) - (TNF - own CTRL)","CCNF",1.24164261983323,-0.213830234889887,2.70059188323158,0.08744732152315,TRUE

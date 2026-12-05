@@ -1,0 +1,28 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=C                        LC_CTYPE=English_United States.utf8
+[3] LC_MONETARY=C                       LC_NUMERIC=C                       
+[5] LC_TIME=C                          
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_5.0.0 limma_4.0.0
+
+loaded via a namespace (and not attached):
+[1] compiler_4.6.2 statmod_1.5.2 
+supplied guides 37722 unique assigned gene rows 18584 non-targeting guides 200 unassigned guides 449 
+primary tested genes 18584 input genes 18584 observations 12 parameters 9 ordinary residual df 3 edgeR NB dispersion 0.0496887 
+round2 tested genes 18548 input genes 18584 observations 4 parameters 3 ordinary residual df 1 edgeR NB dispersion 0.170143 
+IFN_controls_swapped tested genes 18584 input genes 18584 observations 12 parameters 9 ordinary residual df 3 edgeR NB dispersion 0.0494168 
+IFN_unpaired tested genes 18584 input genes 18584 observations 12 parameters 8 ordinary residual df 4 edgeR NB dispersion 0.0407515 
