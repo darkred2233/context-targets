@@ -2,6 +2,8 @@
 
 同一基因受到抑制后，肿瘤细胞在一种免疫环境中可能更容易被清除，在另一种环境中却可能更耐受。Context-Targets 整合公开的免疫 CRISPR 筛选、原代人 T 细胞扰动、患者单细胞转录组、临床免疫治疗队列与 ChEMBL 药物注释，系统评估**免疫靶点的环境依赖性、跨实验室排序的适用边界与反向耐药风险，以及临床转化的测量约束**。
 
+**2026-12-07 门控与跨环境迁移。** 18 项研究的严格留出验证中，训练数据标记为预警的基因在留出臂上的反噬率为 17.88%，未预警组为 4.31%（仅限全局分数提示增敏的基因，研究等权）。38 个测试臂中，分环境排序的 C 层最多只有 4 个基因，排序改善无法检验。在 Dubrot 的 8 个同模型配对中，体内免疫 → 体内 ICB 的 Top-100 保留率为 62.1%，反向为 64.4%。CTL 与体内 ICB 的对比仅能描述跨研究差异。[R1 门控验证与图 3F–H](docs/R1_模块一门控留出验证.md) · [Q1 迁移表与图 2F](docs/Q1_跨环境迁移.md) · [D2/D1 设计与方差诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md)
+
 **2026-12-03 因果分析补充。** 在 CheckMate 025 的 250 例 RNA 子集中，预设的 CD8 × 随机治疗组 OS 交互 HR 为 1.008（95% CI 0.728–1.396）；JAVELIN 的 726 例 PFS 验证亦未检出显著交互。214 个反转候选中，2 个在原环境对达到同方向的配对双阈值。这两个候选随后在独立的人结直肠癌类器官 CRC-09 中复核。CCNF 的两侧点估计符合预测，但 IFN-γ 一侧随引导和汇总方法而变；MRPS9 仅 TNF-α 一侧方向吻合。两项预设联合检验均未通过。[独立复核报告](results/independent_ccnf_mrps9/复核报告.md) · [复核代码与运行说明](results/independent_ccnf_mrps9/运行说明.md)
 
 Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14/14，仍需区分体内免疫与 ICB 暴露。74 对预选遗传开关中，61 对通过 DML 与阴性对照校准的双重门槛。156 人的中介分析未检出 9p21.3 缺失经 CTL/IFN 评分影响生存的间接效应，两臂间接效应差为 −0.22 月（95% CI −1.61 至 +0.87）。[C0–C4 完整报告与复现步骤](docs/因果分析实验报告_2026-12-03.md) · [结果与敏感性分析](results/tables/causal/)
@@ -11,7 +13,7 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 - **跨环境反转与噪声边界**：在去除 2D 内源生长依赖并排除泛必需基因的主口径下（18,063 个基因），双向阈值 ±2.5 检出 **214** 个方向反转候选基因，显著高于 1,000 次列置换中位数 70（单侧 $p = 0.001$），但**经验假发现率（eFDR）为 32.7%**。同环境拆分对照表明，仅 `CTL vs InVivo_ICB` 呈现高于组内拆分噪声的跨研究方向差异（2.56×–5.75×）；单基因独立留研究方向复现为 8/19（$p = 0.0775$）。
 - **跨研究留出验证（LOSO）与适用边界**：在 **18 项独立研究、38 个测试臂、5 类环境**的严格双清零（同时排除测试研究与同名细胞模型）LOSO 中：
   - 主方法 `Context_Adaptive_EB_LOSO`（固定经验贝叶斯收缩）在研究级显著优于 `Standard_Kolde_RRA`——**Top-50 平均 Z 降低 0.375**（14/18 研究胜，双侧 Wilcoxon $p = 0.0237$），**反向耐药比例降低 5.21 个百分点**（研究等权 3.42% vs 8.62%，13/18 研究胜，$p = 0.0056$）；
-  - 与 `Global_Immune_Avg` 相比，**跨环境总体持平**（研究级 $\Delta Z = -0.059$，$p = 0.899$），但在环境间呈显著分化：`CTL`（$\Delta Z = -0.722$）和 `InVivo_WT_Immune`（$\Delta Z = -0.603$）明显占优，而 `CAR-T`、`IFN-γ`、`NK` 弱于全局均值。线性混合模型方差分解显示环境间方差（0.3065）远大于研究间方差（0.0948），5 类随机环境在 10–50 项研究的功效模拟中均未达 80%；但在训练集预选的高异质性 500 基因池中，分环境方法能把增敏效应提升近一倍并压低反噬。
+  - 与 `Global_Immune_Avg` 相比，**跨环境总体持平**（研究级 $\Delta Z = -0.059$，$p = 0.899$），但在环境间呈显著分化：`CTL`（$\Delta Z = -0.722$）和 `InVivo_WT_Immune`（$\Delta Z = -0.603$）明显占优，而 `CAR-T`、`IFN-γ`、`NK` 弱于全局均值。对方法逐臂增益的线性混合模型估计，环境间方差为 0.3065、研究间为 0.0948，5 类随机环境在 10–50 项研究的功效模拟中均未达 80%；但在训练集预选的高异质性 500 基因池中，分环境方法能把增敏效应提升近一倍并压低反噬。
 - **单细胞、临床边界与药理分层**：在去共线后的 6 个单药 ICB 基线队列（767 例 OS / 705 例 ORR）中，CD8 主效应显著阳性（OS $p = 0.017$，ORR $p = 0.0044$），预设的 `MHC-I 表达残差 × NK/CD8` 交互为清晰阴性（OS $p = 0.279$，ORR $p = 0.852$），明确了单药转录组队列的测量边界；ChEMBL 一级直接抑制剂风险分层锁定 **6** 个选择性直接抑制且 T 细胞安全/双效的候选靶点、**9** 个具多靶点/共靶必需风险的候选及 **3** 个靶点自身具 T 细胞误伤风险的候选。
 
 仓库包含完整分析与审计代码、11 组主图（图 1–6）、功效模拟图及各模块 CSV 结果表。可直接浏览[研究图表](results/figures)、[统计结果](results/tables)、[12 月 1 日审计报告](docs/免疫环境实验结果_2026-12-01.md)与[原始数据文件清单](results/tables/four_layer_data_manifest.csv)。
@@ -41,7 +43,7 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 * **同环境噪声对照与同研究复现**：在 ±2.5 阈值下，`CTL vs InVivo_ICB` 的跨环境反转率是同环境对半拆分基线的 **2.56×（Lawson）至 5.75×（Dubrot）**，而 `CTL vs NK` 未明显高于组内噪声（0.70×–1.38×）。在同研究多环境配对中，内部图谱可验证候选 71/100 方向一致，但严格留出被验证研究后为 8/19（$p = 0.0775$），跨双阈值复现为 0/19。[同环境拆分对照](results/tables/december_audit/m1_split_pairs.csv) · [同研究方向核验](results/tables/december_audit/m1_direction.csv)
 * **代表性机制反转轴**：
   * **MHC-I / IFN-γ 轴**（`B2M`、`TAP1/2`、`STAT1`、`IFNGR1/2`）：在 CTL 中强耐受，在保留 NK 的体内模型与 NK 共培养中转增敏；Dubrot NK 清除对照（CT26、KPC）显示清除 NK 后两个模型的增敏幅度均减弱（如 `B2M` 在 CT26 由 −9.09 减弱至 −4.57，KPC 由 −5.33 减弱至 −2.30）。[NK 清除对照](results/tables/december_audit/m1_depletion.csv)
-  * **GPI 锚定合成轴**（`GPAA1`、`PIGS`、`PIGW`、`PIGK`、`PIGT`、`PIGU`）：在靶向 GPI 锚定抗原 MSLN 的 `Hagel 2022` CAR-T 筛选中一致强耐药（+8.06 至 +11.77），而在 `Larson/Wang`（跨膜靶点）中接近 0、在 `Lawson` CTL 中一致增敏（−1.76 至 −3.65），直接解释了不同 CAR-T 研究间的机制异质性。[GPI 逐模型表](results/tables/december_audit/m1_gpi.csv)
+  * **GPI 锚定合成轴**（`GPAA1`、`PIGS`、`PIGW`、`PIGK`、`PIGT`、`PIGU`）：在靶向 GPI 锚定抗原 MSLN 的 `Hagel 2022` CAR-T 筛选中一致强耐药（+8.06 至 +11.77），而在 `Larson/Wang`（跨膜靶点）中接近 0、在 `Lawson` CTL 中一致增敏（−1.76 至 −3.65），提示一种机制解释；CAR-T 与研究标签完全共线，当前设计无法单独估出其跨环境效应。[GPI 逐模型表](results/tables/december_audit/m1_gpi.csv)
 * **三类候选靶点与 CTRP 药敏交叉验证**（基于更新后的 18 研究图谱 [m1_context_scorecard_master.csv](results/tables/module1/m1_context_scorecard_master.csv)）：
 
 | 候选类别 | 判定依据 | 结果 |
@@ -109,13 +111,14 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 ## 三、图表索引
 
-同名 PDF 文件保存在各模块目录下，下列链接直接预览 PNG。
+同名 PDF 文件保存在各模块目录下，下列链接直接预览 PNG。12 月 7 日新增图 2A–F 沿用实验指导的新稿编号，历史版本图 2 单列存档。
 
 | 图号 | 内容 |
 |---|---|
 | 图 1 | [A–B 不同环境效应相关性与方向反转](results/figures/module1/fig1_context_atlas_overview.png) · [C–D 环境特异性增敏与全局排名](results/figures/module1/fig1_hidden_context_gems.png) |
-| 图 2 | [A–B 肿瘤增敏与原代 T 细胞功能](results/figures/module1/fig2_friendly_fire_quadrant.png) · [C–D NK 细胞清除对照与药物覆盖情况](results/figures/module1/fig2_nk_flip_and_druggability.png) |
-| 图 3 | [A–B 按模型留出与外部筛选结果](results/figures/module2/fig3_external_benchmark.png) · [C–D 分子特征与基因依赖性](results/figures/module2/fig3_activation_switches.png) · [E 18 研究严格按研究留出比较](results/figures/module2/fig3_strict_loso_all_contexts.png) · [补图：混合模型功效模拟曲线](results/tables/december_audit/power.png) |
+| 新稿图 2 | [A–C 环境对比的设计边界](results/figures/diagnostics/d2_identifiability_map.png) · [D–E 基因分数的方差分解](results/figures/diagnostics/d1_variance_partition.png) · [F 跨环境与同环境保留率](results/figures/diagnostics/q1_transfer.png) |
+| 历史图 2 | [A–B 肿瘤增敏与原代 T 细胞功能](results/figures/module1/fig2_friendly_fire_quadrant.png) · [C–D NK 细胞清除对照与药物覆盖情况](results/figures/module1/fig2_nk_flip_and_druggability.png) |
+| 图 3 | [A–B 按模型留出与外部筛选结果](results/figures/module2/fig3_external_benchmark.png) · [C–D 分子特征与基因依赖性](results/figures/module2/fig3_activation_switches.png) · [E 18 研究严格按研究留出比较](results/figures/module2/fig3_strict_loso_all_contexts.png) · [F–H 分层排序、预警与稳定性](results/figures/router/r1_strict_panels.png) · [补图：混合模型功效模拟曲线](results/tables/december_audit/power.png) |
 | 图 4 | [A–B 患者单细胞样本与候选靶点匹配](results/figures/module3/fig4_sc_patient_matching.png) · [C–D 免疫细胞靶点表达与 ICB 应答](results/figures/module3/fig4_sc_friendly_fire_icb.png) |
 | 图 5 | [A–C 单药 ICB 队列的应答与生存消融](results/figures/module4/fig5_clinical_icb_validation.png) |
 | 图 6 | [A–D 候选靶点可测性、病理分型、9p21.3 缺失与药物作用机制](results/figures/module4/fig6_context_interaction_and_drugs.png) |
@@ -157,6 +160,13 @@ python scripts/06b_module2_heterogeneity_eb_and_power.py
 python scripts/06b_module2_heterogeneity_eb_and_power.py --uniform-qc
 python scripts/08b_module4_mhci_nk_interaction.py
 python scripts/09_december_audit_report.py
+
+# 4. D2 / D1 诊断、R1 严格与研究留出验证、Q1 迁移
+python scripts/16_diag_d2_identifiability_map.py
+python scripts/17_diag_d1_variance_decomposition.py
+python scripts/18_router_m1_gates_m2.py --workers 6
+python scripts/18b_router_results.py
+python scripts/19_crosscontext_transfer.py
 ```
 
 ## 许可
