@@ -1,6 +1,6 @@
 r"""诊断 D2：可识别性边界图 —— 哪些环境对比有同研究配对、哪些与单一研究完全共线。
 
-只用实验设计（QC 元数据），不碰任何 Z 值，可以先于其他分析运行，也不会造成信息泄漏。
+用 QC 元数据判定核心设计等级。图 B 另行标注 Lawson 靶向面板作为外部方向核验。
 判定依据是线性模型的“可估计函数”：对比 β_a − β_b 在某个调整模型下可估计，当且仅当
 它落在设计矩阵的行空间里。四个调整层级（由宽到严）：
   M0 不调整｜M1 研究固定效应｜M2 研究 + 模型（可加）｜M3 研究×模型 block（只用组内对比）
@@ -23,6 +23,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.patches import FancyArrowPatch
 import numpy as np
 import pandas as pd
 
@@ -126,7 +127,16 @@ def plot_map(arms, pairs, coll, path_stem):
         ax.text(x * 1.38, y * 1.35, f"{SHORT[c]}\n({nstud[c]} 项研究)", ha="center", va="center", fontsize=8)
     for k, lab in [("I", "I 直接配对"), ("II", "II 间接"), ("III", "III 需可加假设"), ("IV", "IV 不可识别")]:
         ax.plot([], [], color=CLS_COLOR[k], lw=3 if k != "IV" else 1, ls="-" if k != "IV" else ":", label=lab)
-    ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.17), ncol=4, fontsize=7, frameon=False)
+    external_color = "#683bab"
+    lawson_edge = ("CTL_Coculture", "InVivo_WT_Immune")
+    if all(ctx in pos for ctx in lawson_edge):
+        # This overlay is deliberately outside the core graph, estimability tests and matrix.
+        start, end = (pos[ctx] for ctx in lawson_edge)
+        ax.add_patch(FancyArrowPatch(start, end, arrowstyle="-", connectionstyle="arc3,rad=-0.30",
+                                     linestyle=(0, (5, 3)), linewidth=2.3, color=external_color,
+                                     shrinkA=9, shrinkB=9, zorder=2.8))
+        ax.plot([], [], color=external_color, ls="--", lw=2.3, label="Lawson 外部靶向面板")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.12), ncol=3, fontsize=7, frameon=False)
     ax.set_xlim(-1.6, 1.6)
     ax.set_ylim(-1.6, 1.6)
     ax.axis("off")
@@ -150,7 +160,16 @@ def plot_map(arms, pairs, coll, path_stem):
     ax.set_xticklabels([SHORT[c] for c in ctxs], rotation=45, ha="right", fontsize=8)
     ax.set_yticklabels([SHORT[c] for c in ctxs], fontsize=8)
     ax.set_title("C 两两对比（数字=直接配对 block 数）", fontsize=10)
-    fig.tight_layout()
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
+    if all(ctx in pos for ctx in lawson_edge):
+        caption = "B  紫色虚线单列 Lawson EMT6-HA 靶向面板：CTL 与未用 ICB 的体内免疫。A、C 和核心分级仅含全基因组设计。"
+        summary_path = ROOT / "results/tables/causal/c2_lawson_emt6_summary.csv"
+        if summary_path.is_file():
+            summary = pd.read_csv(summary_path).set_index(["discovery", "timepoint"])
+            early, late = (summary.loc[("original", tp)] for tp in ("Early", "Late"))
+            caption += (f"\n两个读出均与原预测方向吻合的候选数 / 可测候选数：早期 {early.matches_direction}/{early.measured}，"
+                        f"晚期 {late.matches_direction}/{late.measured}。")
+        fig.text(0.5, 0.034, caption, color=external_color, fontsize=9, ha="center", va="bottom")
     fig.savefig(f"{path_stem}.png", dpi=200)
     fig.savefig(f"{path_stem}.pdf")
     plt.close(fig)
