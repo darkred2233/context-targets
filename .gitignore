@@ -11,6 +11,7 @@ docs/HANDOFF_*.md
 
 # Python caches & environments
 __pycache__/
+.ruff_cache/
 *.py[cod]
 *.class
 .venv/

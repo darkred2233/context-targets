@@ -4,7 +4,7 @@
 
 同一基因受到抑制后，肿瘤细胞在一种免疫环境中可能更容易被清除，在另一种环境中却可能更耐受。Context-Targets 整合公开的免疫 CRISPR 筛选、原代人 T 细胞扰动、患者单细胞转录组、临床免疫治疗队列与 ChEMBL 药物注释，系统评估**免疫靶点的环境依赖性、跨实验室排序的适用边界与反向耐药风险，以及临床转化的测量约束**。
 
-**2026-12-07 门控与跨环境迁移。** 18 项研究的严格留出验证中，训练数据标记为预警的基因在留出臂上的反噬率为 17.88%，未预警组为 4.31%（仅限全局分数提示增敏的基因，研究等权）。38 个测试臂中，分环境排序的 C 层最多只有 4 个基因，排序改善无法检验。在 Dubrot 的 8 个同模型配对中，体内免疫 → 体内 ICB 的 Top-100 保留率为 62.1%，反向为 64.4%。CTL 与体内 ICB 的对比仅能描述跨研究差异。[R1 门控验证与图 3F–H](docs/R1_模块一门控留出验证.md) · [Q1 迁移表与图 2F](docs/Q1_跨环境迁移.md) · [D2/D1 设计与方差诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md)
+**2026-12-07 门控与跨环境迁移。** 18 项研究的严格留出验证中，训练数据标记为预警的基因在留出臂上的反噬率为 17.88%，未预警组为 4.31%（仅限全局分数提示增敏的基因，研究等权，$p = 0.000645$）；事后剔除预设 MHC-I/IFN 与 GPI 轴后，留出反噬率仍为 15.89% vs 4.27%（名义单侧 $p = 0.00140$），A1 与 A2 各自显著高于未预警且两者未见明确差异。38 个测试臂中，分环境排序的 C 层最多只有 4 个基因，排序改善无法检验。在 Dubrot 的 8 个同模型配对中，体内免疫 → 体内 ICB 的 Top-100 保留率为 62.1%，反向为 64.4%。CTL 与体内 ICB 的对比仅能描述跨研究差异。[R1 门控验证与 H3 分解](docs/R1_模块一门控留出验证.md) · [Q1 迁移表与图 2F](docs/Q1_跨环境迁移.md) · [D2/D1 设计与方差诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md)
 
 **2026-12-03 因果分析补充。** 在 CheckMate 025 的 250 例 RNA 子集中，预设的 CD8 × 随机治疗组 OS 交互 HR 为 1.008（95% CI 0.728–1.396）；JAVELIN 的 726 例 PFS 验证亦未检出显著交互。214 个反转候选中，2 个在原环境对达到同方向的配对双阈值。这两个候选随后在独立的人结直肠癌类器官 CRC-09 中复核。CCNF 的两侧点估计符合预测，但 IFN-γ 一侧随引导和汇总方法而变；MRPS9 仅 TNF-α 一侧方向吻合。两项预设联合检验均未通过。[独立复核报告](results/independent_ccnf_mrps9/复核报告.md) · [复核代码与运行说明](results/independent_ccnf_mrps9/运行说明.md)
 
@@ -109,21 +109,31 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 在跨研究靶点排序与独立复核之后，我们用已发表的 CausalPFN 做患者层面的敏感性分析。在 CheckMate 025 的 250 例 RNA 子集中，模型使用治疗前的 8 项特征，估计纳武利尤单抗相对依维莫司在前 24 个月的平均生存获益是否随患者特征而变。
 
-在预设 CD8 确实影响治疗获益的两种模拟中，CD8 单交互模型的估计误差为 2.13 和 2.06 个月，CausalPFN 为 3.05 和 2.82 个月。用真实结局做 10 次拆分评估，两种方法均未能稳定区分获益较多的患者。这项辅助分析界定了现有数据支持的临床推断范围。[分析报告](docs/因果分析实验报告_2026-12-03.md) · [模拟结果](results/tables/causal/c0_semisynthetic_summary.csv) · [临床验证结果](results/tables/causal/c1_step7_split_summary.csv) · [模型代码](scripts/causal_learners.py)
+在预设 CD8 确实影响治疗获益的两种模拟中，CD8 单交互模型的估计误差为 2.13 和 2.06 个月，CausalPFN 为 3.05 和 2.82 个月。用真实结局做 10 次拆分评估，两种方法均未能稳定区分获益较多的患者。这项辅助分析界定了现有数据支持的临床推断范围。[CausalPFN 方法与结果汇报](docs/CausalPFN_方法与结果汇报.md) · [C0–C4 因果分析报告](docs/因果分析实验报告_2026-12-03.md) · [C0/C1 对比汇总图](results/figures/causal/causalpfn_benchmark_and_cm025.png) · [模拟结果](results/tables/causal/c0_semisynthetic_summary.csv) · [临床验证结果](results/tables/causal/c1_step7_split_summary.csv) · [模型代码](scripts/causal_learners.py)
 
 ## 三、图表索引
 
-同名 PDF 文件保存在各模块目录下，下列链接直接预览 PNG。12 月 7 日新增图 2A–F 沿用实验指导的新稿编号，历史版本图 2 单列存档。
+同名 PDF 文件保存在各模块目录下，下列链接直接预览 PNG。主表沿用[研究主稿](docs/Context-Targets_研究主稿.md)的最新图表编号；早期模块一存档图与临床/敏感性补图单列在下方补充索引中。
+
+### 主图索引
 
 | 图号 | 内容 |
 |---|---|
 | 图 1 | [A–B 不同环境效应相关性与方向反转](results/figures/module1/fig1_context_atlas_overview.png) · [C–D 环境特异性增敏与全局排名](results/figures/module1/fig1_hidden_context_gems.png) |
-| 新稿图 2 | [A–C 环境对比的设计边界](results/figures/diagnostics/d2_identifiability_map.png) · [D–E 基因分数的方差分解](results/figures/diagnostics/d1_variance_partition.png) · [F 跨环境与同环境保留率](results/figures/diagnostics/q1_transfer.png) |
-| 历史图 2 | [A–B 肿瘤增敏与原代 T 细胞功能](results/figures/module1/fig2_friendly_fire_quadrant.png) · [C–D NK 细胞清除对照与药物覆盖情况](results/figures/module1/fig2_nk_flip_and_druggability.png) |
-| 图 3 | [A–B 按模型留出与外部筛选结果](results/figures/module2/fig3_external_benchmark.png) · [C–D 分子特征与基因依赖性](results/figures/module2/fig3_activation_switches.png) · [E 18 研究严格按研究留出比较](results/figures/module2/fig3_strict_loso_all_contexts.png) · [F–H 分层排序、预警与稳定性](results/figures/router/r1_strict_panels.png) · [补图：混合模型功效模拟曲线](results/tables/december_audit/power.png) |
+| 图 2 | [A–C 环境对比的设计边界（D2）](results/figures/diagnostics/d2_identifiability_map.png) · [D–E 基因分数的方差分解（D1）](results/figures/diagnostics/d1_variance_partition.png) · [F 跨环境与同环境保留率（Q1）](results/figures/diagnostics/q1_transfer.png) |
+| 图 3 | [A–B 按模型留出与外部筛选结果](results/figures/module2/fig3_external_benchmark.png) · [C–D 分子特征与基因依赖性](results/figures/module2/fig3_activation_switches.png) · [E 18 研究严格按研究留出比较](results/figures/module2/fig3_strict_loso_all_contexts.png) · [F–H 分层排序、预警与稳定性（R1）](results/figures/router/r1_strict_panels.png) |
 | 图 4 | [A–B 患者单细胞样本与候选靶点匹配](results/figures/module3/fig4_sc_patient_matching.png) · [C–D 免疫细胞靶点表达与 ICB 应答](results/figures/module3/fig4_sc_friendly_fire_icb.png) |
 | 图 5 | [A–C 单药 ICB 队列的应答与生存消融](results/figures/module4/fig5_clinical_icb_validation.png) |
 | 图 6 | [A–D 候选靶点可测性、病理分型、9p21.3 缺失与药物作用机制](results/figures/module4/fig6_context_interaction_and_drugs.png) |
+
+### 补充图与历史存档图
+
+| 类别 | 内容 |
+|---|---|
+| R1 事后分解补图 | [H3 机制轴剔除、A1/A2 分层与五类测试环境分解（18c）](results/figures/router/r1_h3_decomposition.png) |
+| 临床与 CausalPFN 补图 | [CheckMate 025 KM 曲线](results/figures/causal/S-C1a_cm025_km.png) · [CD8 三分位 RMST 获益差](results/figures/causal/S-C1b_cd8_tertiles.png) · [CausalPFN C0 模拟与 C1 拆分汇总](results/figures/causal/causalpfn_benchmark_and_cm025.png) |
+| 功效模拟补图 | [混合效应模型逐臂增益功效模拟曲线](results/tables/december_audit/power.png) |
+| 早期模块一存档图 | [肿瘤增敏与原代 T 细胞功能象限](results/figures/module1/fig2_friendly_fire_quadrant.png) · [NK 细胞清除对照与药物覆盖](results/figures/module1/fig2_nk_flip_and_druggability.png) |
 
 ---
 
@@ -132,9 +142,9 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 | 目录 | 内容 |
 |---|---|
 | `data_raw/`、`data_processed/` | 本地原始公开数据与标准化缓存（由 `.gitignore` 忽略，清单见 [four_layer_data_manifest.csv](results/tables/four_layer_data_manifest.csv)） |
-| [scripts/](scripts) | 完整清洗、主分析（`00`–`08`）与 12 月预设审计（`01b`、`05b`、`06b`、`08b`、`09`）脚本 |
-| [results/figures/](results/figures) · [results/tables/](results/tables) | 图 1–6、四模块主结果表与 `december_audit/` 预设审计全套底表 |
-| [docs/](docs) | [12 月 1 日完整实验审计报告](docs/免疫环境实验结果_2026-12-01.md)、[补充数据清单](docs/LOSO_补充免疫CRISPR数据清单.md)、[立项研究计划](docs/新方向研究计划_特定肿瘤环境靶点发现.md) |
+| [scripts/](scripts) | 数据清洗、主分析（`00`–`08`）、12 月审计（`01b`、`05b`、`06b`、`08b`、`09`）、因果分析（`10`–`15`）及 D2/D1/R1/Q1（`16`–`19`、`18c`）全套脚本 |
+| [results/figures/](results/figures) · [results/tables/](results/tables) | 主图 1–6、补图、四模块主表及 `december_audit/`、`causal/`、`diagnostics/`、`router/` 全套结果表 |
+| [docs/](docs) | [研究主稿](docs/Context-Targets_研究主稿.md)、[交付核查](docs/实验指导_交付核查.md)、[R1 门控验证](docs/R1_模块一门控留出验证.md)、[D2/D1 诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md)、[Q1 迁移](docs/Q1_跨环境迁移.md)、[CausalPFN 汇报](docs/CausalPFN_方法与结果汇报.md)、[C0–C4 因果报告](docs/因果分析实验报告_2026-12-03.md)与[12 月 1 日审计报告](docs/免疫环境实验结果_2026-12-01.md) |
 
 在项目根目录按顺序运行以下命令可完整复现全部主图、主表与 12 月审计报告（固定随机种子 `20261201`）：
 
@@ -168,8 +178,12 @@ python scripts/16_diag_d2_identifiability_map.py
 python scripts/17_diag_d1_variance_decomposition.py
 python scripts/18_router_m1_gates_m2.py --workers 6
 python scripts/18b_router_results.py
+# 已有封存的 R1 底表时，可以单独运行 18c
+python scripts/18c_router_h3_decomposition.py
 python scripts/19_crosscontext_transfer.py
 ```
+
+**因果分析（10–15）。** 按报告中的依赖、输入下载及 Python/R 顺序执行。各阶段入口为 [10 模拟](scripts/10_causal_c0_semisynthetic.py)、[11 临床数据准备](scripts/11_causal_c1_cm025_prepare.py)、[12 筛选配对](scripts/12_causal_c2_within_study_context.py)、[13 分子开关](scripts/13_causal_c3_depmap_dml.py)、[14 中介分析](scripts/14_causal_c4_mediation.py)、[15 结果校验](scripts/15_causal_verify.py)。[完整复现顺序](docs/因果分析实验报告_2026-12-03.md#复现)
 
 ## 许可
 
