@@ -1,0 +1,7 @@
+gene_set,n_complete,analyzed
+all_eligible_complete,12201,True
+active_|z|>=2.5_in_2arms,3415,True
+M1_flip_candidates,155,True
+active_non_flip,3263,True
+MHC_I_IFN_14,14,True
+GPI_axis,6,True

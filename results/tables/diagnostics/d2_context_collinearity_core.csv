@@ -1,0 +1,8 @@
+﻿context,n_arms,n_studies,n_models,n_single_context_studies,R2_on_study,R2_on_study_model
+CAR-T_Coculture,8,6,6,6,1.0,1.0
+CTL_Coculture,12,7,9,5,0.776,0.831
+Cytokine_IFNg,2,2,2,0,0.282,0.346
+Cytokine_TNFa,1,1,1,0,0.106,0.232
+InVivo_ICB,8,1,8,0,0.397,0.397
+InVivo_WT_Immune,10,2,9,1,0.492,0.492
+NK_Coculture,6,4,6,2,0.809,0.809
