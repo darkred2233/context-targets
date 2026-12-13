@@ -1,0 +1,131 @@
+pmid,year,title,legacy
+17403934,2007,Spontaneous tumor rejection by cbl-b-deficient CD8+ T cells.,True
+25024217,2014,"The tumor necrosis factor alpha-induced protein 3 (TNFAIP3, A20) imposes a brake on antitumor activity of CD8 T cells.",True
+26343581,2015,Cyclooxygenase-Dependent Tumor Growth through Evasion of Immunity.,True
+26527801,2015,Cish actively silences TCR signaling in CD8+ T cells to maintain tumor tolerance.,True
+28723893,2017,In vivo CRISPR screening identifies Ptpn2 as a cancer immunotherapy target.,True
+28813417,2017,CMTM6 maintains the expression of PD-L1 and regulates anti-tumour immunity.,True
+29937226,2018,LSD1 Ablation Stimulates Anti-tumor Immunity and Enables Checkpoint Blockade.,True
+30559380,2018,Loss of ADAR1 in tumours overcomes resistance to immune checkpoint blockade.,True
+30580966,2018,Fibrinogen-like Protein 1 Is a Major Immune Inhibitory Ligand of LAG-3.,True
+30833750,2019,Siglec-15 as an immune suppressor and potential target for normalization cancer immunotherapy.,True
+31367043,2019,CD24 signalling through macrophage Siglec-10 is a target for cancer immunotherapy.,True
+31827283,2019,Targeting REGNASE-1 programs long-lived effector T cells for cancer therapy.,True
+32017708,2020,A tumor-intrinsic PD-L1/NLRP3 inflammasome signaling pathway drives resistance to anti-PD-1 immunotherapy.,True
+32494661,2020,Inhibition of Vps34 reprograms cold into hot inflamed tumors and improves anti-PD-1/PD-L1 immunotherapy.,True
+32780726,2020,PPT1 inhibition enhances the antitumor activity of anti-PD-1 antibody in melanoma.,True
+33588426,2021,CTLA-4 blockade drives loss of Treg stability in glycolysis-low tumours.,True
+33953401,2021,Epigenetic silencing by SETDB1 suppresses tumour intrinsic immunogenicity.,True
+34476408,2020,Autophagy promotes growth of tumors with high mutational burden by inhibiting a T-cell immune response.,True
+34582788,2021,In vivo CRISPR screens identify the E3 ligase Cop1 as a modulator of macrophage infiltration and cancer immunotherapy target.,True
+34671158,2021,KDM5B promotes immune evasion by recruiting SETDB1 to silence retroelements.,True
+35379808,2022,Loss of Rnf31 and Vps4b sensitizes pancreatic cancer to T cell-mediated killing.,True
+35767614,2022,In vivo multidimensional CRISPR screens identify Lgals2 as an immunotherapy target in triple-negative breast cancer.,True
+35768432,2022,CD8+T cell responsiveness to anti-PD-1 is epigenetically regulated by Suv39h1 in melanomas.,True
+35926468,2022,Cancer genes disfavoring T cell immunity identified via integrated systems approach.,True
+37258521,2023,In vivo CRISPR screens reveal Serpinb9 and Adam2 as regulators of immune therapy response in lung cancer.,True
+37824278,2023,Receptor-interacting Protein Kinase 2 Is an Immunotherapy Target in Pancreatic Cancer.,True
+38052854,2023,Leukemia-intrinsic determinants of CAR-T response revealed by iterative in vivo genome-wide CRISPR screening.,True
+38293095,2024,Genome scale CRISPR screens identify actin capping proteins as key modulators of therapeutic responses to radiation and immunotherapy.,False
+38489753,2024,The Exonuclease TREX1 Constitutes an Innate Immune Checkpoint Limiting cGAS/STING-Mediated Antitumor Immunity.,False
+38527062,2024,Hippo-signaling-controlled MHC class I antigen processing and presentation pathway potentiates antitumor immunity.,False
+38556105,2024,Deubiquitinase USP4 suppresses antitumor immunity by inhibiting IRF3 activation and tumor cell-intrinsic interferon response in colorectal cancer.,False
+38996067,2024,Tumor-intrinsic P2RY6 drives immunosuppression by enhancing PGE2 production.,False
+39091883,2024,MYC and p53 alterations cooperate through VEGF signaling to repress cytotoxic T cell and immunotherapy responses in prostate cancer.,False
+39137401,2024,H3K18 Lactylation Potentiates Immune Escape of Non-Small Cell Lung Cancer.,False
+39152265,2024,EPDR1 promotes PD-L1 expression and tumor immune evasion by inhibiting TRIM21-dependent ubiquitylation of IkappaB kinase-β.,False
+39223366,2024,INHBA promotes tumor growth and induces resistance to PD-L1 blockade by suppressing IFN-γ signaling.,False
+39231239,2024,PTPRT loss enhances anti-PD-1 therapy efficacy by regulation of STING pathway in non-small cell lung cancer.,False
+39298269,2024,Pivotal roles for cancer cell-intrinsic mPGES-1 and autocrine EP4 signaling in suppressing antitumor immunity.,True
+39313308,2024,MTA-cooperative PRMT5 inhibitors enhance T cell-mediated antitumor activity in MTAP-loss tumors.,False
+39495239,2024,ACE2 Enhances Sensitivity to PD-L1 Blockade by Inhibiting Macrophage-Induced Immunosuppression and Angiogenesis.,False
+39582087,2024,SKP2 inhibition activates tumor cell-intrinsic immunity by inducing DNA replication stress and genomic instability.,False
+39725712,2024,Mevalonate kinase inhibits anti-tumor immunity by impairing the tumor cell-intrinsic interferon response in microsatellite instability colorectal cancer.,False
+39755756,2025,SENP3 inhibition suppresses hepatocellular carcinoma progression and improves the efficacy of anti-PD-1 immunotherapy.,False
+39773565,2025,Disruption of tumor-intrinsic PGAM5 increases anti-PD-1 efficacy through the CCL2 signaling pathway.,False
+39909124,2025,Glutamine deprivation confers immunotherapy resistance by inhibiting IFN-γ signaling in cancer cells.,False
+40014402,2025,Sequential JAK inhibition enhances antitumor immunity after combined anti-PD-1 and anti-CTLA4.,False
+40041915,2024,Tumor-intrinsic PRMT5 upregulates FGL1 via methylating TCF12 to inhibit CD8+ T-cell-mediated antitumor immunity in liver cancer.,True
+40090947,2025,Targeting tumor-intrinsic S100 calcium-binding protein A1 augments antitumor immunity and potentiates immunotherapy efficacy.,False
+40108474,2025,VDAC2 loss elicits tumour destruction and inflammation for cancer therapy.,True
+40199606,2025,JAK3 A573V and JAK3 M511I mutations in peripheral T-cell lymphoma mediating resistance to anti-PD-1 therapy through the STAT3/PD-L1 pathway.,False
+40207199,2025,CRISPR-Cas9 knockout of DGKα/ζ improves the anti-tumor activities of TAG-72 CAR-T cells in ovarian cancer.,True
+40327609,2025,Targeting Innate Immune Checkpoint TREX1 Is a Safe and Effective Immunotherapeutic Strategy in Cancer.,False
+40461158,2025,Tumor-intrinsic TTLL12 drives resistance to cancer immunotherapy via modulating myeloid-derived suppressor cells.,False
+40860161,2025,Reduction-responsive RNAi nanoplatform for enhanced cancer sonoimmunotherapy via dual inhibition of mitophagy and Nrf2 pathways.,False
+40899986,2025,MYC and p53 Alterations Cooperate through VEGF Signaling to Repress Cytotoxic T-cell and Immunotherapy Responses in Prostate Cancer.,False
+41025501,2025,YBX1&YBX3 as novel targets to potentiate immune checkpoint blockade response in gliomas.,False
+41093624,2025,EP300 compromises antitumor immunity by increasing SOCS1 expression.,True
+41135949,2025,Tumor-secreted AGR2 induces dendritic cell dysfunction and impairs immunotherapy efficacy in LKB1-deficient cancer.,False
+41135953,2025,TRIM28 drives immune evasion via PARP1 SUMOylation and NAD+ depletion in clear cell renal cell carcinoma.,False
+41203070,2025,The aryl hydrocarbon receptor inhibits antigen presentation to promote progression of pancreatic ductal adenocarcinoma.,False
+41249197,2025,Targeting tumor-intrinsic BCL9 reverses immunotherapy resistance by eliciting macrophage-mediated phagocytosis and antigen presentation.,False
+41278823,2025,Tumor-intrinsic MHC-II activation in pancreatic ductal adenocarcinoma enhances immune response and treatment efficacy.,False
+41280086,2025,Targeting tumor-intrinsic TAK1 triggers anti-tumor immunity and sensitizes pancreatic cancer to checkpoint blockade.,False
+41322194,2025,Oncolytic Newcastle-disease-virus-mediated CD47 blockade in preclinical melanoma and pancreatic cancer models.,False
+41480637,2025,Uracil-DNA glycosylase deficiency is associated with repressed tumor cell-intrinsic inflammatory signaling and altered sensitivity to exogenous interferons.,False
+41484808,2026,Single-cell RNA sequencing unveils enhanced antitumor immunity in colorectal cancer with PD-1 blockade and LINC00673 deletion.,False
+41501851,2026,Hyperglycemia drives lmmune evasion in colorectal cancer through VISTA stabilization.,False
+41520125,2026,Multi-omics profiling uncovers immune-molecular clusters with distinct chemo-immunotherapeutic vulnerabilities in a mouse model of triple-negative breast cancer.,False
+41542639,2026,Indomethacin exerts both cyclooxygenase inhibition-dependent and independent mechanisms to enhance chemo-immunotherapy in mice.,False
+41580015,2026,Copper ionophores drive divergent responses to immune checkpoint inhibition across colorectal tumor models.,False
+41612481,2026,Targeting glucocorticoid receptor to enhance immunotherapy response in triple negative breast cancer.,False
+41622807,2026,Potentiating Chemo-Immunotherapy via a Programmable Nanocapsule-Hydrogel Platform for Sequential Tumor Microenvironment Remodeling.,False
+41651988,2026,Tumor-intrinsic ETV5 expression promotes PMN-MDSC-mediated immune evasion and immune checkpoint inhibitor resistance by activating the JAK2/STAT3/CCL2 axis.,False
+41655210,2026,ZBTB21 Is a Dual Suppressor of Pyroptosis and MHC-I Antigen Presentation That Promotes Tumor Immune Evasion.,False
+41676614,2026,Tissue Injury and Biomaterial Treatment Modulate Tumor Growth and Response to Immunotherapy.,False
+41680255,2026,Bacterial colonization of tumors drives immune activation and checkpoint blockade efficacy.,False
+41686262,2026,CLK1 Promotes Myeloid-Derived Suppressor Cell Trafficking and Reprograms the Tumor Microenvironment by Activating Hippo/YAP Signaling in Colorectal Cancer.,False
+41738493,2026,NAD(P)H: quinone oxidoreductase 1-mediated oxidative stress resistance and tumor microenvironment remodeling in glioblastoma.,False
+41747719,2026,Enhancing gastric cancer immunotherapy: Insights from multi-omics analysis and innovations in photodynamic-chemotherapy nanoplatforms.,False
+41785601,2026,The ZNF737-CXCL10 axis drives immune exclusion and resistance to anti-PD-1 therapy in bladder cancer.,False
+41809007,2026,Targeting phosphodiesterase 10A disrupts MAPK signaling pathways in the tumor microenvironment to unleash antitumor immunity.,False
+41840739,2026,Tumor-intrinsic metabolic pathways essential for tumorigenesis and resistance to anti-PD1 in oncogenic Kras-driven lung adenocarcinoma.,False
+41881499,2026,Telmisartan increases olaparib efficacy in homologous recombination proficient tumors by augmenting type I interferon production.,False
+41912776,2026,Dual function of DOT1L suppresses tumor cell-intrinsic immunogenicity in hepatocellular carcinoma.,False
+41932252,2026,Targeting SERPINE1 enhances PD-1 blockade response by modulating macrophage infiltration and polarization through the STAT3-CCL2 axis in non-small cell lung cancer.,False
+42174278,2026,GFI1 enhances MHC-I expression in tumor cells and augments tumor responsiveness to PD-1/PD-L1 inhibitors.,False
+42208982,2026,ATF4 promotes immune evasion in oral squamous cell carcinoma by suppressing autophagic PD-L1 degradation.,False
+42217559,2026,Exosomal circFXR1 drives immune evasion and tumor progression through dual regulation of PD-L1 and mTOR signaling in gastric cancer.,False
+42230325,2026,Pharmacologic Modulation of ARID3A with Rimegepant Reactivates Type I Interferon Signaling and Sensitizes Triple-Negative Breast Cancer to PD-1 Blockade.,False
+42231493,2026,Radiotherapy synergizes with CD24 blockade to initiate macrophage-driven systemic antitumor immunity in non-small cell lung cancer.,False
+42261788,2026,Tumor-Specific Delivery of CD28 siRNA via Lyso-PC C-16 Modified Lipid Nanoparticles Overcomes Anti-PD-1 Resistance by Remodeling Tumor Microenvironment.,False
+42265804,2026,Multifactorial effects of LGALS1 blockade sensitize tumors to immune checkpoint inhibitor.,False
+42268285,2026,TNG917 is a Potent and Selective Inhibitor of Histone Lysine Methyltransferases EHMT1/2 that Enhances Antitumor Immunity and Immunotherapy Efficacy.,False
+42274090,2026,Ketogenic Diet and β-Hydroxybutyrate Suppress Bladder Cancer Growth and Enhance Anti-PD-L1 Immunotherapy Efficacy.,False
+42328167,2026,VSIG2 is associated with an immune-cold microenvironment and reduced response to PD-1 blockade in bladder cancer.,False
+42344232,2026,Combined Dihydroartemisinin and Eupatilin Suppress Prostate Cancer through AR-Associated Ferroptosis and Modulation of Macrophage-Tumor Crosstalk.,False
+42345470,2026,RIG-I-Targeted Immunotherapy Synergizes with Immune Checkpoint Inhibition in a Hepatocellular Carcinoma Model.,False
+42345610,2026,TMEM184A-mediated autophagy in MHC-I degradation promotes tumor immune evasion.,False
+42350396,2026,Glioma-intrinsic MAPK/ERK signaling promotes immunotherapy efficacy through T cell infiltration and interferon responses.,False
+42373131,2026,Chemotherapeutic induction of cytosolic single-stranded DNA accumulation sensitizes triple-negative breast cancer to immunotherapy.,False
+42380903,2026,IL-17-driven tumor cell-intrinsic inflammatory programming creates an immunotherapy-permissive microenvironment.,False
+42427502,2026,Multi-compartment immune and tumor cell reprogramming by IFNa2 overcomes colon cancer immunotherapy resistance.,False
+42427706,2026,Microbial induction of MHC-II expression in colon cancer cells overcomes immunotherapy resistance and limits metastasis.,False
+42459643,2026,Emotional distress is associated with neuroendocrine-immune remodeling and less favorable neoadjuvant immunotherapy outcomes in oral squamous cell carcinoma.,False
+42492831,2026,Targeting tumor cell-intrinsic POU4F1 enhances antitumor immunity and sensitizes tumors to immunotherapy in basal-like breast cancer by modulating macrophage recruitment and polarization.,False
+42515717,2026,Entinostat Enhances Antigen-Specific CD8 T-Cell Response to Immunotherapies in Lung Cancer Models.,False
+42519478,2026,GPAT4 regulates antitumor immune response through activating the mtDNA-cGAS axis in cancer cells.,False
+42586608,2026,PGE2-mediated NK cell reprogramming drives acquired immunotherapy resistance in lung adenocarcinoma.,False
+42603295,2026,Lactate-Induced K370 Lactylation of STING Inhibits STING-TBK1 Signaling and Dampens Anti-Tumor Immunity.,False
+42624032,2026,Tumor-intrinsic PHGDH inhibition sensitizes colorectal cancer to PD-1 blockade via α-ketoglutarate-mediated macrophage reprogramming.,False
+42653780,2026,Single-Cell RNA Sequencing Reveals T-Cell Metabolic Activation and SGPL1 as a Candidate Predictor of PD-1 Resistance in Urothelial Carcinoma.,False
+42693091,2026,PPARα activation overcomes fibroinflammatory liver microenvironment-associated anti-PD-1 resistance in hepatocellular carcinoma by mediating GSDME-dependent pyroptosis.,False
+42696395,2026,The Posttranscriptional Regulator HuR Promotes Immune Evasion in Pancreatic Ductal Adenocarcinoma.,False
+42706582,2026,Tumor-intrinsic NSUN2 orchestrates immunosuppression in lung adenocarcinoma via the m5C-HDAC8-CCL5 axis.,False
+42731877,2026,Tumor cell-expressed OX40L enhances the efficacy of PD-1 axis blockade in non-small cell lung cancer.,False
+42810571,2026,PYGO2 ablation promotes lymphoid organization and STING-dependent antitumor immunity in prostate cancer.,False
+42816648,2026,Ursodeoxycholic acid enhances cancer radioimmunotherapy by releasing a human-biased FXR-TRIM22-STAT1 immune brake.,False
+42827904,2026,Targeting SYK enhances responses to radiotherapy and PD-1 blockade with myeloid immune remodeling in breast cancer.,False
+42833861,2026,PRTN3 drives immunosuppression in KRAS-mutant lung adenocarcinoma through proteolytic inactivation of CXCL9.,False
+42840204,2026,GULP1 Fuels Resistance to PD-1 Blockade through Lipid-Mediated Metabolic Reprogramming of Tumor-Associated Macrophages in Gastric Cancer.,False
+42845277,2026,APOBEC3-driven neoantigen-rich cancers co-opt 1q23.3 amplification for tumor-intrinsic immune cloaking.,False
+42901717,2026,PCSK9 drives acquired resistance to anti-PD-1 immunotherapy through cystine metabolic reprogramming in lung cancer.,False
+42964829,2026,Non-invasive electromagnetic fields induce anti-tumor neutrophil reprogramming and enhance checkpoint blockade in breast cancer.,False
+43006779,2026,An Allogeneic PBMC-Organoid Co-culture Platform for Evaluating Immunotherapy Efficacy and T-Cell-Mediated Antitumor Immunity.,False
+43014828,2026,Midkine identifies a Treg-enriched immune-evasive phenotype associated with poor outcomes in clear cell renal cell carcinoma.,False
+43107783,2026,Lysosome-Directed Degradation of PD-L1 Enhances Antitumor Immunity and Suppresses Metastasis by Attenuating HPIP Signaling in Triple-Negative Breast Cancer.,False
+43134358,2026,ZDHHC20 palmitoylates TAP1-TAP2 antigen peptide transporter to inhibit MHC-I presentation and promotes tumor immune evasion.,False
+43137606,2026,Acquired resistance to anti-PD-1 therapy is associated with tumor-intrinsic macrophage reprogramming.,False
+43150143,2026,Tumor-intrinsic SIRPα drives anti-PD-1 resistance in esophageal cancer by coordinating proliferative dominance and T-cell exhaustion: A target for combinatorial immunotherapy.,False
+43166174,2026,VDAC2 loss enhances antitumor immune responses to PD-1 blockade in prostate cancer.,False

@@ -1,0 +1,23 @@
+{
+  "api": "https://clinicaltrials.gov/api/v2/studies",
+  "parameters": {
+    "query.intr": "pembrolizumab OR nivolumab OR atezolizumab OR durvalumab OR ipilimumab OR avelumab OR cemiplimab OR tremelimumab OR toripalimab OR tislelizumab OR sintilimab OR camrelizumab OR dostarlimab OR retifanlimab OR serplulimab",
+    "filter.overallStatus": "TERMINATED",
+    "fields": "NCTId,BriefTitle,OverallStatus,WhyStopped,Phase,InterventionName,InterventionType,EnrollmentCount,LastUpdatePostDate",
+    "countTotal": "true",
+    "pageSize": 1000
+  },
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "0c95e32724cc3c4befa265fec4a31c89d0385069630e11e8dbb164bbd8d9c683",
+      "n": 1000
+    },
+    {
+      "page": 2,
+      "sha256": "7f39c638802b0baa509e50d3600de33e081872aed1ab80281ca58d36d85bc4b9",
+      "n": 42
+    }
+  ],
+  "terms": "toxic|safet|adverse|tolerab|risk|toxici|DSMB|DMC |death|fatal|mortality|harm|immune.related|safety|clinical hold|hepatitis|adverse|pneumonitis|infections|serious|AE[s]?\\b|DLT|side effect|complication|intoler"
+}

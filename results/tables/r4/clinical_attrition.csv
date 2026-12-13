@@ -1,0 +1,5 @@
+scope,reference,T1_measured,in_pool,retained,top100,organoid,expression,T_coverage,T_review,MaxZ,TSG
+all,100,93,93,31,2,0,47,6,6,3,7
+aligned,44,37,37,20,2,0,9,0,2,1,5
+independent,40,40,40,12,2,0,21,3,2,1,5
+aligned_independent,17,17,17,9,2,0,4,0,1,0,3

@@ -1,0 +1,8 @@
+{
+  "data_raw/drug_perturbation/r3_pharmacology_sources/opentargets_25.12/known_drug/part-00000-55c43cb9-9d6f-456e-a7b8-316ea2bb1290-c000.snappy.parquet": "607b61deded7cb6139fc298b2357b4d86d69fefba699e308696b0d9a401c8f98",
+  "data_raw/drug_perturbation/r3_pharmacology_sources/opentargets_25.12/known_drug/part-00001-55c43cb9-9d6f-456e-a7b8-316ea2bb1290-c000.snappy.parquet": "135f4371e6d080463970b1a0a516dad0599c688fcd6fd44876ac32c7bcd0ad49",
+  "results/tables/r3_translational/t1b_deployment_gates_master.csv": "89a42934d806f814d0218db19ae32f5a03639d604f221c72a7d3711e01891fb0",
+  "results/tables/r3_translational/t1b_external_target_ledger.csv": "f8149fe04a4ae98a62fe37fc3bfc2f705d06f5265a7c8cd1b92a0bd5e47a142e",
+  "results/tables/module1/m1_context_scorecard_master.csv": "ea3fea28ce734866140599728976bbe4aa665148c9e6b5c770220bce76e83610",
+  "data_raw/clinical_icb/somatic_lof/tmb_mskcc_2018_blind_exposures.parquet": "015ec4363f8d0e9406f84408d5db45a686f6bfde5bf0d86c3af282c7f4189b10"
+}

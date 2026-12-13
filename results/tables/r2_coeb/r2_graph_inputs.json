@@ -1,0 +1,8 @@
+{
+  "n_cells": 1361,
+  "n_genes": 16675,
+  "eta": 0.05,
+  "depmap_sha256": "1e0c492944a7297c0eda179081a1e81a1cfe41a97628facd7eddbdda1a7504ee",
+  "corum_sha256": "5e40556eb59bb767f3396ba8c080f64c777903ffca9102345fdc35662a2e0282",
+  "screens_sha256": "dc32ea752114a0daea6f812a541be6c36f89a466823f51d58a290c5a8d8809c7"
+}

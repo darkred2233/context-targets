@@ -1,0 +1,17 @@
+pmid,arm,context,status,source,sheet,header,gene,score
+39592459,CT2A_T,CTL_Coculture,primary,CT2A,3 - CTL screen,1,feature,lfc
+39592459,CT2A_NK,NK_Coculture,primary,CT2A,4 - NK screen,1,feature,lfc
+37732732,HCT116,CTL_Coculture,primary,HCT116,Sheet 1,1,id,KO_score
+38355622,H929,NK_ADCC,primary,H929,0,1,Gene,Treatment-Control
+40929270,MB49,InVivo_ICB,primary,PBS,,0,label,paired_counts
+35393416,GSC_pool,NK_Coculture,direction_pending,GSC,,1,,Screen score
+41840739,KP,InVivo_ICB,coverage_pending,Vasan,Primary Screen Gene Score,1,Gene,Differential Gene Score
+38091953,MOLM14,NK_Coculture,primary,Dufva,E. MOLM14 LOF,1,id,neg|lfc
+38091953,SUDHL4,NK_Coculture,primary,Dufva,F. SUDHL4 LOF,1,id,neg|lfc
+38091953,MM1S,NK_Coculture,primary,Dufva,H. MM1S LOF,1,id,avgfc
+38091953,LP1,NK_Coculture,primary,Dufva,I. LP1 LOF,1,id,avgfc
+38091953,KMS11,NK_Coculture,primary,Dufva,J. KMS11 LOF (KHYG1),1,id,avgfc
+38091953,K562,NK_Coculture,same_model,Dufva,D. K562 LOF,1,id,neg|lfc
+38091953,NALM6,NK_Coculture,same_model,Dufva,G. NALM6 LOF,1,id,neg|lfc
+37450593,KPC3_epi,CTL_Coculture,lineage_pending,KPC3,epi_T gene_summary,2,id,neg|lfc
+37450593,KPC3_mes,CTL_Coculture,lineage_pending,KPC3,mes_T gene_summary,2,id,neg|lfc

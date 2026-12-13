@@ -1,0 +1,7 @@
+path,url,sha256
+data_raw/r4_safety/oncokb_cancer_genes.tsv,https://www.oncokb.org/api/v1/utils/cancerGeneList.txt,1ebad9c9f4d60dac844014e3ff8e8e1374e8b6ccf47f45b37698cf5a33aab0f4
+data_raw/r4_safety/PMC12829761.1.xml,https://pmc-oa-opendata.s3.amazonaws.com/PMC12829761.1/PMC12829761.1.xml,31914cf75a00b26570fe0e29f89f9a77b99c44f126689177ed345ddd57010cb5
+data_raw/crispr_lockbox_r3/hgnc_complete_set.txt,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed
+results/tables/module1/m1_context_scorecard_master.csv,,ea3fea28ce734866140599728976bbe4aa665148c9e6b5c770220bce76e83610
+results/tables/r3_translational/t1b_deployment_gates_master.csv,,89a42934d806f814d0218db19ae32f5a03639d604f221c72a7d3711e01891fb0
+data_raw/reference/io_target_benchmark_v1.csv,,b1dd4e85c54af3414c352bbb67f4f0e07fca24ee426b89088083c5c0c6b859c9

@@ -1,0 +1,11 @@
+CANCER_TYPE,first_arm,n_patients,risk_somatic_truncation,risk_truncation_or_deepdel,risk_union_callable,median_days_since_sequencing
+Breast Cancer,Chemo_or_targeted,360,112,122,360,34.0
+Breast Cancer,ICB_containing,2,1,1,2,10.5
+Colorectal Cancer,Chemo_or_targeted,805,152,169,805,13.0
+Colorectal Cancer,ICB_containing,15,13,13,15,14.0
+Non-Small Cell Lung Cancer,Chemo_or_targeted,1306,308,328,1306,22.0
+Non-Small Cell Lung Cancer,ICB_containing,579,180,191,579,16.0
+Pancreatic Cancer,Chemo_or_targeted,562,88,98,562,20.0
+Pancreatic Cancer,ICB_containing,1,0,0,1,639.0
+Prostate Cancer,Chemo_or_targeted,8,1,1,8,98.0
+Prostate Cancer,ICB_containing,1,0,0,1,48.0

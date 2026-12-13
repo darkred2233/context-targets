@@ -1,0 +1,10 @@
+table,category,n
+1,disease_rows,73
+1,single_gene_rows,73
+1,alias_rows,0
+2,disease_rows,87
+2,single_gene_rows,82
+2,alias_rows,3
+2,unknown_or_region,5
+1,unique_genes,71
+2,unique_genes,78

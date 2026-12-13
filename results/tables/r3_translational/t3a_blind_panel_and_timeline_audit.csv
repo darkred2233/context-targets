@@ -1,0 +1,132 @@
+cohort,subset,metric,gene_set,n,note,panel,n_patients,denominator
+Frozen_gene_sets,T1b,input_fingerprint,risk_any,701,aba3f1390809470170cb3be87a7e3dfaa8c28f95,,,
+Frozen_gene_sets,T2,input_fingerprint,tier1_top200,200,15877a277549816b3e09c85385a7ae9355ade623960cca115eb843b0cbb17e6c,,,
+tmb_mskcc_2018,All_ICB,panel_dictionary_entries,,341,,IMPACT341,259.0,
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_any,35,panel-level gene overlap,IMPACT341,259.0,701.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical,31,panel-level gene overlap,IMPACT341,259.0,690.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical_six,31,panel-level gene overlap,IMPACT341,259.0,695.0
+tmb_mskcc_2018,All_ICB,panel_coverage,tier1_top200,11,panel-level gene overlap,IMPACT341,259.0,200.0
+tmb_mskcc_2018,All_ICB,panel_dictionary_entries,,410,,IMPACT410,985.0,
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_any,39,panel-level gene overlap,IMPACT410,985.0,701.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical,35,panel-level gene overlap,IMPACT410,985.0,690.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical_six,35,panel-level gene overlap,IMPACT410,985.0,695.0
+tmb_mskcc_2018,All_ICB,panel_coverage,tier1_top200,12,panel-level gene overlap,IMPACT410,985.0,200.0
+tmb_mskcc_2018,All_ICB,panel_dictionary_entries,,469,,IMPACT468,417.0,
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_any,46,panel-level gene overlap,IMPACT468,417.0,701.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical,40,panel-level gene overlap,IMPACT468,417.0,690.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical_six,42,panel-level gene overlap,IMPACT468,417.0,695.0
+tmb_mskcc_2018,All_ICB,panel_coverage,tier1_top200,14,panel-level gene overlap,IMPACT468,417.0,200.0
+tmb_mskcc_2018,All_ICB,panel_dictionary_entries,,505,,IMPACT505,0.0,
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_any,47,panel-level gene overlap,IMPACT505,0.0,701.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical,41,panel-level gene overlap,IMPACT505,0.0,690.0
+tmb_mskcc_2018,All_ICB,panel_coverage,risk_nonclassical_six,43,panel-level gene overlap,IMPACT505,0.0,695.0
+tmb_mskcc_2018,All_ICB,panel_coverage,tier1_top200,13,panel-level gene overlap,IMPACT505,0.0,200.0
+tmb_mskcc_2018,All_ICB,strict_truncating_carriers,risk_any,587,one or more set genes panel-covered,,1661.0,1661.0
+tmb_mskcc_2018,All_ICB,strict_truncating_carriers,risk_nonclassical,576,one or more set genes panel-covered,,1661.0,1661.0
+tmb_mskcc_2018,All_ICB,strict_truncating_carriers,risk_nonclassical_six,576,one or more set genes panel-covered,,1661.0,1661.0
+tmb_mskcc_2018,All_ICB,strict_truncating_carriers,tier1_top200,144,one or more set genes panel-covered,,1661.0,1661.0
+tmb_mskcc_2018,All_ICB,mutation_panel_mismatches,,38,,,,1661.0
+tmb_mskcc_2018,All_ICB,age_at_seq_report_missing,,1,,,,1661.0
+tmb_mskcc_2018,All_ICB,tmb_missing,,0,,,,1661.0
+tmb_mskcc_2018,All_ICB,unknown_or_nonsomatic_truncating_rows_excluded,,34,,,,
+tmb_mskcc_2018,All_ICB,cna_discrete_profile_available,,0,,,,
+msk_chord_2024,All,sequence_date_available,,24950,,,,24950.0
+msk_chord_2024,All,first_systemic_day_available,,21444,,,,24950.0
+msk_chord_2024,All,seq_pre_or_same_day_as_first_systemic,,6511,,,,24950.0
+msk_chord_2024,All,first_systemic_pre_sequence,,14933,,,,24950.0
+msk_chord_2024,All,patient_id_overlap_with_samstein,,501,,,,24950.0
+msk_chord_2024,All,mutation_panel_mismatches,,0,,,,24950.0
+msk_chord_2024,All,unknown_or_nonsomatic_truncating_rows_excluded,,343,,,,
+msk_chord_2024,All,prior_yes,,4753,,,,24950.0
+msk_chord_2024,All,prior_no,,14801,,,,24950.0
+msk_chord_2024,All,prior_unknown_or_missing,,5396,,,,24950.0
+msk_chord_2024,All,excluded_heme_or_unknown_panel,,2,,,,24950.0
+msk_chord_2024,All,strict_comparison_supported_cancer_types,,5,,,,
+msk_chord_2024,All,panel_dictionary_entries,,341,,IMPACT341,1018.0,
+msk_chord_2024,All,panel_coverage,risk_any,35,panel-level gene overlap,IMPACT341,1018.0,701.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical,31,panel-level gene overlap,IMPACT341,1018.0,690.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical_six,31,panel-level gene overlap,IMPACT341,1018.0,695.0
+msk_chord_2024,All,panel_coverage,tier1_top200,11,panel-level gene overlap,IMPACT341,1018.0,200.0
+msk_chord_2024,All,panel_dictionary_entries,,410,,IMPACT410,3968.0,
+msk_chord_2024,All,panel_coverage,risk_any,39,panel-level gene overlap,IMPACT410,3968.0,701.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical,35,panel-level gene overlap,IMPACT410,3968.0,690.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical_six,35,panel-level gene overlap,IMPACT410,3968.0,695.0
+msk_chord_2024,All,panel_coverage,tier1_top200,12,panel-level gene overlap,IMPACT410,3968.0,200.0
+msk_chord_2024,All,panel_dictionary_entries,,469,,IMPACT468,12846.0,
+msk_chord_2024,All,panel_coverage,risk_any,46,panel-level gene overlap,IMPACT468,12846.0,701.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical,40,panel-level gene overlap,IMPACT468,12846.0,690.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical_six,42,panel-level gene overlap,IMPACT468,12846.0,695.0
+msk_chord_2024,All,panel_coverage,tier1_top200,14,panel-level gene overlap,IMPACT468,12846.0,200.0
+msk_chord_2024,All,panel_dictionary_entries,,505,,IMPACT505,7116.0,
+msk_chord_2024,All,panel_coverage,risk_any,47,panel-level gene overlap,IMPACT505,7116.0,701.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical,41,panel-level gene overlap,IMPACT505,7116.0,690.0
+msk_chord_2024,All,panel_coverage,risk_nonclassical_six,43,panel-level gene overlap,IMPACT505,7116.0,695.0
+msk_chord_2024,All,panel_coverage,tier1_top200,13,panel-level gene overlap,IMPACT505,7116.0,200.0
+msk_chord_2024,All,strict_truncating_carriers,risk_any,5852,one or more set genes panel-covered,,24950.0,24948.0
+msk_chord_2024,All,strict_truncating_carriers,risk_nonclassical,5661,one or more set genes panel-covered,,24950.0,24948.0
+msk_chord_2024,All,strict_truncating_carriers,risk_nonclassical_six,5680,one or more set genes panel-covered,,24950.0,24948.0
+msk_chord_2024,All,strict_truncating_carriers,tier1_top200,1373,one or more set genes panel-covered,,24950.0,24948.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_dictionary_entries,,341,,IMPACT341,0.0,
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_any,35,panel-level gene overlap,IMPACT341,0.0,701.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical,31,panel-level gene overlap,IMPACT341,0.0,690.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical_six,31,panel-level gene overlap,IMPACT341,0.0,695.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,tier1_top200,11,panel-level gene overlap,IMPACT341,0.0,200.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_dictionary_entries,,410,,IMPACT410,11.0,
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_any,39,panel-level gene overlap,IMPACT410,11.0,701.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical,35,panel-level gene overlap,IMPACT410,11.0,690.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical_six,35,panel-level gene overlap,IMPACT410,11.0,695.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,tier1_top200,12,panel-level gene overlap,IMPACT410,11.0,200.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_dictionary_entries,,469,,IMPACT468,352.0,
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_any,46,panel-level gene overlap,IMPACT468,352.0,701.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical,40,panel-level gene overlap,IMPACT468,352.0,690.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical_six,42,panel-level gene overlap,IMPACT468,352.0,695.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,tier1_top200,14,panel-level gene overlap,IMPACT468,352.0,200.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_dictionary_entries,,505,,IMPACT505,235.0,
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_any,47,panel-level gene overlap,IMPACT505,235.0,701.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical,41,panel-level gene overlap,IMPACT505,235.0,690.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,risk_nonclassical_six,43,panel-level gene overlap,IMPACT505,235.0,695.0
+msk_chord_2024,Strict_ICB_common_cancers,panel_coverage,tier1_top200,13,panel-level gene overlap,IMPACT505,235.0,200.0
+msk_chord_2024,Strict_ICB_common_cancers,strict_truncating_carriers,risk_any,194,one or more set genes panel-covered,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,strict_truncating_carriers,risk_nonclassical,188,one or more set genes panel-covered,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,strict_truncating_carriers,risk_nonclassical_six,189,one or more set genes panel-covered,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,strict_truncating_carriers,tier1_top200,96,one or more set genes panel-covered,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,deep_deletion_carriers,risk_any,17,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,lof_union_carriers,risk_any,205,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,deep_deletion_carriers,risk_nonclassical,16,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,lof_union_carriers,risk_nonclassical,199,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,deep_deletion_carriers,risk_nonclassical_six,16,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,lof_union_carriers,risk_nonclassical_six,200,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,deep_deletion_carriers,tier1_top200,5,,,598.0,598.0
+msk_chord_2024,Strict_ICB_common_cancers,lof_union_carriers,tier1_top200,101,,,598.0,598.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_dictionary_entries,,341,,IMPACT341,56.0,
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_any,35,panel-level gene overlap,IMPACT341,56.0,701.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical,31,panel-level gene overlap,IMPACT341,56.0,690.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical_six,31,panel-level gene overlap,IMPACT341,56.0,695.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,tier1_top200,11,panel-level gene overlap,IMPACT341,56.0,200.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_dictionary_entries,,410,,IMPACT410,420.0,
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_any,39,panel-level gene overlap,IMPACT410,420.0,701.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical,35,panel-level gene overlap,IMPACT410,420.0,690.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical_six,35,panel-level gene overlap,IMPACT410,420.0,695.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,tier1_top200,12,panel-level gene overlap,IMPACT410,420.0,200.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_dictionary_entries,,469,,IMPACT468,1841.0,
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_any,46,panel-level gene overlap,IMPACT468,1841.0,701.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical,40,panel-level gene overlap,IMPACT468,1841.0,690.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical_six,42,panel-level gene overlap,IMPACT468,1841.0,695.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,tier1_top200,14,panel-level gene overlap,IMPACT468,1841.0,200.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_dictionary_entries,,505,,IMPACT505,724.0,
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_any,47,panel-level gene overlap,IMPACT505,724.0,701.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical,41,panel-level gene overlap,IMPACT505,724.0,690.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,risk_nonclassical_six,43,panel-level gene overlap,IMPACT505,724.0,695.0
+msk_chord_2024,Strict_nonICB_common_cancers,panel_coverage,tier1_top200,13,panel-level gene overlap,IMPACT505,724.0,200.0
+msk_chord_2024,Strict_nonICB_common_cancers,strict_truncating_carriers,risk_any,661,one or more set genes panel-covered,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,strict_truncating_carriers,risk_nonclassical,642,one or more set genes panel-covered,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,strict_truncating_carriers,risk_nonclassical_six,645,one or more set genes panel-covered,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,strict_truncating_carriers,tier1_top200,172,one or more set genes panel-covered,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,deep_deletion_carriers,risk_any,75,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,lof_union_carriers,risk_any,718,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,deep_deletion_carriers,risk_nonclassical,64,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,lof_union_carriers,risk_nonclassical,691,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,deep_deletion_carriers,risk_nonclassical_six,64,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,lof_union_carriers,risk_nonclassical_six,694,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,deep_deletion_carriers,tier1_top200,15,,,3041.0,3041.0
+msk_chord_2024,Strict_nonICB_common_cancers,lof_union_carriers,tier1_top200,187,,,3041.0,3041.0

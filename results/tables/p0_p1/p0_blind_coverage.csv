@@ -1,0 +1,17 @@
+pmid,arm,context,status,mapped,alarm,other,new_alarm,new_other,both
+39592459,CT2A_T,CTL_Coculture,primary,14873,6,186,0,0,True
+39592459,CT2A_NK,NK_Coculture,primary,14871,6,186,0,0,True
+37732732,HCT116,CTL_Coculture,primary,10271,3,139,0,0,True
+38355622,H929,NK_ADCC,primary,17252,6,239,0,0,True
+40929270,MB49,InVivo_ICB,primary,1786,2,19,0,0,True
+35393416,GSC_pool,NK_Coculture,direction_pending,17773,6,245,0,0,False
+41840739,KP,InVivo_ICB,coverage_pending,1241,1,9,0,0,False
+38091953,MOLM14,NK_Coculture,primary,17304,6,239,0,0,True
+38091953,SUDHL4,NK_Coculture,primary,17305,6,239,0,0,True
+38091953,MM1S,NK_Coculture,primary,17775,6,245,0,0,True
+38091953,LP1,NK_Coculture,primary,17403,6,240,0,0,True
+38091953,KMS11,NK_Coculture,primary,17403,6,240,0,0,True
+38091953,K562,NK_Coculture,same_model,17305,6,239,0,0,False
+38091953,NALM6,NK_Coculture,same_model,17305,6,239,0,0,False
+37450593,KPC3_epi,CTL_Coculture,lineage_pending,14582,5,180,0,0,False
+37450593,KPC3_mes,CTL_Coculture,lineage_pending,14582,5,180,0,0,False

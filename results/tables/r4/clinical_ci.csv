@@ -1,0 +1,64 @@
+scope,flag,unique,n,k,rate,lo,hi,under_5
+all,T1_hard,100,93,0,0.0,0.0,0.038888998534257084,True
+all,max_alert,100,93,3,0.03225806451612903,0.0067024405846064835,0.09138779483020221,False
+all,fire,100,93,6,0.06451612903225806,0.024042287414252884,0.1351504163967938,False
+independent,T1_hard,40,40,0,0.0,0.0,0.08809730287880335,False
+independent,max_alert,40,40,1,0.025,0.0006327449320901937,0.13158585848276577,False
+independent,fire,40,40,2,0.05,0.006113646599346682,0.16919686395941763,False
+legacy,T1_hard,52,49,0,0.0,0.0,0.07251926366433227,False
+legacy,max_alert,52,49,1,0.02040816326530612,0.000516556497663734,0.10854176396840695,False
+legacy,fire,52,49,2,0.04081632653061224,0.004981841834946545,0.13978718702246373,False
+added,T1_hard,48,44,0,0.0,0.0,0.08041993976377047,False
+added,max_alert,48,44,2,0.045454545454545456,0.005552951995359677,0.1547315776589892,False
+added,fire,48,44,4,0.09090909090909091,0.025328421703450756,0.21668658946527458,False
+aligned,T1_hard,44,37,0,0.0,0.0,0.09489058741498985,False
+aligned,max_alert,44,37,1,0.02702702702702703,0.0006840310247277376,0.1416030956111581,False
+aligned,fire,44,37,2,0.05405405405405406,0.0066145704115272205,0.18194911837774938,False
+Endothelial cell,T1_hard,1,1,0,0.0,0.0,0.975,False
+Endothelial cell,max_alert,1,1,0,0.0,0.0,0.975,False
+Endothelial cell,fire,1,1,0,0.0,0.0,0.975,False
+Extracellular ligand,T1_hard,11,11,0,0.0,0.0,0.28491415291815436,False
+Extracellular ligand,max_alert,11,11,0,0.0,0.0,0.28491415291815436,False
+Extracellular ligand,fire,11,11,1,0.09090909090909091,0.002298972213815338,0.4127799169883827,False
+Extracellular matrix,T1_hard,1,1,0,0.0,0.0,0.975,False
+Extracellular matrix,max_alert,1,1,0,0.0,0.0,0.975,False
+Extracellular matrix,fire,1,1,0,0.0,0.0,0.975,False
+Immune cell,T1_hard,15,15,0,0.0,0.0,0.21801936091083882,False
+Immune cell,max_alert,15,15,0,0.0,0.0,0.21801936091083882,False
+Immune cell,fire,15,15,0,0.0,0.0,0.21801936091083882,False
+Myeloid and T cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Myeloid and T cells,max_alert,1,1,0,0.0,0.0,0.975,False
+Myeloid and T cells,fire,1,1,0,0.0,0.0,0.975,False
+Myeloid and immune cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Myeloid and immune cells,max_alert,1,1,0,0.0,0.0,0.975,False
+Myeloid and immune cells,fire,1,1,0,0.0,0.0,0.975,False
+Myeloid cell,T1_hard,7,7,0,0.0,0.0,0.40961639722504867,False
+Myeloid cell,max_alert,7,7,0,0.0,0.0,0.40961639722504867,False
+Myeloid cell,fire,7,7,0,0.0,0.0,0.40961639722504867,False
+NK and T cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+NK and T cells,max_alert,1,1,0,0.0,0.0,0.975,False
+NK and T cells,fire,1,1,0,0.0,0.0,0.975,False
+Regulatory T cell,T1_hard,1,1,0,0.0,0.0,0.975,False
+Regulatory T cell,max_alert,1,1,0,0.0,0.0,0.975,False
+Regulatory T cell,fire,1,1,0,0.0,0.0,0.975,False
+T cell,T1_hard,7,7,0,0.0,0.0,0.40961639722504867,False
+T cell,max_alert,7,7,0,0.0,0.0,0.40961639722504867,False
+T cell,fire,7,7,1,0.14285714285714285,0.003610296861900811,0.5787231970431982,False
+Treg and malignant T cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Treg and malignant T cells,max_alert,1,1,0,0.0,0.0,0.975,False
+Treg and malignant T cells,fire,1,1,0,0.0,0.0,0.975,False
+Treg and myeloid cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Treg and myeloid cells,max_alert,1,1,1,1.0,0.025000000000000022,1.0,False
+Treg and myeloid cells,fire,1,1,1,1.0,0.025000000000000022,1.0,False
+Tumor and endothelial cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Tumor and endothelial cells,max_alert,1,1,1,1.0,0.025000000000000022,1.0,False
+Tumor and endothelial cells,fire,1,1,0,0.0,0.0,0.975,False
+Tumor and immune cells,T1_hard,25,23,0,0.0,0.0,0.14818512891522512,False
+Tumor and immune cells,max_alert,25,23,0,0.0,0.0,0.14818512891522512,False
+Tumor and immune cells,fire,25,23,3,0.13043478260869565,0.02775150742279322,0.3358891375371209,False
+Tumor and myeloid cells,T1_hard,1,1,0,0.0,0.0,0.975,False
+Tumor and myeloid cells,max_alert,1,1,0,0.0,0.0,0.975,False
+Tumor and myeloid cells,fire,1,1,0,0.0,0.0,0.975,False
+Tumor cell,T1_hard,25,20,0,0.0,0.0,0.16843347098308548,False
+Tumor cell,max_alert,25,20,1,0.05,0.0012650894979560335,0.24873276277202772,False
+Tumor cell,fire,25,20,0,0.0,0.0,0.16843347098308548,False

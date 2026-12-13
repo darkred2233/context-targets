@@ -1,6 +1,16 @@
-# Context-Targets：肿瘤免疫微环境中的靶点筛选、跨研究基准与患者匹配
+# Context-Targets：肿瘤免疫靶点的双轨正向发现与多维安全分诊
 
-[研究主稿（结果与讨论，含全部 21 对环境的证据等级）](docs/Context-Targets_研究主稿.md) · [实验指导逐项核查](docs/实验指导_交付核查.md)
+[全景文件与代码索引](PROJECT_INDEX.md) · [整合研究主稿 v2（含 R1–R4）](docs/Context-Targets_研究主稿.md) · [全景 Top-25 分诊总表](docs/R4_全景Top25分诊总表.md) · [导师汇报与定调清单](docs/导师汇报与定调清单_R4.md) · [实验指导逐项核查](docs/实验指导_交付核查.md)
+
+**2026-12-13 主稿重构、统一论文主图与一键查询工具。** 完成全阶段（Stage 1–7：D2/D1/Q1、R1–R4、P0/P1）整合主稿升级与 **6 张统一论文主图（[Fig 1–6](results/figures/manuscript/)）** 组装，正式确立“**重尾正向发现（Track 1：`Tail`）+ 多维安全与开发模态分诊（Track 2）**”双轨框架；严格基于已封存 R4 底表导出 [**全景 Tail Top-25 转化分诊总表**](docs/R4_全景Top25分诊总表.md)（[CSV](results/tables/r4/top25_tail_triage_summary.csv)），并配套只读一键查询工具 [`scripts/query_target.py`](scripts/query_target.py) 及离线交互卡片报告 [top25_interactive_report.html](results/tables/r4/top25_interactive_report.html)。
+
+**2026-12-12 R4 正向发现与安全分诊。** 五项独立外部研究中，Top-50 净命中率为 Tail 33.76%、Global 32.23%、Kolde RRA 24.92%；Top-100 净命中率为 Global 24.73%、重尾分数 24.71%、完整 R4 15.90%、旧 T2 13.76%。现代 60 独立阳性集上，完整 R4 将 Top-100 外部风险污染由 RRA 的 11% 压至 0%（Holm p = 0.004）。历史回放新增层三种主方法均无 Top-100 命中。旧肿瘤硬门槛在混合临床面板上为 0/93，95% 上限 3.89%（<5%），新版 Max-Z 提醒为 3/93。T 预警组的 IUIS 联合免疫缺陷基因富集 4.58 倍（核心表 1 达 8.12 倍，p = 4.76 × 10⁻¹³）。临床联用回溯差异未达显著（65.2% vs 33.3%，OR = 3.75），患者配对耐药命中 5/11。[验证报告与复现](docs/R4_验证报告.md) · [主图](results/figures/r4/r4.png) · [候选档案](docs/R4_候选档案.md) · [临床回溯](docs/R4_临床回溯.md)
+
+**2026-12-12 独立外部验证与等预算复核。** 5 项独立研究、10 个新模型对照臂中，预警组和未预警组的反向耐受率为 5.00% 和 4.04%（研究等权，单侧 p = 0.5625），未复现历史留出的明显差异。在训练全局分数 ≤ −2 的候选池内，R1 和环境最高分阈值在历史 76 折的预警标签完全一致。全训练部署仅覆盖 6 个已见预警基因，新基因泛化无法检验。[P0/P1 结果与复现](docs/P0_P1_验证报告.md) · [主图](results/figures/p0_p1/p0_p1.png)
+
+**2026-12-11 R3 转化验证（T1–T3）。** T1 肿瘤侧门控对 49 个外部临床靶点误筛率点估计为 0%，但叠加 T 细胞硬门控后留出增敏保留率为 91.60%（低于 95% 预设线，Gate 1 未通过），后续以解耦版 T1b 封板；T2 纯生物评分在独立肿瘤/双区室参考集上净效用优于 Kolde RRA（+13 pp，p = 0.0060），但未优于全局均值（Gate 2 未通过）；T3A 在 Samstein 1,660 人免疫治疗队列中未检出风险集合 LOF 的较差生存方向（HR = 0.973，p = 0.625），MSK-CHORD 因时间零点与基线可比性限制按盲态规则未开启。[R3 T1 报告](docs/R3_T1_实验报告.md) · [R3 T2 报告](docs/R3_T2_实验报告.md) · [R3 T3 报告](docs/R3_T3_实验报告.md)
+
+**2026-12-09 R2 共依赖借力排序研究。** R2 在既有留出基准上评估折内自适应和 DepMap 共依赖借力，包含无网络消融、10 次图置换、先验敏感性及七组外部面板；整体 Top-50 排序持平全局均值且真实网络未优于置换对照，高异质性 Top-500 池内自适应排序相对全局均值有改善。[R2 冻结协议](docs/R2_预注册.md) · [R2 实验报告与复现](docs/R2_CoEB_实验报告.md)
 
 同一基因受到抑制后，肿瘤细胞在一种免疫环境中可能更容易被清除，在另一种环境中却可能更耐受。Context-Targets 整合公开的免疫 CRISPR 筛选、原代人 T 细胞扰动、患者单细胞转录组、临床免疫治疗队列与 ChEMBL 药物注释，系统评估**免疫靶点的环境依赖性、跨实验室排序的适用边界与反向耐药风险，以及临床转化的测量约束**。
 
@@ -115,10 +125,22 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 同名 PDF 文件保存在各模块目录下，下列链接直接预览 PNG。主表沿用[研究主稿](docs/Context-Targets_研究主稿.md)的最新图表编号；早期模块一存档图与临床/敏感性补图单列在下方补充索引中。
 
-### 主图索引
+### 统一论文主图索引（2026-12-13 整合主稿 v2，[results/figures/manuscript/](results/figures/manuscript)）
+
+| 图号 | 主题 | 内容（点击预览 PNG，同名 PDF 同目录） |
+|---|---|---|
+| 图 1 | 设计边界与方差 | [核心 47 臂 D2 设计等级、D1 分数方差分解与 Q1 跨环境迁移](results/figures/manuscript/fig1.png) |
+| 图 2 | 留出基准与预警边界 | [18 研究严格留出对比、R1 历史留出 vs P0 外部盲测与 P1 等预算复核](results/figures/manuscript/fig2.png) |
+| 图 3 | 重尾发现与双轨解耦 | [外部 5 研究净命中、现代 60 阳性与降险、R4 消融与 2022 时间回放](results/figures/manuscript/fig3.png) |
+| 图 4 | 好靶点保护与区室边界 | [扩充 93 临床 IO 靶点精确区间、18,657 留出命中分诊与三区室覆盖](results/figures/manuscript/fig4.png) |
+| 图 5 | 真实世界多维安全审计 | [IUIS 2024 人类免疫缺陷富集、1,042 项联用试验回溯与临床配对耐药召回](results/figures/manuscript/fig5.png) |
+| 图 6 | 全景转化靶点谱 | [Tail Top-25 双轨发现强度、四路径安全分诊与六环境稳健 Z 热图](results/figures/manuscript/fig6.png) |
+
+### 早期分阶段主图索引
 
 | 图号 | 内容 |
 |---|---|
+| R4 独立主图 | [R4 正向发现、AP、临床 93 区间与 IUIS 富集（39）](results/figures/r4/r4.png) |
 | 图 1 | [A–B 不同环境效应相关性与方向反转](results/figures/module1/fig1_context_atlas_overview.png) · [C–D 环境特异性增敏与全局排名](results/figures/module1/fig1_hidden_context_gems.png) |
 | 图 2 | [A–C 环境对比的设计边界（D2）](results/figures/diagnostics/d2_identifiability_map.png) · [D–E 基因分数的方差分解（D1）](results/figures/diagnostics/d1_variance_partition.png) · [F 跨环境与同环境保留率（Q1）](results/figures/diagnostics/q1_transfer.png) |
 | 图 3 | [A–B 按模型留出与外部筛选结果](results/figures/module2/fig3_external_benchmark.png) · [C–D 分子特征与基因依赖性](results/figures/module2/fig3_activation_switches.png) · [E 18 研究严格按研究留出比较](results/figures/module2/fig3_strict_loso_all_contexts.png) · [F–H 分层排序、预警与稳定性（R1）](results/figures/router/r1_strict_panels.png) |
@@ -130,6 +152,9 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 | 类别 | 内容 |
 |---|---|
+| P0/P1 外部验证与等预算复核 | [外部 5 研究反向耐受率及等预算对比（29b）](results/figures/p0_p1/p0_p1.png) |
+| R3 转化验证 | [T1 两级门控误筛率与反噬召回 Pareto 前沿（21）](results/figures/r3_translational/t1_pareto_curve.png) |
+| R2 共依赖排序 | [R2 严格折主对比、训练权重与外部面板（20）](results/figures/r2_coeb/r2_coeb_benchmark.png) |
 | R1 事后分解补图 | [H3 机制轴剔除、A1/A2 分层与五类测试环境分解（18c）](results/figures/router/r1_h3_decomposition.png) |
 | 临床与 CausalPFN 补图 | [CheckMate 025 KM 曲线](results/figures/causal/S-C1a_cm025_km.png) · [CD8 三分位 RMST 获益差](results/figures/causal/S-C1b_cd8_tertiles.png) · [CausalPFN C0 模拟与 C1 拆分汇总](results/figures/causal/causalpfn_benchmark_and_cm025.png) |
 | 功效模拟补图 | [混合效应模型逐臂增益功效模拟曲线](results/tables/december_audit/power.png) |
@@ -141,10 +166,11 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 | 目录 | 内容 |
 |---|---|
+| [PROJECT_INDEX.md](PROJECT_INDEX.md) | 全部 53 个脚本、42 份文档、结果目录与 SHA-256 封存红线全景索引 |
 | `data_raw/`、`data_processed/` | 本地原始公开数据与标准化缓存（由 `.gitignore` 忽略，清单见 [four_layer_data_manifest.csv](results/tables/four_layer_data_manifest.csv)） |
-| [scripts/](scripts) | 数据清洗、主分析（`00`–`08`）、12 月审计（`01b`、`05b`、`06b`、`08b`、`09`）、因果分析（`10`–`15`）及 D2/D1/R1/Q1（`16`–`19`、`18c`）全套脚本 |
-| [results/figures/](results/figures) · [results/tables/](results/tables) | 主图 1–6、补图、四模块主表及 `december_audit/`、`causal/`、`diagnostics/`、`router/` 全套结果表 |
-| [docs/](docs) | [研究主稿](docs/Context-Targets_研究主稿.md)、[交付核查](docs/实验指导_交付核查.md)、[R1 门控验证](docs/R1_模块一门控留出验证.md)、[D2/D1 诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md)、[Q1 迁移](docs/Q1_跨环境迁移.md)、[CausalPFN 汇报](docs/CausalPFN_方法与结果汇报.md)、[C0–C4 因果报告](docs/因果分析实验报告_2026-12-03.md)与[12 月 1 日审计报告](docs/免疫环境实验结果_2026-12-01.md) |
+| [scripts/](scripts) | 数据清洗与主分析（`00`–`09`）、因果分析（`10`–`15`）、D2/D1/R1/Q1（`16`–`19`）、R2（`20a`–`20`）、R3 T1–T3（`21a`–`24c`）、P0/P1（`25`–`29b`）及 5 个共享模块 |
+| [results/figures/](results/figures) · [results/tables/](results/tables) | 主图 1–6、补图及全部 11 个结果表子目录（`module1`–`4`、`december_audit`、`causal`、`diagnostics`、`router`、`r2_coeb`、`r3_translational`、`p0_p1`） |
+| [docs/](docs) | [全景索引](PROJECT_INDEX.md) · [P0/P1 报告](docs/P0_P1_验证报告.md) · [R3 T1/T2/T3](docs/R3_T1_实验报告.md) · [R2 报告](docs/R2_CoEB_实验报告.md) · [研究主稿](docs/Context-Targets_研究主稿.md) · [R1 门控验证](docs/R1_模块一门控留出验证.md) · [D2/D1 诊断](docs/D2_D1_真实数据实验报告_2026-12-07.md) · [Q1 迁移](docs/Q1_跨环境迁移.md) · [因果报告](docs/因果分析实验报告_2026-12-03.md) · [12 月 1 日审计](docs/免疫环境实验结果_2026-12-01.md) |
 
 在项目根目录按顺序运行以下命令可完整复现全部主图、主表与 12 月审计报告（固定随机种子 `20261201`）：
 
@@ -181,6 +207,40 @@ python scripts/18b_router_results.py
 # 已有封存的 R1 底表时，可以单独运行 18c
 python scripts/18c_router_h3_decomposition.py
 python scripts/19_crosscontext_transfer.py
+# 5. R2 共依赖网络借力排序（需先就绪 CORUM 文件，详见 docs/R2_CoEB_实验报告.md）
+python scripts/20a_build_coessential_graph.py
+python scripts/20_r2_coessential_eb_benchmark.py
+
+# 6. R3 转化验证（T1 / T1b / T2 / T3A / T3C）
+python scripts/21a_curate_io_target_benchmark.py
+python scripts/21_t1_good_target_protection_and_two_tier_gate.py --freeze 46ae322
+python scripts/21b_t1_orthogonal_gate_seal.py --freeze aba3f13
+python scripts/22_t2_translatable_target_discovery.py --freeze 570ef61
+python scripts/22a_fetch_opentargets_chembl_phase.py
+python scripts/22_t2_translatable_target_discovery.py --freeze 570ef61 --drug-roadmap-only
+python scripts/22b_t2_roadmap_quality.py --date 2026-12-11
+python scripts/23_t3a_clinical_lof_validation.py --freeze 9ab46f8
+python scripts/24c_t3c_clinical_trial_audit.py --date 2026-12-11
+
+# 7. P0 独立外部验证与 P1 等预算复核（已保留结果时可直接运行最后两条核查与绘图）
+python scripts/25_r1_equal_budget.py
+python scripts/26_p0_power.py
+python scripts/27_p0_blind_audit.py
+python scripts/28_p0_external.py --seal
+python scripts/28b_p0_run.py --adapter-sha256 74d55774b1d934c515a5731af79b6972b0463ba1673817d5fcb0c39d65363401
+python scripts/29_verify_p0_p1.py -v
+python scripts/29b_p0_p1_figure.py
+
+# 8. R4 重尾正向发现、真实世界安全审计、全景 Top-25 与论文统一主图 Fig 1-6
+python scripts/30_r4_discover.py
+python scripts/38_r4_diagnostics.py
+python scripts/39_r4_figure.py
+python scripts/40_r4_top25_triage_table.py
+python scripts/41_assemble_manuscript_figures.py
+
+# 9. 一键靶点查询工具（只读封存 R4 底表，支持命令行卡片与离线 HTML 导出）
+python scripts/query_target.py --genes TRAF2 ATG9A PTPN2 SOCS1 IKBKG ADAR RIPK1 B2M
+python scripts/query_target.py --top 25 --html results/tables/r4/top25_interactive_report.html
 ```
 
 **因果分析（10–15）。** 按报告中的依赖、输入下载及 Python/R 顺序执行。各阶段入口为 [10 模拟](scripts/10_causal_c0_semisynthetic.py)、[11 临床数据准备](scripts/11_causal_c1_cm025_prepare.py)、[12 筛选配对](scripts/12_causal_c2_within_study_context.py)、[13 分子开关](scripts/13_causal_c3_depmap_dml.py)、[14 中介分析](scripts/14_causal_c4_mediation.py)、[15 结果校验](scripts/15_causal_verify.py)。[完整复现顺序](docs/因果分析实验报告_2026-12-03.md#复现)

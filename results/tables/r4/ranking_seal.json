@@ -1,0 +1,14 @@
+{
+  "results/tables/r3_translational/t1b_deployment_gates_master.csv": "89a42934d806f814d0218db19ae32f5a03639d604f221c72a7d3711e01891fb0",
+  "results/tables/r3_translational/t2_translatable_scorecard_master.csv": "3857314077765ef04b7c5e028fd5bc779fa507d679ae13d5b7ee200e28cd09b7",
+  "results/tables/r4/tsg.csv": "5e615da75321dea556d31d521f4dc0272b6f731fc1a45269553d543e2fbb11dc",
+  "results/tables/module1/m1_context_scorecard_master.csv": "ea3fea28ce734866140599728976bbe4aa665148c9e6b5c770220bce76e83610",
+  "results/tables/module1/m1_screen_qc_audit_102.csv": "1979fce1ce4402de86142bea1e67831ff6230e9e7364d35b61dbaeee093ed396",
+  "data_processed/layer1_crispr/immune_screens_zscore_matrix.parquet": "dc32ea752114a0daea6f812a541be6c36f89a466823f51d58a290c5a8d8809c7",
+  "data_raw/r4/DepMap22Q4.csv": "f899964583e5aad0e405b62074e83aa867e50f626e156e71df44e1d0151ea1ba",
+  "docs/R4_分析方案.md": "bf565c42dfc94cb86f5fb110f9d42b4290b8168f8143c9b986e27e5aceebc104",
+  "scripts/30_r4_discover.py": "3aa7669614d96eb3bbc66866291c11fe4fac22ea1ecf5ebfe27c7da7eb1c1b21",
+  "results/tables/r4/discover.csv": "6dfa21a05a1fc8dd561158ee76aa45b8b71d8cefbb89895ee38b56d54414fc8a",
+  "results/tables/r4/historical.csv": "c6f58e7ae35787d30e9c11423bc993b095f3e06b05764e778cfa5f75d67f030f",
+  "results/tables/r4/training_2022.csv": "927cbac520aefa2b5ec8035c6510edfd6b6fc9aa96e53e293b9d7dea7126de04"
+}

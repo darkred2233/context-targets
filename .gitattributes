@@ -1,0 +1,32 @@
+# Preserve the byte-exact local P0/P1 SHA-256 seals across Git checkouts.
+/docs/P0_P1_分析方案.md -text
+/docs/P0_体内与待补证复核.md -text
+/docs/P0_公共存档补查.md -text
+/docs/P0_外部来源扩查.md -text
+/docs/P0_外部清洗规则.md -text
+/results/tables/p0_p1/p0_arms_plan.csv -text
+/results/tables/p0_p1/p0_blind_coverage.csv -text
+/results/tables/p0_p1/p0_blind_seal.json -text
+/results/tables/p0_p1/p0_design_power.csv -text
+/results/tables/p0_p1/p0_evaluation_seal.json -text
+/results/tables/p0_p1/p0_sources.csv -text
+/results/tables/p0_p1/p0_training_only.csv -text
+/scripts/25_r1_equal_budget.py -text
+/scripts/26_p0_power.py -text
+/scripts/27_p0_blind_audit.py -text
+/scripts/28_p0_external.py -text
+/scripts/28b_p0_run.py -text
+# Preserve sealed R4 inputs and outputs, including the Windows checkout of module 1.
+/results/tables/module1/m1_context_scorecard_master.csv text eol=crlf
+/results/tables/module1/m1_screen_qc_audit_102.csv text eol=crlf
+/results/tables/r3_translational/t1b_deployment_gates_master.csv -text
+/results/tables/r3_translational/t2_translatable_scorecard_master.csv -text
+/docs/R4_分析方案.md -text
+/scripts/30_r4_discover.py -text
+/results/tables/r4/tsg.csv -text
+/results/tables/r4/discover.csv -text
+/results/tables/r4/historical.csv -text
+/results/tables/r4/training_2022.csv -text
+/results/tables/r4/ranking_seal.json -text
+/results/tables/r4/clinical_evidence.csv -text
+/results/tables/r4/clinical_evidence_corrected.csv -text

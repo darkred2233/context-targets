@@ -1,0 +1,15 @@
+{
+  "results/tables/p0_p1/p0_blind_seal.json": "08c87ff9173989e17184ad79d62fc0fcb444b7c70f36317655febe26aba1f387",
+  "results/tables/p0_p1/p0_blind_coverage.csv": "9fe10c700ed4a86429d694f2c5b1068a61371292bf03d2263696a15b11180a7d",
+  "results/tables/p0_p1/p0_design_power.csv": "746c2f3dee6eb97a6b47201cae04bf2d352beec61b2e3ce73a5666c9cfc155ba",
+  "scripts/28_p0_external.py": "a51a9a9cdf6dae88dedfee64b1aac7f17039c98b27abed62b1d1ea661c768654",
+  "scripts/25_r1_equal_budget.py": "04f3d9b3f8177492b8d7d7c81e4bf2e3cfea625890cf5d73e4a5370f908adec1",
+  "scripts/26_p0_power.py": "a238fbc097506c59f0447a20b9e8a608bae71b2f6929bce7f3b1c80b6bc9f85e",
+  "scripts/17_diag_d1_variance_decomposition.py": "7b56097389f4227b695a9c62892b85770b5e769bc673a645306a7c74d2dbb490",
+  "results/tables/december_audit/m1_gpi.csv": "17547df69db4e6f84e76d07fb66cf63652c0501be12da11bf9c3f13307779ad2",
+  "docs/P0_P1_分析方案.md": "b5da781e9d4e10d9375444d2e8d1676a0ed735d529ed29b3cc0f3e929c85de60",
+  "docs/P0_外部清洗规则.md": "21061b73015580096dcc260f8dd7c591c94a56dd2ca58ac515a170693b00fb4a",
+  "docs/P0_外部来源扩查.md": "a28aa5cd2c46b4e77a8c80bab94d40a6640759bef35350d5a7561bb5ba6d0ed8",
+  "docs/P0_体内与待补证复核.md": "b3e2901e8b911c96491f804930b55ebe6e955e124267f8cf304053e9bb6c17a0",
+  "docs/P0_公共存档补查.md": "f8452ea4421bbfa51b94356b72bd19b0ac9342a46a696d7c2a7c41b408afe73b"
+}

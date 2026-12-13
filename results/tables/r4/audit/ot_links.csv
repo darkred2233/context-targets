@@ -1,0 +1,90 @@
+approvedSymbol,prefName,mechanismOfAction,drugId,release
+ABL1,BOSUTINIB,Tyrosine-protein kinase ABL inhibitor,CHEMBL288441,Open Targets 25.12 known_drug
+AKT1,IPATASERTIB,Serine/threonine-protein kinase AKT inhibitor,CHEMBL2177390,Open Targets 25.12 known_drug
+AKT2,IPATASERTIB,Serine/threonine-protein kinase AKT inhibitor,CHEMBL2177390,Open Targets 25.12 known_drug
+AKT3,IPATASERTIB,Serine/threonine-protein kinase AKT inhibitor,CHEMBL2177390,Open Targets 25.12 known_drug
+BCR,BOSUTINIB,Bcr/Abl fusion protein inhibitor,CHEMBL288441,Open Targets 25.12 known_drug
+BRAF,VEMURAFENIB,Serine/threonine-protein kinase B-raf inhibitor,CHEMBL1229517,Open Targets 25.12 known_drug
+CDK4,ABEMACICLIB,Cyclin-dependent kinase 4 inhibitor,CHEMBL3301610,Open Targets 25.12 known_drug
+CDK6,ABEMACICLIB,Cyclin-dependent kinase 6 inhibitor,CHEMBL3301610,Open Targets 25.12 known_drug
+CRBN,LENALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase modulator,CHEMBL848,Open Targets 25.12 known_drug
+CRBN,POMALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase inhibitor,CHEMBL43452,Open Targets 25.12 known_drug
+CSF1R,ARRY-382,Macrophage colony stimulating factor receptor inhibitor,CHEMBL3644252,Open Targets 25.12 known_drug
+CUL4A,LENALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase modulator,CHEMBL848,Open Targets 25.12 known_drug
+CUL4A,POMALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase inhibitor,CHEMBL43452,Open Targets 25.12 known_drug
+DDB1,LENALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase modulator,CHEMBL848,Open Targets 25.12 known_drug
+DDB1,POMALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase inhibitor,CHEMBL43452,Open Targets 25.12 known_drug
+DHFR,PEMETREXED,Dihydrofolate reductase inhibitor,CHEMBL225072,Open Targets 25.12 known_drug
+FLT1,AXITINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289926,Open Targets 25.12 known_drug
+FLT1,LENVATINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289601,Open Targets 25.12 known_drug
+FLT4,AXITINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289926,Open Targets 25.12 known_drug
+FLT4,LENVATINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289601,Open Targets 25.12 known_drug
+GART,PEMETREXED,GAR transformylase inhibitor,CHEMBL225072,Open Targets 25.12 known_drug
+HCK,BOSUTINIB,Tyrosine-protein kinase HCK inhibitor,CHEMBL288441,Open Targets 25.12 known_drug
+IDO1,EPACADOSTAT,"Indoleamine 2,3-dioxygenase inhibitor",CHEMBL3545369,Open Targets 25.12 known_drug
+IDO1,LINRODOSTAT,"Indoleamine 2,3-dioxygenase inhibitor",CHEMBL4297598,Open Targets 25.12 known_drug
+KDR,AXITINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289926,Open Targets 25.12 known_drug
+KDR,CABOZANTINIB,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL2105717,Open Targets 25.12 known_drug
+KDR,LENVATINIB,Vascular endothelial growth factor receptor inhibitor,CHEMBL1289601,Open Targets 25.12 known_drug
+KDR,RIVOCERANIB,Vascular endothelial growth factor receptor 2 inhibitor,CHEMBL3186534,Open Targets 25.12 known_drug
+LYN,BOSUTINIB,Tyrosine-protein kinase Lyn inhibitor,CHEMBL288441,Open Targets 25.12 known_drug
+MAP2K1,COBIMETINIB,Dual specificity mitogen-activated protein kinase kinase 1 inhibitor,CHEMBL2146883,Open Targets 25.12 known_drug
+MAP2K2,COBIMETINIB,Dual specificity mitogen-activated protein kinase kinase 2 inhibitor,CHEMBL2146883,Open Targets 25.12 known_drug
+MET,CABOZANTINIB,Hepatocyte growth factor receptor inhibitor,CHEMBL2105717,Open Targets 25.12 known_drug
+MET,CAPMATINIB,Hepatocyte growth factor receptor inhibitor,CHEMBL3188267,Open Targets 25.12 known_drug
+NR3C1,MIFEPRISTONE,Glucocorticoid receptor antagonist,CHEMBL1276308,Open Targets 25.12 known_drug
+PARP1,NIRAPARIB,Poly [ADP-ribose] polymerase-1 inhibitor,CHEMBL1094636,Open Targets 25.12 known_drug
+PARP2,NIRAPARIB,Poly [ADP-ribose] polymerase 2 inhibitor,CHEMBL1094636,Open Targets 25.12 known_drug
+PGR,MIFEPRISTONE,Progesterone receptor antagonist,CHEMBL1276308,Open Targets 25.12 known_drug
+POLA1,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLA1,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLA2,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLA2,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLD1,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLD1,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLD2,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLD2,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLD3,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLD3,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLD4,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLD4,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLE,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLE,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLE2,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLE2,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+POLE3,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+POLE3,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+PRIM1,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+PRIM1,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+PRIM2,CYTARABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL803,Open Targets 25.12 known_drug
+PRIM2,GEMCITABINE,DNA polymerase (alpha/delta/epsilon) inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+RBX1,LENALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase modulator,CHEMBL848,Open Targets 25.12 known_drug
+RBX1,POMALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase inhibitor,CHEMBL43452,Open Targets 25.12 known_drug
+RRM1,GEMCITABINE,Ribonucleoside-diphosphate reductase RR1 inhibitor,CHEMBL888,Open Targets 25.12 known_drug
+SRC,BOSUTINIB,Tyrosine-protein kinase SRC inhibitor,CHEMBL288441,Open Targets 25.12 known_drug
+SYK,MIVAVOTINIB,Tyrosine-protein kinase SYK inhibitor,CHEMBL3979920,Open Targets 25.12 known_drug
+TLR7,HYDROXYCHLOROQUINE,Toll-like receptor 7 antagonist,CHEMBL1535,Open Targets 25.12 known_drug
+TLR9,HYDROXYCHLOROQUINE,Toll-like receptor 9 antagonist,CHEMBL1535,Open Targets 25.12 known_drug
+TOP2A,ETOPOSIDE,DNA topoisomerase II inhibitor,CHEMBL44657,Open Targets 25.12 known_drug
+TOP2B,ETOPOSIDE,DNA topoisomerase II inhibitor,CHEMBL44657,Open Targets 25.12 known_drug
+TUBB,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB1,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB1,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB2A,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB2A,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB2B,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB2B,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB3,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB3,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB4A,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB4A,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB4B,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB4B,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB6,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB6,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TUBB8,DOCETAXEL,Tubulin inhibitor,CHEMBL3545252,Open Targets 25.12 known_drug
+TUBB8,PACLITAXEL,Tubulin inhibitor,CHEMBL428647,Open Targets 25.12 known_drug
+TYMS,FLUOROURACIL,Thymidylate synthase inhibitor,CHEMBL185,Open Targets 25.12 known_drug
+TYMS,PEMETREXED,Thymidylate synthase inhibitor,CHEMBL225072,Open Targets 25.12 known_drug
+WEE1,AZENOSERTIB,Serine/threonine-protein kinase WEE1 inhibitor,CHEMBL5095036,Open Targets 25.12 known_drug

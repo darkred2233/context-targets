@@ -1,0 +1,13 @@
+key,path,sha256,url
+MGI,HOM_ProteinCoding.rpt,4bd5b4a01a274bde332fe61516d09390a942ca09b38e215b588f8011a901cd5b,https://www.informatics.jax.org/downloads/reports/HOM_ProteinCoding.rpt
+HGNC,hgnc_complete_set.txt,806c55f9a3527fe220c9d99846677181534529f1231c76e97c015eaa51b96eed,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+CT2A,PMC11599368/401_2024_2831_MOESM8_ESM.xlsx,82eebb6fe72c10854cb74cfbb613deb010eb36d684473bb8793ad683958afe86,https://pmc-oa-opendata.s3.amazonaws.com/PMC11599368.1/401_2024_2831_MOESM8_ESM.xlsx
+HCT116,PMC10586807/elife-84314-fig3-data1.xlsx,910bb373f20751a486e6ddca743fe799fbf5fdadd3c79e236fa9d5da25077d79,https://pmc-oa-opendata.s3.amazonaws.com/PMC10586807.1/elife-84314-fig3-data1.xlsx
+Dufva,archives/1-s2.0-S1074761323004909-mmc5.xlsx,da0512163a83ee803a305db689b53cd0c0f513df22bbeb0480c32ca10ed73716,https://ars.els-cdn.com/content/image/1-s2.0-S1074761323004909-mmc5.xlsx
+H929,archives/41467_2024_45561_MOESM4_ESM.xlsx,add475eb39cd8d15fa09416698609686a303ce81ca8728d2b8871bbf45125169,https://pmc-oa-opendata.s3.amazonaws.com/PMC10866908.1/41467_2024_45561_MOESM4_ESM.xlsx
+KPC3,kpc3_2023/sciadv.adf9915_tables_s1_to_s3.zip,ba4bd26dca4e47172f7254e5f4d834befa9e41b0b2e63915b9ba9fda1d005792,https://pmc-oa-opendata.s3.amazonaws.com/PMC10348683.1/sciadv.adf9915_tables_s1_to_s3.zip
+Vasan,vasan_2026/40170_2026_426_MOESM1_ESM.xlsx,8de0b15d1b0f78d12f46c8e1f99043d526d36975fd414fc8efe5311d328a4586,https://pmc-oa-opendata.s3.amazonaws.com/PMC13104462.1/40170_2026_426_MOESM1_ESM.xlsx
+PBS,ptdss1_2025/GSE235588_PBS_counts.csv.gz,5c3162f5afab17595cdd76393f0b327967f98b1a628695bb37370634237166c8,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235588/suppl/GSE235588_PBS_counts.csv.gz
+PD1,ptdss1_2025/GSE235588_PD1_counts.csv.gz,68559fc558af2ec2925780793b2a24dd188152f4de2ffa286d02c5249797bf91,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235588/suppl/GSE235588_PD1_counts.csv.gz
+input,ptdss1_2025/GSE235588_plasmid_and_cell_pool_counts.csv.gz,f63a010ba9f108fa249191084f3019e09e68404250d6ac11ca1ddb6db5e50fdb,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE235nnn/GSE235588/suppl/GSE235588_plasmid_and_cell_pool_counts.csv.gz
+GSC,archives/GSE175862_Bernareggi_et_al.__CRISPR_Screen_Hits_and_scores.csv.gz,da1b3c09a46042fd857a50d0774f161a4933d123b9454e82794cb4cf013ec29d,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE175nnn/GSE175862/suppl/GSE175862_Bernareggi_et_al.__CRISPR_Screen_Hits_and_scores.csv.gz

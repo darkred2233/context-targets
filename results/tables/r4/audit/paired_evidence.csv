@@ -1,0 +1,24 @@
+gene,cancer,evidence,note,source,old_IO
+B2M,melanoma,paired_clinical,"4 pairs, three loss events; JAK wild-type copy loss",https://pubmed.ncbi.nlm.nih.gov/27433843/,True
+JAK1,melanoma,paired_clinical,"4 pairs, three loss events; JAK wild-type copy loss",https://pubmed.ncbi.nlm.nih.gov/27433843/,True
+JAK2,melanoma,paired_clinical,"4 pairs, three loss events; JAK wild-type copy loss",https://pubmed.ncbi.nlm.nih.gov/27433843/,True
+B2M,NSCLC,paired_clinical,One acquired homozygous deletion,https://pubmed.ncbi.nlm.nih.gov/29025772/,True
+PTEN,melanoma,paired_clinical,"ICI case only, clinical recurrent lesion",https://pubmed.ncbi.nlm.nih.gov/31703593/,True
+B2M,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+JAK1,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+JAK2,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+STK11,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+SMARCA4,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+APC,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+MAP3K1,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+MAP2K4,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+KEAP1,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+MTOR,NSCLC,paired_clinical,"79 genomic pairs, ungrouped LOF gene names in main results only",https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+B2M,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+JAK1,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+STK11,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+SMARCA4,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,False
+KEAP1,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+JAK2,NSCLC,paired_biallelic,Concurrent deletion and mutation or JAK2 homozygous loss,https://pubmed.ncbi.nlm.nih.gov/38207230/,True
+SEC24C,melanoma,candidate_expansion,"25 pairs incl. earlier four; additional candidates, no double counting",https://pmc.ncbi.nlm.nih.gov/articles/PMC12232206/,False
+SEC24D,melanoma,candidate_expansion,"25 pairs incl. earlier four; additional candidates, no double counting",https://pmc.ncbi.nlm.nih.gov/articles/PMC12232206/,False

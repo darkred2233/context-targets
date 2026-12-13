@@ -1,0 +1,10 @@
+﻿criterion,estimate,p_greater,passed,frozen_commit
+H1 net utility > Global_Immune_Avg,0.05,0.16183816183816183,False,570ef61dcdf08747d297baafefd8f0fe48a54310
+H1 net utility > Standard_Kolde_RRA,0.13,0.005994005994005994,True,570ef61dcdf08747d297baafefd8f0fe48a54310
+H1 AP noninferiority to Global (95% lower margin),-0.11876269734567318,,False,570ef61dcdf08747d297baafefd8f0fe48a54310
+H2 PositiveRate > Global,0.01,0.2867132867132867,False,570ef61dcdf08747d297baafefd8f0fe48a54310
+H2 AP > Global,0.05237109257794852,0.2647352647352647,False,570ef61dcdf08747d297baafefd8f0fe48a54310
+H2 AP vs random,0.059336630172322116,0.000999000999000999,True,570ef61dcdf08747d297baafefd8f0fe48a54310
+H2 Top100 vs random,2.0,0.003969490144694863,True,570ef61dcdf08747d297baafefd8f0fe48a54310
+H3 AP vs random,0.0008047195150939794,0.46653346653346656,True,570ef61dcdf08747d297baafefd8f0fe48a54310
+H3 Top100 vs random,0.0,1.0,True,570ef61dcdf08747d297baafefd8f0fe48a54310

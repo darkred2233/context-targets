@@ -1,0 +1,7 @@
+﻿criterion,value,operator,boundary,status,frozen_commit
+H1a held-out hit exclusion,0.08398992335316503,<=,0.05,Fail,46ae3226de00b3adbe63a4c67a48e410666312d0
+H1b clinical target exclusion,0.0,<=,0.05,Pass,46ae3226de00b3adbe63a4c67a48e410666312d0
+"H2 Hard-Stop vs Safe, effect",0.024774983314794923,>=,0.15,Fail,46ae3226de00b3adbe63a4c67a48e410666312d0
+"H2 Hard-Stop vs Safe, p",0.010406494140625,<,0.01,Fail,46ae3226de00b3adbe63a4c67a48e410666312d0
+"H2 Hard-Stop vs Context-Check, effect",-0.12564980890086627,>,0.0,Fail,46ae3226de00b3adbe63a4c67a48e410666312d0
+"H2 non-axis Hard-Stop vs Safe, effect",0.01893800871557204,>,0.0,Pass,46ae3226de00b3adbe63a4c67a48e410666312d0
