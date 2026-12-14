@@ -1,0 +1,13 @@
+pool_policy,pool_size,method,n_positive,n_known_risks,ap_modern60,top100_pos_total,top100_pos_from_old_R3,top100_pos_from_new_R4,top100_risk_all24,top100_risk_independent19,top100_risk_nonindependent5
+all_16432,16432,Global,60,24,0.07511,12,12,0,1,1,0
+all_16432,16432,Core,60,24,0.07469,14,14,0,3,2,1
+all_16432,16432,Tail,60,24,0.07537,13,13,0,3,2,1
+all_16432,16432,RRA,60,24,0.09017,15,15,0,11,7,4
+all_16432,16432,R4_Core,60,24,0.04995,10,10,0,0,0,0
+all_16432,16432,R4,60,24,0.05027,10,10,0,0,0,0
+common_eligible,6712,Global,33,1,0.0855,10,10,0,0,0,0
+common_eligible,6712,Core,33,1,0.08685,10,10,0,0,0,0
+common_eligible,6712,Tail,33,1,0.08741,10,10,0,0,0,0
+common_eligible,6712,RRA,33,1,0.09804,9,9,0,0,0,0
+common_eligible,6712,R4_Core,33,1,0.08685,10,10,0,0,0,0
+common_eligible,6712,R4,33,1,0.08741,10,10,0,0,0,0

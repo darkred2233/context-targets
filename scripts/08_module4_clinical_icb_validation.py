@@ -36,6 +36,8 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 import seaborn as sns
 
+from multiple_testing import bh_fdr
+
 warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -63,26 +65,6 @@ plt.rcParams.update({
     "ytick.labelsize": 8.3,
     "legend.fontsize": 8.0,
 })
-
-
-def bh_fdr(pvals: np.ndarray) -> np.ndarray:
-    """Benjamini-Hochberg FDR adjustment handling NaNs cleanly."""
-    p = np.asarray(pvals, dtype=float)
-    out = np.full_like(p, np.nan, dtype=float)
-    valid = np.isfinite(p)
-    pv = p[valid]
-    n = len(pv)
-    if n == 0:
-        return out
-    order = np.argsort(pv)
-    ranks = np.empty_like(order)
-    ranks[order] = np.arange(1, n + 1)
-    fdr = np.minimum(1.0, pv * n / ranks)
-    fdr_sorted = np.minimum.accumulate(fdr[order][::-1])[::-1]
-    res = np.empty_like(fdr_sorted)
-    res[order] = fdr_sorted
-    out[valid] = res
-    return out
 
 
 def build_moa_curated_inhibitor_map(scorecard: pd.DataFrame) -> pd.DataFrame:

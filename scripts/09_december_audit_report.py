@@ -330,37 +330,6 @@ python scripts/09_december_audit_report.py
     if (REPORT.parent / "因果分析实验报告_2026-12-03.md").exists():
         chapters.insert(1, "2026-12-03 补充：随机对照预测性检验、同模型环境对比、DepMap 阴性对照校准及中介分析见[因果分析实验报告](因果分析实验报告_2026-12-03.md)。")
     REPORT.write_text("\n\n".join(chapters) + "\n", encoding="utf-8")
-    for path, relative in [
-        (ROOT / "README.md", "docs/" + REPORT.name),
-        (ROOT / "docs/HANDOFF_2026-11-30.md", REPORT.name),
-    ]:
-        s = path.read_text(encoding="utf-8-sig")
-        title, rest = s.split("\n", 1)
-        mark = "<!-- december-audit-archive -->"
-        if mark in rest:
-            rest = rest.split(mark, 1)[1]
-        rest = rest.strip()
-        if path.name == "README.md":
-            rest = (
-                rest.replace("**主要发现**", "**2026-11-30 原版发现**")
-                .replace(
-                    "## 数据来源与研究设计", "## 2026-11-30 原版数据来源与研究设计"
-                )
-                .replace("## 主要结果", "## 2026-11-30 原版结果")
-            )
-        else:
-            rest = rest.replace("## 一、全链路权威口径", "## 一、2026-11-30 历史口径")
-        path.write_text(
-            title
-            + "\n\n## 2026-12-01 扩充与预设检验\n\n"
-            + summary
-            + f" [本轮完整结果与底表]({relative})\n\n## 2026-11-30 版本记录\n\n以下正文保留扩充前的研究设计和历史数字。项目图表目录已按扩充数据重新生成，本轮比较使用上方报告链接的表和图。\n\n"
-            + mark
-            + "\n\n"
-            + rest
-            + "\n",
-            encoding="utf-8",
-        )
 
 
 if __name__ == "__main__":

@@ -1,0 +1,13 @@
+metric,value
+Spearman_Tail_vs_OrthologyFixed,0.98572
+Spearman_Tail_vs_OrthologyPlusStudyShrinkage,0.97067
+Top25_Overlap_Orig_vs_OrthologyFixed,25.0
+Top25_Overlap_Orig_vs_OrthologyPlusShrinkage,23.0
+Genes_With_Restored_Mouse_Contexts,483.0
+Genes_With_Fewer_Contexts,15.0
+Strict_1to1_Scored,16430.0
+Spearman_Tail_vs_Strict_1to1,0.96578
+Top25_Overlap_Orig_vs_Strict_1to1,25.0
+Pearson_Tail_vs_NegGlobal,0.97556
+Spearman_Tail_vs_NegGlobal,0.96697
+Top50_Overlap_Tail_vs_Global,47.0

@@ -32,11 +32,12 @@
     <input id="q" placeholder="按基因符号筛选..." oninput="filterCards()" />
     <select id="r" onchange="filterCards()">
       <option value="">全部路径</option>
-      <option value="A_research">Path A · 全身研发优先</option>
-      <option value="C_delivery_review">Path C · 肿瘤靶向递送复核</option>
-      <option value="TSG_hold">Path D · 抑癌基因暂缓</option>
-      <option value="context_review">Path D · 环境耐受复核</option>
-      <option value="insufficient_or_gate">门槛/证据不足</option>
+      <option value="A_research">Path A · 体外初筛无警报（需体内治疗窗复核）</option>
+<option value="IUIS_hold">Path E · 人类遗传免疫缺陷高危（禁全身盲推）</option>
+<option value="C_delivery_review">Path C · 肿瘤靶向递送复核</option>
+<option value="TSG_hold">Path D · 抑癌基因暂缓/限癌种</option>
+<option value="context_review">Path D · 环境耐受伴随复核</option>
+<option value="insufficient_or_gate">数据/表达门槛未满足</option>
     </select>
   </div>
   <div id="list">
@@ -46,7 +47,7 @@
                   <span class="gene">RNF31</span>
                   <span class="rank">Track 1 Tail #1 · R4 #6508 · Global #1</span>
                 </div>
-                <span class="route-pill" style="background:#526980">门槛/证据不足复核</span>
+                <span class="route-pill" style="background:#526980">数据/表达门槛未满足</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>6.39</span></div>
@@ -56,11 +57,12 @@
                 <div><b>恶性检出率</b><span>9.5%</span></div>
                 <div><b>3D Chronos</b><span>-0.26</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">IUIS人类联合免疫缺陷基因</span><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">恶性检出&lt;10%(9.5%)</span></div>
+              <div class="badges"><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">IUIS 免疫缺陷记录</span><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">恶性检出&lt;10%(9.5%)</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-2.02 | CTL:-12.22 | IFNγ:-1.83 | TNFα:-9.99 | NK:-6.79 | InVivo:-5.52</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Preclinical(Preclinical) | P0: 增敏 7/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8|SM4</div>
-              <div class="advice"><b>分诊建议：</b>恶性单细胞检出率&lt;10%、3D类器官依赖未通过或T细胞双读数不全；在补齐区室表达与安全证据前不进入全身优先池。</div>
+              <div class="advice"><b>分诊建议：</b>恶性单细胞检出率&lt;10%、3D类器官依赖未通过或T细胞双读数不全；需补齐区室表达与安全证据。</div>
             </div>
             
             <div class="card" data-gene="TRAF2" data-route="A_research">
@@ -69,7 +71,7 @@
                   <span class="gene">TRAF2</span>
                   <span class="rank">Track 1 Tail #2 · R4 #1 · Global #2</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>6.29</span></div>
@@ -79,11 +81,12 @@
                 <div><b>恶性检出率</b><span>25.7%</span></div>
                 <div><b>3D Chronos</b><span>-0.55</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">体外四维初筛无警报</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-2.74 | CTL:-11.32 | IFNγ:-2.41 | TNFα:-14.31 | NK:-4.37 | InVivo:-2.60</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 5/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|SM6</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="RELA" data-route="C_delivery_review">
@@ -103,10 +106,11 @@
                 <div><b>3D Chronos</b><span>-0.37</span></div>
               </div>
               <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-3.03 | CTL:-8.27 | IFNγ:-0.30 | TNFα:-14.29 | NK:-2.79 | InVivo:-2.97</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 4/9 臂 (反向 1)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8|SM2|SM4|SM5|SM8</div>
-              <div class="advice"><b>分诊建议：</b>存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。</div>
+              <div class="advice"><b>分诊建议：</b>原代人 T 细胞筛选提示受损风险，需复核肿瘤选择性递送的可行性和 T 细胞安全窗口。</div>
             </div>
             
             <div class="card" data-gene="ATG101" data-route="C_delivery_review">
@@ -125,11 +129,12 @@
                 <div><b>恶性检出率</b><span>60.6%</span></div>
                 <div><b>3D Chronos</b><span>-0.27</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span></div>
+              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.92 | CTL:-6.20 | IFNγ:-2.21 | TNFα:-14.41 | NK:-3.24 | InVivo:-2.72</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 3/6 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR6|PR7|SM4</div>
-              <div class="advice"><b>分诊建议：</b>存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。</div>
+              <div class="advice"><b>分诊建议：</b>原代人 T 细胞筛选提示受损风险，需复核肿瘤选择性递送的可行性和 T 细胞安全窗口。</div>
             </div>
             
             <div class="card" data-gene="IKBKG" data-route="C_delivery_review">
@@ -148,11 +153,12 @@
                 <div><b>恶性检出率</b><span>20.1%</span></div>
                 <div><b>3D Chronos</b><span>-0.28</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS人类联合免疫缺陷基因</span></div>
+              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS 免疫缺陷记录</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-2.34 | CTL:-9.00 | IFNγ:+0.38 | TNFα:-14.42 | NK:-3.02 | InVivo:-1.94</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 2/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8|SM4|SM5|SM8</div>
-              <div class="advice"><b>分诊建议：</b>存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。</div>
+              <div class="advice"><b>分诊建议：</b>原代人 T 细胞筛选提示受损风险，需复核肿瘤选择性递送的可行性和 T 细胞安全窗口。</div>
             </div>
             
             <div class="card" data-gene="ATG9A" data-route="A_research">
@@ -161,7 +167,7 @@
                   <span class="gene">ATG9A</span>
                   <span class="rank">Track 1 Tail #6 · R4 #2 · Global #12</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.61</span></div>
@@ -171,11 +177,12 @@
                 <div><b>恶性检出率</b><span>32.9%</span></div>
                 <div><b>3D Chronos</b><span>-0.35</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.79 | CTL:-7.53 | IFNγ:-1.96 | TNFα:-14.39 | NK:-0.55 | InVivo:-1.44</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 4/8 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB7|PR5|PR6|PR7|SM4</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="PTPN2" data-route="TSG_hold">
@@ -195,6 +202,7 @@
                 <div><b>3D Chronos</b><span>-0.00</span></div>
               </div>
               <div class="badges"><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">OncoKB TSG/双角色</span></div>
+              <div class="meta"><b>功能复合物簇</b> IFN-JAK-STAT 负调控磷酸酶/SOCS轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-6.12 | CTL:-8.52 | IFNγ:-5.11 | TNFα:-0.49 | NK:-5.56 | InVivo:-2.82</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Clinical(Phase I); Pos-Preclinical(Preclinical) | P0: 增敏 5/10 臂 (反向 1)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB5|AB6|PR6|PR7|PR8|SM4|SM5|SM8</div>
@@ -207,7 +215,7 @@
                   <span class="gene">GOLGA6L6</span>
                   <span class="rank">Track 1 Tail #8 · R4 #6513 · Global #4</span>
                 </div>
-                <span class="route-pill" style="background:#526980">门槛/证据不足复核</span>
+                <span class="route-pill" style="background:#526980">数据/表达门槛未满足</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.69</span></div>
@@ -218,10 +226,11 @@
                 <div><b>3D Chronos</b><span>NA</span></div>
               </div>
               <div class="badges"><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">恶性检出&lt;10%(4.3%)</span><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">3D依赖未过/缺测</span><span class="badge" style="background:#52698018;color:#526980;border:1px solid #52698055">T细胞读数不全</span></div>
+              <div class="meta"><b>功能复合物簇</b> 未归类</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-2.56 | CTL:-10.12 | IFNγ:NA | TNFα:NA | NK:-1.40 | InVivo:NA</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 1/6 臂 (反向 2)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: 无记录</div>
-              <div class="advice"><b>分诊建议：</b>恶性单细胞检出率&lt;10%、3D类器官依赖未通过或T细胞双读数不全；在补齐区室表达与安全证据前不进入全身优先池。</div>
+              <div class="advice"><b>分诊建议：</b>恶性单细胞检出率&lt;10%、3D类器官依赖未通过或T细胞双读数不全；需补齐区室表达与安全证据。</div>
             </div>
             
             <div class="card" data-gene="ATG10" data-route="A_research">
@@ -230,7 +239,7 @@
                   <span class="gene">ATG10</span>
                   <span class="rank">Track 1 Tail #9 · R4 #3 · Global #8</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.53</span></div>
@@ -240,11 +249,12 @@
                 <div><b>恶性检出率</b><span>23.2%</span></div>
                 <div><b>3D Chronos</b><span>-0.07</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.16 | CTL:-5.84 | IFNγ:-3.32 | TNFα:-11.01 | NK:-2.21 | InVivo:-3.64</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 3/9 臂 (反向 1)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR6</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="RB1CC1" data-route="A_research">
@@ -253,7 +263,7 @@
                   <span class="gene">RB1CC1</span>
                   <span class="rank">Track 1 Tail #10 · R4 #4 · Global #9</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.33</span></div>
@@ -263,11 +273,12 @@
                 <div><b>恶性检出率</b><span>51.5%</span></div>
                 <div><b>3D Chronos</b><span>-0.31</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-3.98 | CTL:-6.24 | IFNγ:-2.52 | TNFα:-10.29 | NK:-2.69 | InVivo:-0.30</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 4/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR6|PR7|SM4</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="SOCS1" data-route="TSG_hold">
@@ -287,6 +298,7 @@
                 <div><b>3D Chronos</b><span>-0.03</span></div>
               </div>
               <div class="badges"><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">OncoKB TSG/双角色</span><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">恶性检出&lt;10%(8.9%)</span></div>
+              <div class="meta"><b>功能复合物簇</b> IFN-JAK-STAT 负调控磷酸酶/SOCS轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.81 | CTL:-5.86 | IFNγ:-10.76 | TNFα:-1.37 | NK:-1.90 | InVivo:-3.30</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Clinical(Phase I/II); Pos-Preclinical(Preclinical) | P0: 增敏 3/9 臂 (反向 1)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: 无记录</div>
@@ -309,11 +321,12 @@
                 <div><b>恶性检出率</b><span>69.0%</span></div>
                 <div><b>3D Chronos</b><span>0.04</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS人类联合免疫缺陷基因</span></div>
+              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS 免疫缺陷记录</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.62 | CTL:-9.04 | IFNγ:-2.20 | TNFα:-8.11 | NK:-4.05 | InVivo:-0.79</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 6/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8</div>
-              <div class="advice"><b>分诊建议：</b>存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。</div>
+              <div class="advice"><b>分诊建议：</b>原代人 T 细胞筛选提示受损风险，需复核肿瘤选择性递送的可行性和 T 细胞安全窗口。</div>
             </div>
             
             <div class="card" data-gene="EI24" data-route="A_research">
@@ -322,7 +335,7 @@
                   <span class="gene">EI24</span>
                   <span class="rank">Track 1 Tail #13 · R4 #5 · Global #17</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.16</span></div>
@@ -332,11 +345,12 @@
                 <div><b>恶性检出率</b><span>57.3%</span></div>
                 <div><b>3D Chronos</b><span>0.25</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.58 | CTL:-5.92 | IFNγ:-2.78 | TNFα:-12.55 | NK:-1.66 | InVivo:-0.46</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 3/8 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB7|PR6|PR7</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="TBK1" data-route="A_research">
@@ -345,7 +359,7 @@
                   <span class="gene">TBK1</span>
                   <span class="rank">Track 1 Tail #14 · R4 #6 · Global #19</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.27</span></div>
@@ -355,11 +369,12 @@
                 <div><b>恶性检出率</b><span>27.8%</span></div>
                 <div><b>3D Chronos</b><span>0.08</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">体外四维初筛无警报</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.38 | CTL:-9.46 | IFNγ:-0.94 | TNFα:-9.34 | NK:-3.67 | InVivo:-1.84</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 3/10 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR4|PR5|PR6|PR7|PR8|SM4|SM5|SM8</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="TNFAIP3" data-route="TSG_hold">
@@ -379,6 +394,7 @@
                 <div><b>3D Chronos</b><span>0.06</span></div>
               </div>
               <div class="badges"><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">OncoKB TSG/双角色</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.72 | CTL:-6.17 | IFNγ:-0.71 | TNFα:-14.16 | NK:-0.24 | InVivo:-2.39</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Preclinical(Preclinical) | P0: 增敏 3/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR6|PR7</div>
@@ -391,7 +407,7 @@
                   <span class="gene">ATG12</span>
                   <span class="rank">Track 1 Tail #16 · R4 #7 · Global #16</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.11</span></div>
@@ -401,11 +417,12 @@
                 <div><b>恶性检出率</b><span>59.9%</span></div>
                 <div><b>3D Chronos</b><span>-0.11</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.56 | CTL:-6.68 | IFNγ:-1.74 | TNFα:-10.34 | NK:-2.00 | InVivo:-2.35</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 2/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB4|PR6|PR7</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="ATG14" data-route="A_research">
@@ -414,7 +431,7 @@
                   <span class="gene">ATG14</span>
                   <span class="rank">Track 1 Tail #17 · R4 #8 · Global #13</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>4.13</span></div>
@@ -424,11 +441,12 @@
                 <div><b>恶性检出率</b><span>36.8%</span></div>
                 <div><b>3D Chronos</b><span>-0.30</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.08 | CTL:-3.47 | IFNγ:-4.14 | TNFα:-11.74 | NK:-3.11 | InVivo:-1.26</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 2/8 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB4|PR5|PR6|SM4</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="ATG7" data-route="A_research">
@@ -437,7 +455,7 @@
                   <span class="gene">ATG7</span>
                   <span class="rank">Track 1 Tail #18 · R4 #9 · Global #15</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.93</span></div>
@@ -447,11 +465,12 @@
                 <div><b>恶性检出率</b><span>20.3%</span></div>
                 <div><b>3D Chronos</b><span>-0.08</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.12 | CTL:-7.70 | IFNγ:-2.61 | TNFα:-11.43 | NK:-0.01 | InVivo:-1.71</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Preclinical(Preclinical) | P0: 增敏 2/8 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB5|AB9|PR5|PR6|PR7|PR8|SM5</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="STUB1" data-route="A_research">
@@ -460,7 +479,7 @@
                   <span class="gene">STUB1</span>
                   <span class="rank">Track 1 Tail #19 · R4 #10 · Global #24</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.69</span></div>
@@ -470,20 +489,21 @@
                 <div><b>恶性检出率</b><span>52.5%</span></div>
                 <div><b>3D Chronos</b><span>-0.15</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">体外四维初筛无警报</span></div>
+              <div class="meta"><b>功能复合物簇</b> 泛素质量控制 (CHIP/STUB1)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.57 | CTL:-5.95 | IFNγ:-6.05 | TNFα:-4.16 | NK:-4.40 | InVivo:-0.01</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Preclinical(Preclinical) | P0: 增敏 3/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|SM4</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
-            <div class="card" data-gene="EPG5" data-route="A_research">
+            <div class="card" data-gene="EPG5" data-route="IUIS_hold">
               <div class="card-head">
                 <div>
                   <span class="gene">EPG5</span>
                   <span class="rank">Track 1 Tail #20 · R4 #11 · Global #23</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#B22222">Path E · 人类遗传免疫缺陷高危（禁全身盲推）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.85</span></div>
@@ -493,11 +513,12 @@
                 <div><b>恶性检出率</b><span>31.1%</span></div>
                 <div><b>3D Chronos</b><span>-0.12</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">IUIS人类联合免疫缺陷基因</span></div>
+              <div class="badges"><span class="badge" style="background:#B2222218;color:#B22222;border:1px solid #B2222255">IUIS 免疫缺陷记录（Vici 综合征）</span><span class="badge" style="background:#B2222218;color:#B22222;border:1px solid #B2222255">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.52 | CTL:-5.17 | IFNγ:-2.48 | TNFα:-11.60 | NK:-2.59 | InVivo:-0.73</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 2/8 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR6|PR7</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>虽未触发短期 T 细胞阈值，但命中 IUIS 2024 表 1 或表 2。暂停全身开发优先评估，复核遗传证据和组织特异性风险。遗传缺陷不能直接预测用药毒性。</div>
             </div>
             
             <div class="card" data-gene="IKBKB" data-route="C_delivery_review">
@@ -516,11 +537,12 @@
                 <div><b>恶性检出率</b><span>22.0%</span></div>
                 <div><b>3D Chronos</b><span>-0.08</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS人类联合免疫缺陷基因</span></div>
+              <div class="badges"><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">原代T细胞误伤</span><span class="badge" style="background:#BE592718;color:#BE5927;border:1px solid #BE592755">IUIS 免疫缺陷记录</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.45 | CTL:-5.00 | IFNγ:+0.21 | TNFα:-14.46 | NK:-0.09 | InVivo:-2.40</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 2/10 臂 (反向 2)</div>
               <div class="meta"><b>药物与可成药性：</b>SAR-113945[Ph2, targets=1]; IMD-1041[Ph2, targets=1]; BARDOXOLONE METHYL[Ph3, targets=4] | OT: PR5|PR6|PR7|PR8|SM2|SM4|SM5|SM8</div>
-              <div class="advice"><b>分诊建议：</b>存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。</div>
+              <div class="advice"><b>分诊建议：</b>原代人 T 细胞筛选提示受损风险，需复核肿瘤选择性递送的可行性和 T 细胞安全窗口。</div>
             </div>
             
             <div class="card" data-gene="ATG3" data-route="A_research">
@@ -529,7 +551,7 @@
                   <span class="gene">ATG3</span>
                   <span class="rank">Track 1 Tail #22 · R4 #12 · Global #18</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.67</span></div>
@@ -539,11 +561,12 @@
                 <div><b>恶性检出率</b><span>54.5%</span></div>
                 <div><b>3D Chronos</b><span>-0.12</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">自噬核心机器（需复核体内记忆 T 细胞与成体器官毒性窗）</span></div>
+              <div class="meta"><b>功能复合物簇</b> 巨自噬核心机器 (Autophagy)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-1.04 | CTL:-7.08 | IFNγ:-1.87 | TNFα:-9.52 | NK:-0.59 | InVivo:-1.94</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 3/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB9|PR5|PR6|PR7</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="CHUK" data-route="TSG_hold">
@@ -562,7 +585,8 @@
                 <div><b>恶性检出率</b><span>12.8%</span></div>
                 <div><b>3D Chronos</b><span>0.02</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">原代T细胞误伤</span><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">IUIS人类联合免疫缺陷基因</span><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">OncoKB TSG/双角色</span></div>
+              <div class="badges"><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">原代T细胞误伤</span><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">IUIS 免疫缺陷记录</span><span class="badge" style="background:#7A3E9D18;color:#7A3E9D;border:1px solid #7A3E9D55">OncoKB TSG/双角色</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.48 | CTL:-2.41 | IFNγ:-0.67 | TNFα:-11.92 | NK:-2.54 | InVivo:-3.89</div>
               <div class="meta"><b>基准与外部 P0：</b>未入参考集(新候选/背景) | P0: 增敏 5/10 臂 (反向 1)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8|SM4|SM5|SM8</div>
@@ -575,7 +599,7 @@
                   <span class="gene">VPS4B</span>
                   <span class="rank">Track 1 Tail #24 · R4 #13 · Global #22</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.47</span></div>
@@ -585,11 +609,12 @@
                 <div><b>恶性检出率</b><span>49.0%</span></div>
                 <div><b>3D Chronos</b><span>-0.56</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">体外四维初筛无警报</span></div>
+              <div class="meta"><b>功能复合物簇</b> ESCRT 膜修复机器 (VPS4)</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-0.84 | CTL:-6.96 | IFNγ:-4.22 | TNFα:-5.46 | NK:-0.50 | InVivo:-2.86</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Preclinical(Preclinical) | P0: 增敏 1/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: AB4|PR6|PR7|PR8|SM4|SM7</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             
             <div class="card" data-gene="BIRC2" data-route="A_research">
@@ -598,7 +623,7 @@
                   <span class="gene">BIRC2</span>
                   <span class="rank">Track 1 Tail #25 · R4 #14 · Global #34</span>
                 </div>
-                <span class="route-pill" style="background:#00786D">Path A · 全身研发优先</span>
+                <span class="route-pill" style="background:#00786D">Path A · 体外初筛无警报（需体内治疗窗复核）</span>
               </div>
               <div class="metrics">
                 <div><b>主轴 (−Z)</b><span>3.36</span></div>
@@ -608,11 +633,12 @@
                 <div><b>恶性检出率</b><span>38.2%</span></div>
                 <div><b>3D Chronos</b><span>-0.12</span></div>
               </div>
-              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">四维安全全绿</span></div>
+              <div class="badges"><span class="badge" style="background:#00786D18;color:#00786D;border:1px solid #00786D55">体外四维初筛无警报</span></div>
+              <div class="meta"><b>功能复合物簇</b> TNF / LUBAC / NF-κB 死亡与炎症轴</div>
               <div class="meta"><b>六环境 Z：</b>CAR-T:-3.29 | CTL:-7.22 | IFNγ:-1.81 | TNFα:-2.48 | NK:-4.91 | InVivo:-0.46</div>
               <div class="meta"><b>基准与外部 P0：</b>Pos-Clinical(Phase I/II); Pos-Preclinical(Preclinical) | P0: 增敏 3/9 臂 (反向 0)</div>
               <div class="meta"><b>药物与可成药性：</b>无ChEMBL I-IV选择性直接抑制剂记录 | OT: PR5|PR6|PR7|PR8|SM2|SM4|SM5|SM6|SM8</div>
-              <div class="advice"><b>分诊建议：</b>通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。</div>
+              <div class="advice"><b>分诊建议：</b>现有初筛未触发警报。短期体外筛选无法评估长寿记忆 T 细胞存活和成体非免疫器官毒性，仍需验证体内治疗窗。</div>
             </div>
             </div>
 </div>

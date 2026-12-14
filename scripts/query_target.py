@@ -9,14 +9,13 @@ Examples:
 
 import argparse
 import html
-from importlib import import_module
 from pathlib import Path
 import sys
 import pandas as pd
 
+from r4_triage import ROUTE_META, COMPLEX_CLUSTER, effective_path, load_iuis_genes, review_notes
+
 ROOT = Path(__file__).resolve().parents[1]
-if str(ROOT / "scripts") not in sys.path:
-    sys.path.insert(0, str(ROOT / "scripts"))
 R4 = ROOT / "results/tables/r4"
 DRUG = ROOT / "data_raw/drug_perturbation"
 
@@ -29,47 +28,10 @@ CONTEXTS = [
     ("InVivo_WT_Immune", "InVivo"),
 ]
 
-ROUTE_META = {
-    "A_research": (
-        "Path A · 全身研发优先",
-        "#00786D",
-        "通过3D非必需、恶性表达、T细胞安全、最坏环境耐受与非TSG五重护栏，可优先评估全身抑制或双效新药研发。",
-    ),
-    "C_delivery_review": (
-        "Path C · 肿瘤靶向递送复核",
-        "#BE5927",
-        "存在原代人T细胞受损信号，全身暴露易引发免疫反噬；不应直接丢弃，建议转向肿瘤选择性递送（ADC/LNP/局部给药）并补测T细胞安全窗口。",
-    ),
-    "TSG_hold": (
-        "Path D · 抑癌基因暂缓/限癌种",
-        "#7A3E9D",
-        "命中OncoKB抑癌/双角色基因注释；全身泛癌种抑制需极其谨慎，可结合特定癌种或改用体外编辑细胞治疗等非全身路径复核（如PTPN2/SOCS1案例）。",
-    ),
-    "context_review": (
-        "Path D · 环境耐受伴随复核",
-        "#B87D14",
-        "至少一类免疫压力下出现强反向耐受（Max-Z ≥ +2.5）；需先明确目标微环境或配套生物标志物后再推进。",
-    ),
-    "insufficient_or_gate": (
-        "门槛/证据不足复核",
-        "#526980",
-        "恶性单细胞检出率<10%、3D类器官依赖未通过或T细胞双读数不全；在补齐区室表达与安全证据前不进入全身优先池。",
-    ),
-}
-
-
 def load_tables():
     disc = pd.read_csv(R4 / "discover.csv").set_index("gene")
     flags = pd.read_csv(R4 / "postfreeze_flags.csv").set_index("gene")
-    g32 = import_module("32_r4_genetic_safety")
-    canonical = g32.mapper()
-    iuis_set = set()
-    for _no, _disease, defect, _inh in g32.official_tables():
-        if defect in {"Unknown", "11q23del", "Del10p13-p14"} or defect.startswith("Large deletion"):
-            continue
-        gene = canonical(defect.split(" p.")[0])
-        if gene:
-            iuis_set.add(gene)
+    iuis_set = load_iuis_genes()
     clin = pd.read_csv(R4 / "clinical_evidence_corrected.csv")
     chembl = pd.read_csv(DRUG / "chembl_phase1_4_selective.csv")
     ot = pd.read_parquet(DRUG / "opentargets_tractability.parquet")
@@ -89,7 +51,8 @@ def fmt_val(v, digits=2, sign=False):
 def build_card(gene, disc, flags, iuis_set, clin, chembl, ot_map, p0_top):
     row = disc.loc[gene]
     fl = flags.loc[gene]
-    route_cn, color, advice = ROUTE_META.get(row.path, (row.path, "#526980", "需人工复核。"))
+    path = effective_path(gene, row.path, iuis_set)
+    route_cn, color, advice = ROUTE_META.get(path, (path, "#526980", "需人工复核。"))
     ctx_str = " | ".join(f"{short}:{fmt_val(row[col], 2, True)}" for col, short in CONTEXTS)
 
     clin_sub = clin[clin.gene.eq(gene)]
@@ -109,8 +72,7 @@ def build_card(gene, disc, flags, iuis_set, clin, chembl, ot_map, p0_top):
         risk_badges.append(f"肿瘤环境耐受(MaxZ={row.Worst_Context_Z:+.2f})")
     if bool(row.t_harm):
         risk_badges.append("原代T细胞误伤")
-    if gene in iuis_set:
-        risk_badges.append("IUIS人类联合免疫缺陷基因")
+    risk_badges.extend(review_notes(gene, iuis_set))
     if bool(row.TSG):
         risk_badges.append("OncoKB TSG/双角色")
     if not bool(row.expressed):
@@ -120,7 +82,7 @@ def build_card(gene, disc, flags, iuis_set, clin, chembl, ot_map, p0_top):
     if not bool(row.t_observed):
         risk_badges.append("T细胞读数不全")
     if not risk_badges:
-        risk_badges.append("四维安全全绿")
+        risk_badges.append("体外四维初筛无警报")
 
     p0_note = "—"
     if not p0_top.empty and gene in p0_top.index:
@@ -140,7 +102,8 @@ def build_card(gene, disc, flags, iuis_set, clin, chembl, ot_map, p0_top):
         tcell_sup=None if pd.isna(row.Tcell_SuppressiveTME_Mean) else float(row.Tcell_SuppressiveTME_Mean),
         mal_det=None if pd.isna(row.malignant_detection) else float(row.malignant_detection),
         org3d=None if pd.isna(row.organoid_3d_chronos_mean) else float(row.organoid_3d_chronos_mean),
-        path=row.path,
+        path=path,
+        cluster=COMPLEX_CLUSTER.get(gene, "未归类"),
         route_cn=route_cn,
         color=color,
         advice=advice,
@@ -181,6 +144,7 @@ def render_html(cards, out_path):
                 <div><b>3D Chronos</b><span>{fmt_val(c['org3d'], 2)}</span></div>
               </div>
               <div class="badges">{badges}</div>
+              <div class="meta"><b>功能复合物簇</b> {html.escape(c['cluster'])}</div>
               <div class="meta"><b>六环境 Z：</b>{html.escape(c['ctx_str'])}</div>
               <div class="meta"><b>基准与外部 P0：</b>{html.escape(c['bench_str'])} | P0: {html.escape(c['p0_note'])}</div>
               <div class="meta"><b>药物与可成药性：</b>{html.escape(c['drug_str'])} | OT: {html.escape(c['ot_str'])}</div>
@@ -189,6 +153,10 @@ def render_html(cards, out_path):
             """
         )
 
+    route_options = "\n".join(
+        f'<option value="{key}">{html.escape(info[0])}</option>'
+        for key, info in ROUTE_META.items()
+    )
     doc = f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -223,11 +191,7 @@ def render_html(cards, out_path):
     <input id="q" placeholder="按基因符号筛选..." oninput="filterCards()" />
     <select id="r" onchange="filterCards()">
       <option value="">全部路径</option>
-      <option value="A_research">Path A · 全身研发优先</option>
-      <option value="C_delivery_review">Path C · 肿瘤靶向递送复核</option>
-      <option value="TSG_hold">Path D · 抑癌基因暂缓</option>
-      <option value="context_review">Path D · 环境耐受复核</option>
-      <option value="insufficient_or_gate">门槛/证据不足</option>
+      {route_options}
     </select>
   </div>
   <div id="list">{''.join(items)}</div>
@@ -262,14 +226,18 @@ def main():
 
     disc, flags, iuis_set, clin, chembl, ot_map, p0_top = load_tables()
 
+    sub = disc
+    if args.route:
+        mask = [effective_path(g, path, iuis_set) == args.route for g, path in disc.path.items()]
+        sub = disc.loc[mask]
+
     if args.genes:
         req = [g.strip().upper() for g in args.genes]
         missing = [g for g in req if g not in disc.index]
         if missing:
             print(f"[提示] 以下基因不在 16,432 主候选池中（可能为 2D 泛必需或未覆盖）：{', '.join(missing)}", file=sys.stderr)
-        selected = [g for g in req if g in disc.index]
+        selected = [g for g in req if g in sub.index]
     else:
-        sub = disc[disc.path.eq(args.route)] if args.route else disc
         n = args.top if args.top > 0 else 15
         selected = list(sub.nsmallest(n, args.by).index)
 
@@ -288,6 +256,7 @@ def main():
                 CoreZ=round(c["core"], 2),
                 Bonus=round(c["bonus"], 2),
                 WorstZ=round(c["worst_z"], 2),
+                Cluster=c["cluster"],
                 Route=c["route_cn"],
                 Flags="; ".join(c["risk_badges"]),
             )

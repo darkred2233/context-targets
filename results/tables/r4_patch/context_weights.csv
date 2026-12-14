@@ -1,0 +1,7 @@
+refined_context,n_studies,weight
+CAR-T_Coculture,6,0.8571428571428571
+CTL_Coculture,7,0.875
+Cytokine_IFNg,2,0.6666666666666666
+Cytokine_TNFa,1,0.5
+NK_Coculture,4,0.8
+InVivo_WT_Immune,2,0.6666666666666666

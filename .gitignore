@@ -6,8 +6,9 @@ data_processed/
 /results/independent_ccnf_mrps9/raw/
 /results/independent_ccnf_mrps9/raw_metadata/
 
-# Local session handoff notes
-docs/HANDOFF_*.md
+# Local working notes and drafts
+/local/
+/docs/HANDOFF_*.md
 
 # Python caches & environments
 __pycache__/

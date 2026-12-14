@@ -1,0 +1,6 @@
+outcome,PHASE1,PHASE1|PHASE2,PHASE2,PHASE3,All
+efficacy,1,1,0,4,6
+positive,0,0,0,12,12
+safety,2,0,5,2,9
+toxicity,7,2,5,0,14
+All,10,3,10,18,41

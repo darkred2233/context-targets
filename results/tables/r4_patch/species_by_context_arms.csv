@@ -1,0 +1,9 @@
+refined_context,Homo_sapiens,Mus_musculus,All
+CAR-T_Coculture,8,0,8
+CTL_Coculture,4,8,12
+Cytokine_IFNg,0,2,2
+Cytokine_TNFa,0,1,1
+InVivo_ICB,0,8,8
+InVivo_WT_Immune,0,10,10
+NK_Coculture,5,1,6
+All,17,30,47
