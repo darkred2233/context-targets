@@ -1,6 +1,8 @@
 # Context-Targets：肿瘤免疫靶点的双轨正向发现与多维安全分诊
 
-[全景文件与代码索引](PROJECT_INDEX.md) · [整合研究主稿 v2（含 R1–R4）](docs/Context-Targets_研究主稿.md) · [全景 Top-25 分诊总表](docs/R4_全景Top25分诊总表.md) · [导师汇报与定调清单](docs/导师汇报与定调清单_R4.md) · [实验指导逐项核查](docs/实验指导_交付核查.md)
+> **历史版本 · R4 / v2**　此处保留两轮方法学修正前的脚本、排名、图表与主稿，供版本对照。当前研究结论请参阅 [main 分支的 v3 分析](https://github.com/darkred2233/context-targets/tree/main)。原始脚本 09 的文档更新步骤依赖未公开的本地笔记，会改写 README，建议仅在副本中运行。
+
+[全景文件与代码索引](PROJECT_INDEX.md) · [整合研究主稿 v2（含 R1–R4）](docs/Context-Targets_研究主稿.md) · [全景 Top-25 分诊总表](docs/R4_全景Top25分诊总表.md)
 
 **2026-12-13 主稿重构、统一论文主图与一键查询工具。** 完成全阶段（Stage 1–7：D2/D1/Q1、R1–R4、P0/P1）整合主稿升级与 **6 张统一论文主图（[Fig 1–6](results/figures/manuscript/)）** 组装，正式确立“**重尾正向发现（Track 1：`Tail`）+ 多维安全与开发模态分诊（Track 2）**”双轨框架；严格基于已封存 R4 底表导出 [**全景 Tail Top-25 转化分诊总表**](docs/R4_全景Top25分诊总表.md)（[CSV](results/tables/r4/top25_tail_triage_summary.csv)），并配套只读一键查询工具 [`scripts/query_target.py`](scripts/query_target.py) 及离线交互卡片报告 [top25_interactive_report.html](results/tables/r4/top25_interactive_report.html)。
 
@@ -119,7 +121,7 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 在跨研究靶点排序与独立复核之后，我们用已发表的 CausalPFN 做患者层面的敏感性分析。在 CheckMate 025 的 250 例 RNA 子集中，模型使用治疗前的 8 项特征，估计纳武利尤单抗相对依维莫司在前 24 个月的平均生存获益是否随患者特征而变。
 
-在预设 CD8 确实影响治疗获益的两种模拟中，CD8 单交互模型的估计误差为 2.13 和 2.06 个月，CausalPFN 为 3.05 和 2.82 个月。用真实结局做 10 次拆分评估，两种方法均未能稳定区分获益较多的患者。这项辅助分析界定了现有数据支持的临床推断范围。[CausalPFN 方法与结果汇报](docs/CausalPFN_方法与结果汇报.md) · [C0–C4 因果分析报告](docs/因果分析实验报告_2026-12-03.md) · [C0/C1 对比汇总图](results/figures/causal/causalpfn_benchmark_and_cm025.png) · [模拟结果](results/tables/causal/c0_semisynthetic_summary.csv) · [临床验证结果](results/tables/causal/c1_step7_split_summary.csv) · [模型代码](scripts/causal_learners.py)
+在预设 CD8 确实影响治疗获益的两种模拟中，CD8 单交互模型的估计误差为 2.13 和 2.06 个月，CausalPFN 为 3.05 和 2.82 个月。用真实结局做 10 次拆分评估，两种方法均未能稳定区分获益较多的患者。这项辅助分析界定了现有数据支持的临床推断范围。[CausalPFN 方法与结果](docs/CausalPFN_方法与结果.md) · [C0–C4 因果分析报告](docs/因果分析实验报告_2026-12-03.md) · [C0/C1 对比汇总图](results/figures/causal/causalpfn_benchmark_and_cm025.png) · [模拟结果](results/tables/causal/c0_semisynthetic_summary.csv) · [临床验证结果](results/tables/causal/c1_step7_split_summary.csv) · [模型代码](scripts/causal_learners.py)
 
 ## 三、图表索引
 
@@ -166,7 +168,7 @@ Lawson 另有 CTL 对未用 ICB 的体内免疫配对，晚期方向核验为 14
 
 | 目录 | 内容 |
 |---|---|
-| [PROJECT_INDEX.md](PROJECT_INDEX.md) | 全部 53 个脚本、42 份文档、结果目录与 SHA-256 封存红线全景索引 |
+| [PROJECT_INDEX.md](PROJECT_INDEX.md) | 脚本、文档、结果目录与 SHA-256 封存红线全景索引 |
 | `data_raw/`、`data_processed/` | 本地原始公开数据与标准化缓存（由 `.gitignore` 忽略，清单见 [four_layer_data_manifest.csv](results/tables/four_layer_data_manifest.csv)） |
 | [scripts/](scripts) | 数据清洗与主分析（`00`–`09`）、因果分析（`10`–`15`）、D2/D1/R1/Q1（`16`–`19`）、R2（`20a`–`20`）、R3 T1–T3（`21a`–`24c`）、P0/P1（`25`–`29b`）及 5 个共享模块 |
 | [results/figures/](results/figures) · [results/tables/](results/tables) | 主图 1–6、补图及全部 11 个结果表子目录（`module1`–`4`、`december_audit`、`causal`、`diagnostics`、`router`、`r2_coeb`、`r3_translational`、`p0_p1`） |

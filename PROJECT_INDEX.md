@@ -16,7 +16,7 @@
 | `README.md` | 项目门面与核心摘要 | ✅ | 全项目核心结论、图表索引与分阶段复现命令 |
 | `PROJECT_INDEX.md` | 全景文件与代码地图 | ✅ | 本文件，按阶段索引全部脚本、文档与产物 |
 | `scripts/` | 全部运行代码（75 个文件） | ✅ | 编号主流程 `00`–`41`（69 个）+ 共享工具模块（5 个）+ 一键查询工具 `query_target.py` |
-| `docs/` | 全部方案、报告与核查（50 份文件） | 部分 | `HANDOFF_*.md` 由 `.gitignore` 忽略，其余可纳入版本控制 |
+| `docs/` | 研究方案、报告与核查 | ✅ | 仅保留研究文档 |
 | `results/tables/` | 全部统计输出表（12 个子目录） | ✅ | 按模块与研究阶段分目录保存（部分患者级中间表被忽略） |
 | `results/figures/` | 全部论文主图与补图（12 个子目录） | ✅ | 含统一整合主图 `manuscript/fig1–fig6` 及各阶段分图，均同时保存 PNG 与 PDF |
 | `results/independent_ccnf_mrps9/` | CRC-09 独立类器官复核子项目 | ✅ | 独立复核脚本、结果表与报告（`raw/` 由 `.gitignore` 忽略） |
@@ -32,14 +32,14 @@
 | 阶段 | 日期 | 核心问题 | 脚本范围 | 核心报告 | 结果目录（表 / 图） | 状态与一句话结论 |
 |---|---|---|---|---|---|---|
 | **Stage 1：四层建库与 12 月审计** | 11/29–12/01 | 搭建四层基准，评估跨环境反转噪声与严格留出排序 | `00`–`09` | [免疫环境实验结果_2026-12-01.md](docs/免疫环境实验结果_2026-12-01.md) | `module1`–`module4`、`december_audit` | ✅ 完成。确认 214 个反转候选（eFDR 32.7%）；分环境 EB 优于 RRA，整体与 Global 持平。 |
-| **Stage 2：因果检验与类器官复核** | 12/03–12/05 | 随机对照临床交互、CausalPFN、DepMap DML 开关与 CRC-09 复核 | `10`–`15` + `results/independent_ccnf_mrps9/` | [因果分析实验报告_2026-12-03.md](docs/因果分析实验报告_2026-12-03.md) · [CausalPFN 汇报](docs/CausalPFN_方法与结果汇报.md) · [CRC-09 复核](results/independent_ccnf_mrps9/复核报告.md) | `causal`、`independent_ccnf_mrps9` | ✅ 完成。CM-025/JAVELIN 交互阴性；CausalPFN 未稳定区分获益人群；CCNF/MRPS9 联合检验未过。 |
+| **Stage 2：因果检验与类器官复核** | 12/03–12/05 | 随机对照临床交互、CausalPFN、DepMap DML 开关与 CRC-09 复核 | `10`–`15` + `results/independent_ccnf_mrps9/` | [因果分析实验报告_2026-12-03.md](docs/因果分析实验报告_2026-12-03.md) · [CausalPFN 方法](docs/CausalPFN_方法与结果.md) · [CRC-09 复核](results/independent_ccnf_mrps9/复核报告.md) | `causal`、`independent_ccnf_mrps9` | ✅ 完成。CM-025/JAVELIN 交互阴性；CausalPFN 未稳定区分获益人群；CCNF/MRPS9 联合检验未过。 |
 | **Stage 3：边界诊断与 R1 预警** | 12/07 | 设计可识别性（D2）、方差分解（D1）、跨环境迁移（Q1）与 R1 门控 | `16`–`19` | [D2/D1 报告](docs/D2_D1_真实数据实验报告_2026-12-07.md) · [Q1 报告](docs/Q1_跨环境迁移.md) · [R1 报告](docs/R1_模块一门控留出验证.md) | `diagnostics`、`router` | ✅ 完成。环境仅占基因方差 1.32%（研究+模型占 26%）；R1 预警在老数据留出反噬率 17.88% vs 4.31%。 |
 | **Stage 4：R2 共依赖网络借力** | 12/09 | DepMap 共依赖图 / CORUM 能否提升跨研究留出排序 | `20a`、`20` | [R2_CoEB_实验报告.md](docs/R2_CoEB_实验报告.md) | `r2_coeb` | ✅ 完成（未过主检验）。整体持平 Global，真实网络未优于置换图；仅高异质 Top-500 池自适应有效。 |
 | **Stage 5：R3 转化验证三关** | 12/11 | T1 好靶点保护、T2 纯生物正向发现、T3 临床 LOF 与试验核查 | `21a`–`24c` | [R3_T1](docs/R3_T1_实验报告.md) · [R3_T2](docs/R3_T2_实验报告.md) · [R3_T3](docs/R3_T3_实验报告.md) | `r3_translational` | ✅ 完成（三关主闸门未过）。肿瘤侧误杀临床靶点 0/49，但全身版误杀超 5%；Bio-Only 未胜 Global；Samstein LOF HR=0.973。 |
 | **Stage 6：P0 外部盲测与 P1 复核** | **12/12** | 5 项全新独立外部筛选盲测 + 老数据等预算公平复核 | `25`–`29b` | [P0_P1_验证报告.md](docs/P0_P1_验证报告.md) | `p0_p1` | ✅ 完成。外部 5 研究未复现明显差异（5.00% vs 4.04%，p=0.5625）；R1 在候选池等价于“环境最高 Z”。 |
 | **Stage 7：R4 正向发现与安全分诊** | 12/12–12/13 | 时间回放、外部正向验证、IUIS/临床审计、统一主图与查询工具 | `30`–`41` + `query_target.py` | [R4 验证报告](docs/R4_验证报告.md) · [全景 Top-25](docs/R4_全景Top25分诊总表.md) · [整合主稿 v2](docs/Context-Targets_研究主稿.md) | `r4`、`manuscript` | ✅ 完成。确立“重尾发现 + 安全分诊”双轨交付；93 临床靶点 0 误筛（上限 3.89%）；IUIS 4.58×（表 1 8.12×）；完成统一 Fig 1–6 与一键查询工具。 |
 
-> **主稿已同步**：[docs/Context-Targets_研究主稿.md](docs/Context-Targets_研究主稿.md) 已于 **2026-12-13** 升级为整合 Stage 1–7（含 R2、R3、P0/P1 与 R4）的 v2 版本，配套统一主图 [results/figures/manuscript/](results/figures/manuscript/) 及 [导师汇报与定调清单_R4.md](docs/导师汇报与定调清单_R4.md)。
+> **主稿已同步**：[docs/Context-Targets_研究主稿.md](docs/Context-Targets_研究主稿.md) 已于 **2026-12-13** 升级为整合 Stage 1–7（含 R2、R3、P0/P1 与 R4）的 v2 版本，配套统一主图 [results/figures/manuscript/](results/figures/manuscript/)。
 
 ---
 
@@ -164,18 +164,17 @@
 
 ---
 
-## 四、全部 48 份文档分类导航（`docs/`）
+## 四、文档分类导航（`docs/`）
 
-**R4 与收口整合新增 8 份**　[R4_验证报告](docs/R4_验证报告.md) · [R4_全景Top25分诊总表](docs/R4_全景Top25分诊总表.md) · [导师汇报与定调清单_R4](docs/导师汇报与定调清单_R4.md) · [R4_临床回溯](docs/R4_临床回溯.md) · [R4_临床扩充](docs/R4_临床扩充.md) · [R4_候选档案](docs/R4_候选档案.md) · [R4_分析方案](docs/R4_分析方案.md) · [R4_遗传安全注释](docs/R4_遗传安全注释.md)
+**R4 分析文档**　[R4_验证报告](docs/R4_验证报告.md) · [R4_全景Top25分诊总表](docs/R4_全景Top25分诊总表.md) · [R4_临床回溯](docs/R4_临床回溯.md) · [R4_临床扩充](docs/R4_临床扩充.md) · [R4_候选档案](docs/R4_候选档案.md) · [R4_分析方案](docs/R4_分析方案.md) · [R4_遗传安全注释](docs/R4_遗传安全注释.md)
 
 ### 4.1 核心结果报告与主稿（14 份）
 * **整合研究主稿 v2**：[Context-Targets_研究主稿.md](docs/Context-Targets_研究主稿.md)（12/13，完整并入 D2/D1/Q1、R1–R4 与 P0/P1，配统一 Fig 1–6）
-* **导师汇报与全景总表**：[导师汇报与定调清单_R4.md](docs/导师汇报与定调清单_R4.md) · [R4_全景Top25分诊总表.md](docs/R4_全景Top25分诊总表.md)
 * **最新外部验证与复核**：[P0_P1_验证报告.md](docs/P0_P1_验证报告.md)（12/12，当前最新结论）
 * **R3 转化三关报告**：[R3_T1_实验报告.md](docs/R3_T1_实验报告.md) · [R3_T2_实验报告.md](docs/R3_T2_实验报告.md) · [R3_T3_实验报告.md](docs/R3_T3_实验报告.md)
 * **R2 排序报告**：[R2_CoEB_实验报告.md](docs/R2_CoEB_实验报告.md)
 * **Stage 3 诊断与 R1 报告**：[D2_D1_真实数据实验报告_2026-12-07.md](docs/D2_D1_真实数据实验报告_2026-12-07.md) · [Q1_跨环境迁移.md](docs/Q1_跨环境迁移.md) · [R1_模块一门控留出验证.md](docs/R1_模块一门控留出验证.md)
-* **Stage 1–2 综合报告**：[免疫环境实验结果_2026-12-01.md](docs/免疫环境实验结果_2026-12-01.md) · [因果分析实验报告_2026-12-03.md](docs/因果分析实验报告_2026-12-03.md) · [CausalPFN_方法与结果汇报.md](docs/CausalPFN_方法与结果汇报.md)
+* **Stage 1–2 综合报告**：[免疫环境实验结果_2026-12-01.md](docs/免疫环境实验结果_2026-12-01.md) · [因果分析实验报告_2026-12-03.md](docs/因果分析实验报告_2026-12-03.md) · [CausalPFN_方法与结果.md](docs/CausalPFN_方法与结果.md)
 
 ### 4.2 预注册协议、分析方案与输入指纹（14 份）
 * **P0/P1**：[P0_P1_分析方案.md](docs/P0_P1_分析方案.md) 🔒 · [P0_外部清洗规则.md](docs/P0_外部清洗规则.md) 🔒
@@ -186,12 +185,8 @@
 ### 4.3 来源审计、盲态核查与参考台账（11 份）
 * **P0 来源检索与清洗审计**：[P0_外部来源扩查.md](docs/P0_外部来源扩查.md) 🔒 · [P0_公共存档补查.md](docs/P0_公共存档补查.md) 🔒 · [P0_体内与待补证复核.md](docs/P0_体内与待补证复核.md) 🔒
 * **R3 参考集与盲态核查**：[R3_IO_基准来源与纳入规则.md](docs/R3_IO_基准来源与纳入规则.md) · [r3_io_benchmark_evidence.tsv](docs/r3_io_benchmark_evidence.tsv) · [R3_T2_成药性来源.md](docs/R3_T2_成药性来源.md) · [R3_T3A_盲态核查.md](docs/R3_T3A_盲态核查.md) · [R3_T3B_盲态准入核查.md](docs/R3_T3B_盲态准入核查.md) · [R3_外部验证数据核查.md](docs/R3_外部验证数据核查.md)
-* **早期数据清单与交付核查**：[LOSO_补充免疫CRISPR数据清单.md](docs/LOSO_补充免疫CRISPR数据清单.md) · [实验指导_交付核查.md](docs/实验指导_交付核查.md)
+* **早期数据清单**：[LOSO_补充免疫CRISPR数据清单.md](docs/LOSO_补充免疫CRISPR数据清单.md)
 
-### 4.4 历史规划、草案与本地交接记录（5 份，仅作存档）
-* [新方向研究计划_特定肿瘤环境靶点发现.md](docs/新方向研究计划_特定肿瘤环境靶点发现.md)（11/30 立项初稿）
-* [R1_预注册草案.md](docs/R1_预注册草案.md)（已被 `R1_预注册.md` 取代）
-* `docs/HANDOFF_2026-11-29.md`、`HANDOFF_2026-11-30.md`、`HANDOFF_2026-12-01.md`（本地会话交接笔记，已被 `.gitignore` 忽略）
 
 ---
 
