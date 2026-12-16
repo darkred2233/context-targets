@@ -8,7 +8,7 @@
 
 | 脚本 | 主要产物 |
 |---|---|
-| [44 亲本重算](scripts/44_clean_parental_v3_recompute.py) | [主表](results/tables/v3_clean/discover_clean_parental.csv)、[背景对照](results/tables/v3_clean/parental_vs_mixed_audit.csv)、38 臂留出与 [2022 年回放](results/tables/v3_clean/historical_parental.csv) |
+| [44 亲本重算](scripts/44_clean_parental_v3_recompute.py) | [主表](results/tables/v3_clean/discover_clean_parental.csv)、[背景对照](results/tables/v3_clean/parental_vs_mixed_audit.csv)、[36 臂严格留出](results/tables/v3_clean/loso_38arms_parental_alarm.csv)与 [2022 年回放](results/tables/v3_clean/historical_parental.csv) |
 | [45 复核](scripts/45_v3_benchmarks_and_nulls.py) | [独立参考](results/tables/v3_clean/independent_risk_and_positive_audit.csv)、[等预算](results/tables/v3_clean/equal_budget_protection_vs_recall.csv)、[随机零命中](results/tables/v3_clean/temporal_replay_null_audit.csv)、[P0 敏感性](results/tables/v3_clean/p0_descriptive_and_leave_k_out.csv) |
 | [46 分诊](scripts/46_export_clean_top25_triage.py) | [Core 前 25](results/tables/v3_clean/top25_clean_parental_triage.csv) |
 | [47 主图](scripts/47_v3_figures.py) | [v3 图 1–6](results/figures/v3_clean/) |

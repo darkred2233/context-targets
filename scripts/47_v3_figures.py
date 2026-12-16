@@ -106,18 +106,18 @@ def paired(a, title, df, names, fmt=".1f"):
 def design():
     f, (a, b) = sheet(
         1,
-        "遗传背景改变了环境方差估计和配对反转数",
-        "固定 3,415 个活跃基因。配对均来自 Lawson 的 RenCa 模型。反向指目标臂 Z ≥ +2。",
+        "筛选清洗和共用对照影响环境方差估计",
+        "45 臂保留共用 NSG 对照的两组比较，37 臂仅保留其中一组。配对均来自 Lawson 的 RenCa 模型。反向指目标臂 Z ≥ +2。",
     )
     d = read("d1_variance_parental_vs_mixed").set_index("component")
     vals = d.loc["VC_context"] * 100
     bars(
         a,
         "A   环境方差份额（%）",
-        ["混合版", "固定原基因", "重选活跃集"],
+        ["混合 47 臂", "45 臂原集交集", "45 臂重选", "37 臂六环境"],
         vals.to_list(),
-        ".3f",
-        [MUTE, TEAL, TEAL],
+        ".2f",
+        [MUTE, TEAL, TEAL, RUST],
     )
     comp = read("parental_vs_mixed_audit")
     pairs = comp[comp.metric.str.startswith("Q1")].set_index("metric")[
@@ -129,21 +129,23 @@ def design():
 
 
 def alarms():
+    p0_arms = read("p0_parental_alarm")
+    planned = p0_arms.loc[p0_arms.group.eq("alarm"), "planned"].unique().item()
     f, (a, b) = sheet(
         2,
         "历史留出与外部复核的预警覆盖不同",
-        "左图每行是一项研究。右图先在研究内平均，再对研究等权。P0 复用既有外部数据，仅覆盖两个预警基因。",
+        f"左图每行是一项研究。右图对研究等权。历史留出沿用原折内评分，P0 使用新主表，涉及 {planned} 个预警基因。",
         height=6.3,
     )
     rates = read("loso_alarm_by_study").sort_values("alarm")
-    axis(a, "A   18 项严格留出研究的反向率（%）")
+    axis(a, f"A   {len(rates)} 项严格留出研究的反向率（%）")
     y = np.arange(len(rates))
     a.hlines(y, 100 * rates.non_alarm, 100 * rates.alarm, color="#b4cad3")
     for k, c, label in [("non_alarm", MUTE, "未预警"), ("alarm", TEAL, "预警")]:
         a.scatter(100 * rates[k], y, c=c, label=label, s=26, zorder=3)
     a.set_yticks([])
     a.legend(frameon=False, loc="lower right")
-    p0 = read("p0_parental_alarm").groupby(["pmid", "group"]).rate.mean().unstack()
+    p0 = p0_arms.groupby(["pmid", "group"]).rate.mean().unstack()
     data = pd.DataFrame(
         [rates[["non_alarm", "alarm"]].mean(), p0.mean()], index=["历史留出", "P0 复核"]
     )
@@ -201,12 +203,18 @@ def discovery():
 
 
 def budget():
+    full_eq = read("equal_budget_protection_vs_recall")
+    maxz = full_eq.loc[full_eq.gate.str.startswith("干净亲本_MaxZ")].squeeze()
+    b_budget = int(maxz.n_flagged_genome)
+    df = full_eq.loc[
+        full_eq.n_flagged_genome.eq(b_budget)
+        & full_eq.gate.str.startswith(("干净亲本_MaxZ", "等预算对照_"))
+    ]
     f, (a, b) = sheet(
         4,
         "相同预警名额下的召回与临床参考标记",
-        "每种规则标记 459 / 16,432 个候选。均匀随机预期召回 0.279 个。临床开发记录不代表患者获益。",
+        f"每种规则标记 {b_budget:,} / {maxz.n_background:,} 个候选。均匀随机预期召回 {maxz.random_expected_risk10:.3f} 个。临床开发记录不代表患者获益。",
     )
-    df = read("equal_budget_protection_vs_recall").query("n_flagged_genome==459")
     labs = ["Max-Z", "Global 高端", "环境标准差"]
     bars(
         a,

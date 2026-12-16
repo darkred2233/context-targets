@@ -18,6 +18,18 @@ r4 = import_module("30_r4_discover")
 V3 = ROOT / "results/tables/v3_clean"
 
 
+# Direction controls for the ICRAFT CTL inclusion rule in script 01b.
+UPSTREAM_QC_GENES = {"B2M", "IFNGR1", "JAK1", "STAT1"}
+RISK_PATHWAY_CLUSTERS = {
+    "MHC-I_Antigen_Presentation": {"B2M", "TAP2", "TAPBP"},
+    "IFNgR_JAK_Signaling": {"IFNGR1", "JAK1", "JAK2"},
+    "CD58_CD2_Adhesion": {"CD58"},
+    "PTEN_PI3K_Exclusion": {"PTEN"},
+    "KEAP1_NRF2_Axis": {"KEAP1"},
+    "STK11_LKB1_ColdTME": {"STK11"},
+}
+
+
 def evidence():
     path = r4.OUT / "clinical_evidence_corrected.csv"
     assert (
@@ -191,8 +203,7 @@ def audit_equal_budget_protection_and_recall(clean):
     old_t1 = set(ev_t1.index[old_t1_mask])
     assert tuple(map(len, [pos93, pos37, pos17, neg_tum_ind])) == (93, 37, 17, 10)
     clean = clean.sort_index()
-    b_maxz = int(clean.alert.sum())  # 459 genes (2.79%)
-    # Define gates to compare, including equal-budget B=459 baselines
+    b_maxz = int(clean.alert.sum())
     gates = [
         ("旧T1硬门槛(混合版封存)", old_t1),
         (
@@ -256,14 +267,57 @@ def audit_equal_budget_protection_and_recall(clean):
     df.to_csv(
         V3 / "equal_budget_protection_vs_recall.csv", index=False, encoding="utf-8-sig"
     )
+    audit_pathways_and_visibility(clean, neg_tum_ind, pos17)
     print("\n=== 全基因组基础拦截率与等预算保护/召回对照 ===")
     print(df.to_string(index=False))
 
 
+def audit_pathways_and_visibility(clean, neg_tum_ind, pos17):
+    """Count each pathway once and distinguish either-tail activity from sensitization."""
+    members = [gene for genes in RISK_PATHWAY_CLUSTERS.values() for gene in genes]
+    assert len(members) == len(neg_tum_ind) and set(members) == neg_tum_ind
+    maxz_set = set(clean.index[clean.alert])
+    cluster_rows = []
+    for cname, cgenes in RISK_PATHWAY_CLUSTERS.items():
+        g_in = sorted(cgenes & neg_tum_ind)
+        g_no_qc = sorted((cgenes & neg_tum_ind) - UPSTREAM_QC_GENES)
+        cluster_rows.append(
+            dict(
+                pathway_cluster=cname,
+                genes="|".join(g_in),
+                recalled_genes="|".join(sorted(set(g_in) & maxz_set)),
+                recalled_non_qc_genes="|".join(sorted(set(g_no_qc) & maxz_set)),
+                non_qc_genes="|".join(g_no_qc) or "None",
+                recalled_any=bool(set(g_in) & maxz_set),
+                recalled_non_qc=(bool(set(g_no_qc) & maxz_set) if g_no_qc else np.nan),
+                recalled_count=f"{len(set(g_in) & maxz_set)}/{len(g_in)}",
+                min_core_rank=int(clean.loc[g_in, "Core"].min()),
+            )
+        )
+    pd.DataFrame(cluster_rows).to_csv(
+        V3 / "risk_recall_by_pathway_cluster.csv", index=False
+    )
+    pos17_df = clean.loc[
+        sorted(pos17),
+        [
+            "measured_contexts",
+            "core",
+            "Best_Context_Z",
+            "Worst_Context_Z",
+            "alert",
+            "Core",
+            "Global",
+        ],
+    ].copy()
+    pos17_df["sensitizing"] = pos17_df.Best_Context_Z.le(-2.5)
+    pos17_df["screen_active_|Z|>=2.5"] = (pos17_df.sensitizing | pos17_df.alert).where(
+        pos17_df.measured_contexts.gt(0)
+    )
+    pos17_df.sort_values("Core").to_csv(V3 / "pos17_assay_visibility_audit.csv")
+
+
 def audit_p0_descriptive_and_leave_k_out(clean):
     """Descriptive P0 evaluation + complete Leave-1-Out & Leave-2-Out sensitivity."""
-    p27.verify(p28.LOCK)
-    p28.gate()
     qc = pd.read_csv(p27.OUT / "p0_external_qc.csv", index_col="arm")
     cand = clean[clean.Global_Immune_Avg.le(-2)]
     alarm = cand.r1_tier_clean.isin(["A1", "A2"])
@@ -360,14 +414,14 @@ def audit_p0_descriptive_and_leave_k_out(clean):
         )
     sens_df = pd.DataFrame(sens_rows)
     sens_df.to_csv(V3 / "p0_descriptive_and_leave_k_out.csv", index=False)
-    print(
-        "\n=== 仅亲本 P0 描述性汇总与留一/留二敏感性（Top-100 净命中率）==="
-    )
+    print("\n=== 仅亲本 P0 描述性汇总与留一/留二敏感性（Top-100 净命中率）===")
     print(sens_df.to_string(index=False))
 
 
 def main():
     r4.verify()
+    p27.verify(p28.LOCK)
+    p28.gate()
     clean = pd.read_csv(V3 / "discover_clean_parental.csv", index_col="gene")
     audit_independent_risk_and_positives(clean)
     audit_temporal_replay_null()

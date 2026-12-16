@@ -1,4 +1,4 @@
-"""Export the parameter-free Clean-Parental (WT-only) Core Top-25 panoramic triage table."""
+"""Export the coverage-adjusted parental Core Top-25 panoramic triage table."""
 
 from pathlib import Path
 import pandas as pd
@@ -97,7 +97,7 @@ def main():
     md = [
         "# 仅亲本清洁基准（v3 Clean-Parental）纯肿瘤主轴 Core Top-25 分诊总表",
         "",
-        "以去除 Lawson 四条特定敲除背景后的 Core 排名展示。Core 在每个环境内对研究等权，Global 在环境内对实验臂等权。T 细胞标签不参与这两个排名。P0 计数按可测臂汇总，括号中为反向数，同一研究内的臂相关。",
+        "排除 Lawson 的 4 条改造背景、ICRAFT_ICR85（koIFNGR1）和 ICRAFT_ICR512（CRISPRa），在合并实验臂前对齐人鼠同源及 HGNC 历史符号。Core 在环境内按研究汇总，Global 按臂汇总，两者均按实测覆盖率校正并按环境研究数收缩加权。T 细胞标签不参与这两个排名。P0 计数按可测臂汇总，括号中为反向数，同一研究内的臂相关。",
         "",
         f"与 v2 混合版 Tail 前 25 重合 **{len(old & new)}/25**。进入名单的有 {entering}。离开名单的有 {leaving}。排名变化本身不能确定分子机制。",
         "",

@@ -1,0 +1,7 @@
+pathway_cluster,genes,recalled_genes,recalled_non_qc_genes,non_qc_genes,recalled_any,recalled_non_qc,recalled_count,min_core_rank
+MHC-I_Antigen_Presentation,B2M|TAP2|TAPBP,B2M|TAP2|TAPBP,TAP2|TAPBP,TAP2|TAPBP,True,True,3/3,153
+IFNgR_JAK_Signaling,IFNGR1|JAK1|JAK2,IFNGR1|JAK1|JAK2,JAK2,JAK2,True,True,3/3,16426
+CD58_CD2_Adhesion,CD58,CD58,CD58,CD58,True,True,1/1,16429
+PTEN_PI3K_Exclusion,PTEN,PTEN,PTEN,PTEN,True,True,1/1,10361
+KEAP1_NRF2_Axis,KEAP1,KEAP1,KEAP1,KEAP1,True,True,1/1,123
+STK11_LKB1_ColdTME,STK11,,,STK11,False,False,0/1,64
