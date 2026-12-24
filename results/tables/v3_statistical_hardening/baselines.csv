@@ -1,0 +1,13 @@
+﻿pool,comparison,n,pooled_rho
+Top25,both_Output,200,0.1643742326
+Top25,IFNg_Output_TNF_Input,200,0.07838673906
+Top25,IFNg_Input_TNF_Output,200,0.005030377646
+Top100,both_Output,768,0.3505882952
+Top100,IFNg_Output_TNF_Input,768,0.2317485066
+Top100,IFNg_Input_TNF_Output,768,0.2137754748
+Active,both_Output,21896,0.3001338096
+Active,IFNg_Output_TNF_Input,21896,0.09767715973
+Active,IFNg_Input_TNF_Output,21896,0.110402467
+Autophagy25,both_Output,80,0.3962259728
+Autophagy25,IFNg_Output_TNF_Input,80,0.127660572
+Autophagy25,IFNg_Input_TNF_Output,80,0.3398030942

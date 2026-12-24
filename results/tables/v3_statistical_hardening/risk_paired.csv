@@ -1,0 +1,3 @@
+﻿unit,n,both,max_only,global_only,neither,p_exact
+gene,10,4,5,0,1,0.0625
+pathway,6,2,3,0,1,0.25
